@@ -1,0 +1,7222 @@
+{
+  "verified": "2026-09-13",
+  "chestSource": "https://www.whiteoutsurvival.wiki/items/pet-advancement-materials-custom-chest/",
+  "pets": [
+    {
+      "id": "hyena",
+      "name": "洞窟ハイエナ",
+      "max": 50,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E6%B4%9E%E7%AA%9F%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%8A/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 170,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 180,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 190,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 210,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 235,
+          "manual": 15,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 250,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 265,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 295,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 310,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 325,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 355,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 370,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 390,
+          "manual": 30,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 410,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 430,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 470,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 490,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 510,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 530,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 570,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 45,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 630,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 660,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 690,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 780,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 810,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 870,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 910,
+          "manual": 60,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 990,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1030,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1070,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1110,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1190,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1230,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1270,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1320,
+          "manual": 90,
+          "potion": 30,
+          "serum": 10
+        }
+      ]
+    },
+    {
+      "id": "wolf",
+      "name": "北極オオカミ",
+      "max": 60,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E5%8C%97%E6%A5%B5%E3%82%AA%E3%82%AA%E3%82%AB%E3%83%9F/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 260,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 370,
+          "manual": 20,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 430,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 460,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 490,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 580,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 610,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 680,
+          "manual": 40,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1100,
+          "manual": 60,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 1160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1460,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1580,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1720,
+          "manual": 90,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2120,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2360,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2540,
+          "manual": 130,
+          "potion": 30,
+          "serum": 10
+        },
+        {
+          "food": 2640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2740,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2940,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3140,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3560,
+          "manual": 175,
+          "potion": 50,
+          "serum": 20
+        }
+      ]
+    },
+    {
+      "id": "ox",
+      "name": "ジャコウウシ",
+      "max": 60,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%82%B8%E3%83%A3%E3%82%B3%E3%82%A6%E3%82%A6%E3%82%B7/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 260,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 370,
+          "manual": 20,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 430,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 460,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 490,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 580,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 610,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 680,
+          "manual": 40,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1100,
+          "manual": 60,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 1160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1460,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1580,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1720,
+          "manual": 90,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2120,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2360,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2540,
+          "manual": 130,
+          "potion": 30,
+          "serum": 10
+        },
+        {
+          "food": 2640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2740,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2940,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3140,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3340,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+    {
+          "food": 3440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3560,
+          "manual": 175,
+          "potion": 50,
+          "serum": 20
+        }
+      ]
+    },
+    {
+      "id": "tapir",
+      "name": "ジャイアントバク",
+      "max": 70,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%83%90%E3%82%AF/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 330,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 360,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 390,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 420,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 510,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 555,
+          "manual": 25,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 645,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 690,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 735,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 780,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 825,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 870,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 915,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1020,
+          "manual": 50,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1140,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1260,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1380,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1650,
+          "manual": 75,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 1740,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1830,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2010,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2190,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2370,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2460,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2580,
+          "manual": 100,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 2700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2820,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2940,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3060,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3180,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3420,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3540,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3660,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3810,
+          "manual": 155,
+          "potion": 30,
+          "serum": 10
+        },
+        {
+          "food": 3960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4110,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4260,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4410,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4710,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4860,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5010,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5340,
+          "manual": 200,
+          "potion": 50,
+          "serum": 20
+        },
+        {
+          "food": 5520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6060,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6420,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6780,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7140,
+          "manual": 255,
+          "potion": 80,
+          "serum": 40
+        }
+      ]
+    },
+    {
+      "id": "titan",
+      "name": "巨鳥タイタン",
+      "max": 70,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E5%B7%A8%E9%B3%A5%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 330,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 360,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 390,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 420,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 510,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 555,
+          "manual": 25,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 645,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 690,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 735,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 780,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 825,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 870,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 915,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1020,
+          "manual": 50,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1140,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1260,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1380,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1650,
+          "manual": 75,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 1740,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1830,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2010,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2190,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2370,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2460,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2580,
+          "manual": 100,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 2700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2820,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2940,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3060,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3180,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3420,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3540,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3660,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3810,
+          "manual": 155,
+          "potion": 30,
+          "serum": 10
+        },
+        {
+          "food": 3960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4110,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4260,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4410,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4710,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4860,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5010,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5340,
+          "manual": 200,
+          "potion": 50,
+          "serum": 20
+        },
+        {
+          "food": 5520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6060,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6420,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6780,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7140,
+          "manual": 255,
+          "potion": 80,
+          "serum": 40
+        }
+      ]
+    },
+    {
+      "id": "elk",
+      "name": "オオツノジカ",
+      "max": 80,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%82%AA%E3%82%AA%E3%83%84%E3%83%8E%E3%82%B8%E3%82%AB/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 740,
+          "manual": 30,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 860,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 980,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1360,
+          "manual": 60,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 95,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 2320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3440,
+          "manual": 125,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 3600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5080,
+          "manual": 190,
+          "potion": 30,
+          "serum": 10
+        },
+        {
+          "food": 5280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7120,
+          "manual": 250,
+          "potion": 50,
+          "serum": 20
+        },
+        {
+          "food": 7360,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9520,
+          "manual": 310,
+          "potion": 80,
+          "serum": 40
+        },
+        {
+          "food": 9760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12000,
+          "manual": 380,
+          "potion": 100,
+          "serum": 60
+        }
+      ]
+    },
+    {
+      "id": "leopard",
+      "name": "ユキヒョウ",
+      "max": 80,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%83%A6%E3%82%AD%E3%83%92%E3%83%A7%E3%82%A6/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 640,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 740,
+          "manual": 30,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 860,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 980,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1220,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1360,
+          "manual": 60,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1520,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 95,
+          "potion": 10,
+          "serum": 0
+        },
+        {
+          "food": 2320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3160,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3440,
+          "manual": 125,
+          "potion": 20,
+          "serum": 0
+        },
+        {
+          "food": 3600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3920,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5080,
+          "manual": 190,
+          "potion": 30,
+          "serum": 10
+        },
+        {
+          "food": 5280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6880,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7120,
+          "manual": 250,
+          "potion": 50,
+          "serum": 20
+        },
+        {
+          "food": 7360,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7840,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8080,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8320,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8560,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9040,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9280,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9520,
+          "manual": 310,
+          "potion": 80,
+          "serum": 40
+        },
+        {
+          "food": 9760,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10240,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10480,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10720,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10960,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11440,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11680,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12000,
+          "manual": 380,
+          "potion": 100,
+          "serum": 60
+        }
+      ]
+    },
+    {
+      "id": "lion",
+      "name": "ホラアナライオン",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%83%9B%E3%83%A9%E3%82%A2%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    },
+    {
+      "id": "ape",
+      "name": "雪猿",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E9%9B%AA%E7%8C%BF/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    },
+    {
+      "id": "elasmotherium",
+      "name": "エラスモテリウム",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%82%A8%E3%83%A9%E3%82%B9%E3%83%A2%E3%83%86%E3%83%AA%E3%82%A6%E3%83%A0/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    },
+    {
+      "id": "tiger",
+      "name": "サーベルタイガー",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%82%B5%E3%83%BC%E3%83%99%E3%83%AB%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    },
+    {
+      "id": "mammoth",
+      "name": "マンモス",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E3%83%9E%E3%83%B3%E3%83%A2%E3%82%B9/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    },
+    {
+      "id": "gorilla",
+      "name": "霧氷の古猿",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E9%9C%A7%E6%B0%B7%E3%81%AE%E5%8F%A4%E7%8C%BF/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    },
+    {
+      "id": "chameleon",
+      "name": "巨大なカメレオン",
+      "max": 100,
+      "source": "https://www.whiteoutsurvival.wiki/ja/pets/%E5%B7%A8%E5%A4%A7%E3%81%AA%E3%82%AB%E3%83%A1%E3%83%AC%E3%82%AA%E3%83%B3/",
+      "levels": [
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 0,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 550,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 750,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 925,
+          "manual": 35,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1075,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1150,
+          "manual": 0,
+       "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1225,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1375,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1450,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1525,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1700,
+          "manual": 70,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 1900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 2750,
+          "manual": 110,
+          "potion": 15,
+          "serum": 0
+        },
+        {
+          "food": 2900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3050,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3650,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 3950,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4300,
+          "manual": 145,
+          "potion": 35,
+          "serum": 0
+        },
+        {
+          "food": 4500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 4900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 5900,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6350,
+          "manual": 220,
+          "potion": 50,
+          "serum": 10
+        },
+        {
+          "food": 6600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 6850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 7850,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8350,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 8900,
+          "manual": 290,
+          "potion": 65,
+          "serum": 20
+        },
+        {
+          "food": 9200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 9800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 10700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 11900,
+          "manual": 365,
+          "potion": 85,
+          "serum": 40
+        },
+        {
+          "food": 12200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12500,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 12800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13100,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 13700,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14300,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 14600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15000,
+          "manual": 440,
+          "potion": 100,
+          "serum": 60
+        },
+        {
+          "food": 15400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 15800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 16600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 17800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 18600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19000,
+          "manual": 585,
+          "potion": 115,
+          "serum": 80
+        },
+        {
+          "food": 19400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 19800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 20600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21000,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21400,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 21800,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22200,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 22600,
+          "manual": 0,
+          "potion": 0,
+          "serum": 0
+        },
+        {
+          "food": 23100,
+          "manual": 730,
+          "potion": 135,
+          "serum": 100
+        }
+      ]
+    }
+  ]
+}

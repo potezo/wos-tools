@@ -1,0 +1,4144 @@
+{
+  "checked": "2026-10-12",
+  "branches": {
+    "infantry": [
+      {
+        "id": "flame-squad-2",
+        "name": "Flame Squad",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-squad-2/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 300000,
+              "wood": 300000,
+              "coal": 60000,
+              "iron": 15000,
+              "steel": 5000,
+              "shards": 16
+            },
+            "seconds": 28800,
+            "requirementsText": "War Academy FC 1",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 480000,
+              "wood": 480000,
+              "coal": 96000,
+              "iron": 24000,
+              "steel": 8000,
+              "shards": 25
+            },
+            "seconds": 46080,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 780000,
+              "wood": 780000,
+              "coal": 150000,
+              "iron": 39000,
+              "steel": 13000,
+              "shards": 41
+            },
+            "seconds": 74880,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 64000,
+              "steel": 21000,
+              "shards": 68
+            },
+            "seconds": 123840,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 33000,
+              "shards": 108
+            },
+            "seconds": 194400,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          }
+        ]
+      },
+      {
+        "id": "flame-shield",
+        "name": "Flame Shield",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-shield/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 800000,
+              "wood": 800000,
+              "coal": 160000,
+              "iron": 40000,
+              "steel": 10000,
+              "shards": 40
+            },
+            "seconds": 72000,
+            "requirementsText": "Flame Squad Lv. 3",
+            "bonus": "Infantry Health: 1.50%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1100000,
+              "wood": 1100000,
+              "coal": 220000,
+              "iron": 56000,
+              "steel": 14000,
+              "shards": 56
+            },
+            "seconds": 100800,
+            "requirementsText": "War Academy FC2",
+            "bonus": "Infantry Health: 1.50%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1400000,
+              "wood": 1400000,
+              "coal": 290000,
+              "iron": 74000,
+              "steel": 18000,
+              "shards": 74
+            },
+            "seconds": 133200,
+            "requirementsText": "",
+            "bonus": "Infantry Health: 3.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 25000,
+              "shards": 102
+            },
+            "seconds": 183600,
+            "requirementsText": "Flame Squad Lv. 4",
+            "bonus": "Infantry Health: 3.00%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2700000,
+              "wood": 2700000,
+              "coal": 540000,
+              "iron": 130000,
+              "steel": 34000,
+              "shards": 136
+            },
+            "seconds": 244800,
+            "requirementsText": "War Academy FC3 Flame Squad Lv. 5",
+            "bonus": "Infantry Health: 3.00%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 3600000,
+              "wood": 3600000,
+              "coal": 730000,
+              "iron": 180000,
+              "steel": 46000,
+              "shards": 184
+            },
+            "seconds": 331200,
+            "requirementsText": "",
+            "bonus": "Infantry Health: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 4900000,
+              "wood": 4900000,
+              "coal": 990000,
+              "iron": 240000,
+              "steel": 62000,
+              "shards": 248
+            },
+            "seconds": 446400,
+            "requirementsText": "War Academy FC4",
+            "bonus": "Infantry Health: 5.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 6600000,
+              "wood": 6600000,
+              "coal": 1300000,
+              "iron": 330000,
+              "steel": 83000,
+              "shards": 334
+            },
+            "seconds": 601200,
+            "requirementsText": "War Academy FC5",
+            "bonus": "Infantry Health: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "flame-strike",
+        "name": "Flame Strike",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-strike/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 800000,
+              "wood": 800000,
+              "coal": 160000,
+              "iron": 40000,
+              "steel": 10000,
+              "shards": 40
+            },
+            "seconds": 72000,
+            "requirementsText": "Flame Squad Lv. 3",
+            "bonus": "Infantry Lethality: 1.50%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1100000,
+              "wood": 1100000,
+              "coal": 220000,
+              "iron": 56000,
+              "steel": 14000,
+              "shards": 56
+            },
+            "seconds": 100800,
+            "requirementsText": "War Academy FC2",
+            "bonus": "Infantry Lethality: 1.50%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1400000,
+              "wood": 1400000,
+              "coal": 290000,
+              "iron": 74000,
+              "steel": 18000,
+              "shards": 74
+            },
+            "seconds": 133200,
+            "requirementsText": "",
+            "bonus": "Infantry Lethality: 3.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 25000,
+              "shards": 102
+            },
+            "seconds": 183600,
+            "requirementsText": "Flame Squad Lv. 4",
+            "bonus": "Infantry Lethality: 3.00%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2700000,
+              "wood": 2700000,
+              "coal": 540000,
+              "iron": 130000,
+              "steel": 34000,
+              "shards": 136
+            },
+            "seconds": 244800,
+            "requirementsText": "War Academy FC3 Flame Squad Lv. 5",
+            "bonus": "Infantry Lethality: 3.00%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 3600000,
+              "wood": 3600000,
+              "coal": 730000,
+              "iron": 180000,
+              "steel": 46000,
+              "shards": 184
+            },
+            "seconds": 331200,
+            "requirementsText": "",
+            "bonus": "Infantry Lethality: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 4900000,
+              "wood": 4900000,
+              "coal": 990000,
+              "iron": 240000,
+              "steel": 62000,
+              "shards": 248
+            },
+            "seconds": 446400,
+            "requirementsText": "War Academy FC4",
+            "bonus": "Infantry Lethality: 5.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 6600000,
+              "wood": 6600000,
+              "coal": 1300000,
+              "iron": 330000,
+              "steel": 83000,
+              "shards": 334
+            },
+            "seconds": 601200,
+            "requirementsText": "War Academy FC5",
+            "bonus": "Infantry Lethality: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "flame-tomahawk",
+        "name": "Flame Tomahawk",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-tomahawk/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 700000,
+              "wood": 700000,
+              "coal": 140000,
+              "iron": 35000,
+              "steel": 15000,
+              "shards": 54
+            },
+            "seconds": 68140,
+            "requirementsText": "War Academy FC 3 Flame Strike 6",
+            "bonus": "Infantry Attack: 2.00%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 860000,
+              "wood": 860000,
+              "coal": 170000,
+              "iron": 43000,
+              "steel": 18000,
+              "shards": 66
+            },
+            "seconds": 83812,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 2.00%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 52000,
+              "steel": 22000,
+              "shards": 81
+            },
+            "seconds": 102210,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 2.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 63000,
+              "steel": 27000,
+              "shards": 97
+            },
+            "seconds": 122652,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 2.50%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 1500000,
+              "wood": 1500000,
+              "coal": 300000,
+              "iron": 77000,
+              "steel": 33000,
+              "shards": 118
+            },
+            "seconds": 149908,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 2.50%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 1800000,
+              "wood": 1800000,
+              "coal": 370000,
+              "iron": 94000,
+              "steel": 40000,
+              "shards": 145
+            },
+            "seconds": 183978,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 49000,
+              "shards": 178
+            },
+            "seconds": 224862,
+            "requirementsText": "War Academy FC 5 Flame Strike 7",
+            "bonus": "Infantry Attack: 3.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 2800000,
+              "wood": 2800000,
+              "coal": 560000,
+              "iron": 140000,
+              "steel": 60000,
+              "shards": 216
+            },
+            "seconds": 272540,
+            "requirementsText": "Flame Strike 8",
+            "bonus": "Infantry Attack: 3.00%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 700000,
+              "iron": 170000,
+              "steel": 75000,
+              "shards": 270
+            },
+            "seconds": 340700,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 5.00%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 4200000,
+              "wood": 4200000,
+              "coal": 840000,
+              "iron": 210000,
+              "steel": 90000,
+              "shards": 324
+            },
+            "seconds": 408840,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 5.00%"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 5000000,
+              "wood": 5000000,
+              "coal": 1000000,
+              "iron": 250000,
+              "steel": 100000,
+              "shards": 388
+            },
+            "seconds": 490608,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 5.00%"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 130000,
+              "shards": 480
+            },
+            "seconds": 606446,
+            "requirementsText": "",
+            "bonus": "Infantry Attack: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "flame-protection",
+        "name": "Flame Protection",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-protection/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 700000,
+              "wood": 700000,
+              "coal": 140000,
+              "iron": 35000,
+              "steel": 15000,
+              "shards": 54
+            },
+            "seconds": 68140,
+            "requirementsText": "War Academy FC 3 Flame Shield 6",
+            "bonus": "Infantry Defense: 2.00%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 860000,
+              "wood": 860000,
+              "coal": 170000,
+              "iron": 43000,
+              "steel": 18000,
+              "shards": 66
+            },
+            "seconds": 83812,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 2.00%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 52000,
+              "steel": 22000,
+              "shards": 81
+            },
+            "seconds": 102210,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 2.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 63000,
+              "steel": 27000,
+              "shards": 97
+            },
+            "seconds": 122652,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 2.50%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 1500000,
+              "wood": 1500000,
+              "coal": 300000,
+              "iron": 77000,
+              "steel": 33000,
+              "shards": 118
+            },
+            "seconds": 149908,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 2.50%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 1800000,
+              "wood": 1800000,
+              "coal": 370000,
+              "iron": 94000,
+              "steel": 40000,
+              "shards": 145
+            },
+            "seconds": 183978,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 49000,
+              "shards": 178
+            },
+            "seconds": 224862,
+            "requirementsText": "War Academy FC 5 Flame Shield 7",
+            "bonus": "Infantry Defense: 3.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 2800000,
+              "wood": 2800000,
+              "coal": 560000,
+              "iron": 140000,
+              "steel": 60000,
+              "shards": 216
+            },
+            "seconds": 272540,
+            "requirementsText": "Flame Shield 8",
+            "bonus": "Infantry Defense: 3.00%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 700000,
+              "iron": 170000,
+              "steel": 75000,
+              "shards": 270
+            },
+            "seconds": 340700,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 5.00%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 4200000,
+              "wood": 4200000,
+              "coal": 840000,
+              "iron": 210000,
+              "steel": 90000,
+              "shards": 324
+            },
+            "seconds": 408840,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 5.00%"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 5000000,
+              "wood": 5000000,
+              "coal": 1000000,
+              "iron": 250000,
+              "steel": 100000,
+              "shards": 388
+            },
+            "seconds": 490608,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 5.00%"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 130000,
+              "shards": 480
+            },
+            "seconds": 606446,
+            "requirementsText": "",
+            "bonus": "Infantry Defense: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "flame-legion-2",
+        "name": "Flame Legion",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-legion-2/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 54000,
+              "steel": 23000,
+              "shards": 83
+            },
+            "seconds": 105617,
+            "requirementsText": "War Academy FC4 Flame Strike Lv. 6 Flame Shield Lv. 6",
+            "bonus": "Troops Deployment Capacity: 1500"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1300000,
+              "wood": 1300000,
+              "coal": 260000,
+              "iron": 66000,
+              "steel": 28000,
+              "shards": 102
+            },
+            "seconds": 129908,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 1500"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1600000,
+              "wood": 1600000,
+              "coal": 320000,
+              "iron": 81000,
+              "steel": 34000,
+              "shards": 125
+            },
+            "seconds": 158425,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2000"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1900000,
+              "wood": 1900000,
+              "coal": 390000,
+              "iron": 97000,
+              "steel": 41000,
+              "shards": 150
+            },
+            "seconds": 190110,
+            "requirementsText": "War Academy FC5",
+            "bonus": "Troops Deployment Capacity: 2000"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 470000,
+              "iron": 110000,
+              "steel": 51000,
+              "shards": 184
+            },
+            "seconds": 232357,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 2900000,
+              "wood": 2900000,
+              "coal": 580000,
+              "iron": 140000,
+              "steel": 62000,
+              "shards": 225
+            },
+            "seconds": 285165,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 710000,
+              "iron": 170000,
+              "steel": 76000,
+              "shards": 276
+            },
+            "seconds": 348536,
+            "requirementsText": "Flame Shield Lv. 7 Flame Strike Lv. 7",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 4300000,
+              "wood": 4300000,
+              "coal": 860000,
+              "iron": 210000,
+              "steel": 93000,
+              "shards": 334
+            },
+            "seconds": 422468,
+            "requirementsText": "Flame Shield Lv. 8 Flame Strike Lv. 8",
+            "bonus": "Troops Deployment Capacity: 3000"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 5400000,
+              "wood": 5400000,
+              "coal": 1000000,
+              "iron": 270000,
+              "steel": 110000,
+              "shards": 418
+            },
+            "seconds": 528085,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 3500"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 6500000,
+              "wood": 6500000,
+              "coal": 1300000,
+              "iron": 320000,
+              "steel": 130000,
+              "shards": 502
+            },
+            "seconds": 633702,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4000"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 7800000,
+              "wood": 7800000,
+              "coal": 1500000,
+              "iron": 390000,
+              "steel": 160000,
+              "shards": 602
+            },
+            "seconds": 760442,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4000"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 9600000,
+              "wood": 9600000,
+              "coal": 1900000,
+              "iron": 480000,
+              "steel": 200000,
+              "shards": 744
+            },
+            "seconds": 939991,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4500"
+          }
+        ]
+      },
+      {
+        "id": "helios-infantry",
+        "name": "Helios Infantry",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-infantry/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 85000000,
+              "wood": 85000000,
+              "coal": 17000000,
+              "iron": 4200000,
+              "steel": 1000000,
+              "shards": 2236
+            },
+            "seconds": 7892100,
+            "requirementsText": "War Academy FC 5 Flame Tomahawk 12 Flame Protection 12 Flame Legion 12",
+            "bonus": "Other: Unlock XI Helios Infantry"
+          }
+        ]
+      },
+      {
+        "id": "helios-infantry-training",
+        "name": "Helios Infantry Training",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-infantry-training/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 2500000,
+              "wood": 2500000,
+              "coal": 500000,
+              "iron": 120000,
+              "steel": 30000,
+              "shards": 102
+            },
+            "seconds": 180000,
+            "requirementsText": "War Academy FC 5 Helios Infantry 1",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 3300000,
+              "wood": 3300000,
+              "coal": 670000,
+              "iron": 160000,
+              "steel": 40000,
+              "shards": 137
+            },
+            "seconds": 243000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 4600000,
+              "wood": 4600000,
+              "coal": 920000,
+              "iron": 230000,
+              "steel": 55000,
+              "shards": 188
+            },
+            "seconds": 333000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 75000,
+              "shards": 255
+            },
+            "seconds": 450000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 8300000,
+              "wood": 8300000,
+              "coal": 1600000,
+              "iron": 410000,
+              "steel": 100000,
+              "shards": 341
+            },
+            "seconds": 603000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 11000000,
+              "wood": 11000000,
+              "coal": 2200000,
+              "iron": 560000,
+              "steel": 130000,
+              "shards": 459
+            },
+            "seconds": 810000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 15000000,
+              "wood": 15000000,
+              "coal": 3000000,
+              "iron": 750000,
+              "steel": 180000,
+              "shards": 612
+            },
+            "seconds": 1080000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 20000000,
+              "wood": 20000000,
+              "coal": 4100000,
+              "iron": 1000000,
+              "steel": 240000,
+              "shards": 836
+            },
+            "seconds": 1476000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 27000000,
+              "wood": 27000000,
+              "coal": 5500000,
+              "iron": 1300000,
+              "steel": 330000,
+              "shards": 1122
+            },
+            "seconds": 1980000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 37000000,
+              "wood": 37000000,
+              "coal": 7500000,
+              "iron": 1800000,
+              "steel": 450000,
+              "shards": 1500
+            },
+            "seconds": 2700000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          }
+        ]
+      },
+      {
+        "id": "helios-infantry-healing",
+        "name": "Helios Infantry Healing",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-infantry-healing/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 2500000,
+              "wood": 2500000,
+              "coal": 500000,
+              "iron": 120000,
+              "steel": 30000,
+              "shards": 102
+            },
+            "seconds": 180000,
+            "requirementsText": "War Academy FC 5 Helios Infantry 1",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 3300000,
+              "wood": 3300000,
+              "coal": 670000,
+              "iron": 160000,
+              "steel": 40000,
+              "shards": 137
+            },
+            "seconds": 243000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 4600000,
+              "wood": 4600000,
+              "coal": 920000,
+              "iron": 230000,
+              "steel": 55000,
+              "shards": 188
+            },
+            "seconds": 333000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 75000,
+              "shards": 255
+            },
+            "seconds": 450000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 8300000,
+              "wood": 8300000,
+              "coal": 1600000,
+              "iron": 410000,
+              "steel": 100000,
+              "shards": 341
+            },
+            "seconds": 603000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 11000000,
+              "wood": 11000000,
+              "coal": 2200000,
+              "iron": 560000,
+              "steel": 130000,
+              "shards": 459
+            },
+            "seconds": 810000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 15000000,
+              "wood": 15000000,
+              "coal": 3000000,
+              "iron": 750000,
+              "steel": 180000,
+              "shards": 612
+            },
+            "seconds": 1080000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 20000000,
+              "wood": 20000000,
+              "coal": 4100000,
+              "iron": 1000000,
+              "steel": 240000,
+              "shards": 836
+            },
+            "seconds": 1476000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 27000000,
+              "wood": 27000000,
+              "coal": 5500000,
+              "iron": 1300000,
+              "steel": 330000,
+              "shards": 1122
+            },
+            "seconds": 1980000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 37000000,
+              "wood": 37000000,
+              "coal": 7500000,
+              "iron": 1800000,
+              "steel": 450000,
+              "shards": 1500
+            },
+            "seconds": 2700000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Cost Reduction: 5% Infantry Attack: 2%"
+          }
+        ]
+      },
+      {
+        "id": "helios-infantry-first-aid",
+        "name": "Helios Infantry First Aid",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-infantry-first-aid/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 62000,
+              "steel": 15000,
+              "shards": 51
+            },
+            "seconds": 90000,
+            "requirementsText": "War Academy FC 5 Helios Infantry 1",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1600000,
+              "wood": 1600000,
+              "coal": 330000,
+              "iron": 84000,
+              "steel": 20000,
+              "shards": 68
+            },
+            "seconds": 121500,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 27000,
+              "shards": 94
+            },
+            "seconds": 166500,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 3100000,
+              "wood": 3100000,
+              "coal": 620000,
+              "iron": 150000,
+              "steel": 37000,
+              "shards": 127
+            },
+            "seconds": 225000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 4100000,
+              "wood": 4100000,
+              "coal": 830000,
+              "iron": 200000,
+              "steel": 50000,
+              "shards": 170
+            },
+            "seconds": 301500,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 5600000,
+              "wood": 5600000,
+              "coal": 1100000,
+              "iron": 280000,
+              "steel": 67000,
+              "shards": 229
+            },
+            "seconds": 405000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 7500000,
+              "wood": 7500000,
+              "coal": 1500000,
+              "iron": 370000,
+              "steel": 90000,
+              "shards": 306
+            },
+            "seconds": 540000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 10000000,
+              "wood": 10000000,
+              "coal": 2000000,
+              "iron": 510000,
+              "steel": 120000,
+              "shards": 418
+            },
+            "seconds": 738000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 13000000,
+              "wood": 13000000,
+              "coal": 2700000,
+              "iron": 680000,
+              "steel": 160000,
+              "shards": 561
+            },
+            "seconds": 990000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 18000000,
+              "wood": 18000000,
+              "coal": 3700000,
+              "iron": 930000,
+              "steel": 220000,
+              "shards": 765
+            },
+            "seconds": 1350000,
+            "requirementsText": "",
+            "bonus": "Helios Infantry Healing Time Reduction: 1.50% Infantry Defense: 2%"
+          }
+        ]
+      }
+    ],
+    "marksman": [
+      {
+        "id": "flame-squad-4",
+        "name": "Flame Squad",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-squad-4/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 300000,
+              "wood": 300000,
+              "coal": 60000,
+              "iron": 15000,
+              "steel": 5000,
+              "shards": 16
+            },
+            "seconds": 28800,
+            "requirementsText": "War Academy FC 1",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 480000,
+              "wood": 480000,
+              "coal": 96000,
+              "iron": 24000,
+              "steel": 8000,
+              "shards": 25
+            },
+            "seconds": 46080,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 780000,
+              "wood": 780000,
+              "coal": 150000,
+              "iron": 39000,
+              "steel": 13000,
+              "shards": 41
+            },
+            "seconds": 74880,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 64000,
+              "steel": 21000,
+              "shards": 68
+            },
+            "seconds": 123840,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 33000,
+              "shards": 108
+            },
+            "seconds": 194400,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          }
+        ]
+      },
+      {
+        "id": "crystal-armor",
+        "name": "Crystal Armor",
+        "source": "https://www.whiteoutsurvival.wiki/research/crystal-armor/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 800000,
+              "wood": 800000,
+              "coal": 160000,
+              "iron": 40000,
+              "steel": 10000,
+              "shards": 40
+            },
+            "seconds": 72000,
+            "requirementsText": "Flame Squad 3",
+            "bonus": "Marksman Health: 1.50%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1100000,
+              "wood": 1100000,
+              "coal": 220000,
+              "iron": 56000,
+              "steel": 14000,
+              "shards": 56
+            },
+            "seconds": 100800,
+            "requirementsText": "War Academy FC 2",
+            "bonus": "Marksman Health: 1.50%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1400000,
+              "wood": 1400000,
+              "coal": 290000,
+              "iron": 74000,
+              "steel": 18000,
+              "shards": 74
+            },
+            "seconds": 133200,
+            "requirementsText": "",
+            "bonus": "Marksman Health: 3.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 25000,
+              "shards": 102
+            },
+            "seconds": 183600,
+            "requirementsText": "",
+            "bonus": "Marksman Health: 3.00%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2700000,
+              "wood": 2700000,
+              "coal": 540000,
+              "iron": 130000,
+              "steel": 34000,
+              "shards": 136
+            },
+            "seconds": 244800,
+            "requirementsText": "Flame Squad 5",
+            "bonus": "Marksman Health: 3.00%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 3600000,
+              "wood": 3600000,
+              "coal": 730000,
+              "iron": 180000,
+              "steel": 46000,
+              "shards": 184
+            },
+            "seconds": 331200,
+            "requirementsText": "",
+            "bonus": "Marksman Health: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 4900000,
+              "wood": 4900000,
+              "coal": 990000,
+              "iron": 240000,
+              "steel": 62000,
+              "shards": 248
+            },
+            "seconds": 446400,
+            "requirementsText": "",
+            "bonus": "Marksman Health: 5.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 6600000,
+              "wood": 6600000,
+              "coal": 1300000,
+              "iron": 330000,
+              "steel": 83000,
+              "shards": 334
+            },
+            "seconds": 601200,
+            "requirementsText": "",
+            "bonus": "Marksman Health: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "crystal-vision",
+        "name": "Crystal Vision",
+        "source": "https://www.whiteoutsurvival.wiki/research/crystal-vision/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 800000,
+              "wood": 800000,
+              "coal": 160000,
+              "iron": 40000,
+              "steel": 10000,
+              "shards": 40
+            },
+            "seconds": 72000,
+            "requirementsText": "Flame Squad 3",
+            "bonus": "Marksman Lethality: 1.50%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1100000,
+              "wood": 1100000,
+              "coal": 220000,
+              "iron": 56000,
+              "steel": 14000,
+              "shards": 56
+            },
+            "seconds": 100800,
+            "requirementsText": "War Academy FC 2",
+            "bonus": "Marksman Lethality: 1.50%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1400000,
+              "wood": 1400000,
+              "coal": 290000,
+              "iron": 74000,
+              "steel": 18000,
+              "shards": 74
+            },
+            "seconds": 133200,
+            "requirementsText": "",
+            "bonus": "Marksman Lethality: 3.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 25000,
+              "shards": 102
+            },
+            "seconds": 183600,
+            "requirementsText": "",
+            "bonus": "Marksman Lethality: 3.00%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2700000,
+              "wood": 2700000,
+              "coal": 540000,
+              "iron": 130000,
+              "steel": 34000,
+              "shards": 136
+            },
+            "seconds": 244800,
+            "requirementsText": "Flame Squad 5",
+            "bonus": "Marksman Lethality: 3.00%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 3600000,
+              "wood": 3600000,
+              "coal": 730000,
+              "iron": 180000,
+              "steel": 46000,
+              "shards": 184
+            },
+            "seconds": 331200,
+            "requirementsText": "",
+            "bonus": "Marksman Lethality: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 4900000,
+              "wood": 4900000,
+              "coal": 990000,
+              "iron": 240000,
+              "steel": 62000,
+              "shards": 248
+            },
+            "seconds": 446400,
+            "requirementsText": "",
+            "bonus": "Marksman Lethality: 5.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 6600000,
+              "wood": 6600000,
+              "coal": 1300000,
+              "iron": 330000,
+              "steel": 83000,
+              "shards": 334
+            },
+            "seconds": 601200,
+            "requirementsText": "",
+            "bonus": "Marksman Lethality: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "crystal-arrow",
+        "name": "Crystal Arrow",
+        "source": "https://www.whiteoutsurvival.wiki/research/crystal-arrow/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 700000,
+              "wood": 700000,
+              "coal": 140000,
+              "iron": 35000,
+              "steel": 15000,
+              "shards": 54
+            },
+            "seconds": 68140,
+            "requirementsText": "War Academy FC 3 Crystal Vision 6",
+            "bonus": "Marksman Attack: 2.00%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 860000,
+              "wood": 860000,
+              "coal": 170000,
+              "iron": 43000,
+              "steel": 18000,
+              "shards": 66
+            },
+            "seconds": 83812,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 2.00%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 52000,
+              "steel": 22000,
+              "shards": 81
+            },
+            "seconds": 102210,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 2.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 63000,
+              "steel": 27000,
+              "shards": 97
+            },
+            "seconds": 122652,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 2.50%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 1500000,
+              "wood": 1500000,
+              "coal": 300000,
+              "iron": 77000,
+              "steel": 33000,
+              "shards": 118
+            },
+            "seconds": 149908,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 2.50%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 1800000,
+              "wood": 1800000,
+              "coal": 370000,
+              "iron": 94000,
+              "steel": 40000,
+              "shards": 145
+            },
+            "seconds": 183978,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 49000,
+              "shards": 178
+            },
+            "seconds": 224862,
+            "requirementsText": "War Academy FC 5 Crystal Vision 7",
+            "bonus": "Marksman Attack: 3.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 2800000,
+              "wood": 2800000,
+              "coal": 560000,
+              "iron": 140000,
+              "steel": 60000,
+              "shards": 216
+            },
+            "seconds": 272540,
+            "requirementsText": "Crystal Vision 8",
+            "bonus": "Marksman Attack: 3.00%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 700000,
+              "iron": 170000,
+              "steel": 75000,
+              "shards": 270
+            },
+            "seconds": 340700,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 5.00%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 4200000,
+              "wood": 4200000,
+              "coal": 840000,
+              "iron": 210000,
+              "steel": 90000,
+              "shards": 324
+            },
+            "seconds": 408840,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 5.00%"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 5000000,
+              "wood": 5000000,
+              "coal": 1000000,
+              "iron": 250000,
+              "steel": 100000,
+              "shards": 388
+            },
+            "seconds": 490608,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 5.00%"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 130000,
+              "shards": 480
+            },
+            "seconds": 606446,
+            "requirementsText": "",
+            "bonus": "Marksman Attack: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "crystal-protection",
+        "name": "Crystal Protection",
+        "source": "https://www.whiteoutsurvival.wiki/research/crystal-protection/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 700000,
+              "wood": 700000,
+              "coal": 140000,
+              "iron": 35000,
+              "steel": 15000,
+              "shards": 54
+            },
+            "seconds": 68140,
+            "requirementsText": "War Academy FC 3 Crystal Armor 6",
+            "bonus": "Marksman Defense: 2.00%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 860000,
+              "wood": 860000,
+              "coal": 170000,
+              "iron": 43000,
+              "steel": 18000,
+              "shards": 66
+            },
+            "seconds": 83812,
+     "requirementsText": "",
+            "bonus": "Marksman Defense: 2.00%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 52000,
+              "steel": 22000,
+              "shards": 81
+            },
+            "seconds": 102210,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 2.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 63000,
+              "steel": 27000,
+              "shards": 97
+            },
+            "seconds": 122652,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 2.50%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 1500000,
+              "wood": 1500000,
+              "coal": 300000,
+              "iron": 77000,
+              "steel": 33000,
+              "shards": 118
+            },
+            "seconds": 149908,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 2.50%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 1800000,
+              "wood": 1800000,
+              "coal": 370000,
+              "iron": 94000,
+              "steel": 40000,
+              "shards": 145
+            },
+            "seconds": 183978,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 49000,
+              "shards": 178
+            },
+            "seconds": 224862,
+            "requirementsText": "War Academy FC 5 Crystal Armor 7",
+            "bonus": "Marksman Defense: 3.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 2800000,
+              "wood": 2800000,
+              "coal": 560000,
+              "iron": 140000,
+              "steel": 60000,
+              "shards": 216
+            },
+            "seconds": 272540,
+            "requirementsText": "Crystal Armor 8",
+            "bonus": "Marksman Defense: 3.00%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 700000,
+              "iron": 170000,
+              "steel": 75000,
+              "shards": 270
+            },
+            "seconds": 340700,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 5.00%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 4200000,
+              "wood": 4200000,
+              "coal": 840000,
+              "iron": 210000,
+              "steel": 90000,
+              "shards": 324
+            },
+            "seconds": 408840,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 5.00%"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 5000000,
+              "wood": 5000000,
+              "coal": 1000000,
+              "iron": 250000,
+              "steel": 100000,
+              "shards": 388
+            },
+            "seconds": 490608,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 5.00%"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 130000,
+              "shards": 480
+            },
+            "seconds": 606446,
+            "requirementsText": "",
+            "bonus": "Marksman Defense: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "flame-legion",
+        "name": "Flame Legion",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-legion/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 54000,
+              "steel": 23000,
+              "shards": 83
+            },
+            "seconds": 105617,
+            "requirementsText": "War Academy FC 4 Flame Strike 6 Flame Shield 6",
+            "bonus": "Troops Deployment Capacity: 1500"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1300000,
+              "wood": 1300000,
+              "coal": 260000,
+              "iron": 66000,
+              "steel": 28000,
+              "shards": 102
+            },
+            "seconds": 129908,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 1500"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1600000,
+              "wood": 1600000,
+              "coal": 320000,
+              "iron": 81000,
+              "steel": 34000,
+              "shards": 125
+            },
+            "seconds": 158425,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2000"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1900000,
+              "wood": 1900000,
+              "coal": 390000,
+              "iron": 97000,
+              "steel": 41000,
+              "shards": 150
+            },
+            "seconds": 190110,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2000"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 470000,
+              "iron": 110000,
+              "steel": 51000,
+              "shards": 184
+            },
+            "seconds": 232357,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 2900000,
+              "wood": 2900000,
+              "coal": 580000,
+              "iron": 140000,
+              "steel": 62000,
+              "shards": 225
+            },
+            "seconds": 285165,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 710000,
+              "iron": 170000,
+              "steel": 76000,
+              "shards": 276
+            },
+            "seconds": 348536,
+            "requirementsText": "Flame Shield 7",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 4300000,
+              "wood": 4300000,
+              "coal": 860000,
+              "iron": 210000,
+              "steel": 93000,
+              "shards": 334
+            },
+            "seconds": 422468,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 3000"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 5400000,
+              "wood": 5400000,
+              "coal": 1000000,
+              "iron": 270000,
+              "steel": 110000,
+              "shards": 418
+            },
+            "seconds": 528085,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 3500"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 6500000,
+              "wood": 6500000,
+              "coal": 1300000,
+              "iron": 320000,
+              "steel": 130000,
+              "shards": 502
+            },
+            "seconds": 633702,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4000"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 7800000,
+              "wood": 7800000,
+              "coal": 1500000,
+              "iron": 390000,
+              "steel": 160000,
+              "shards": 602
+            },
+            "seconds": 760442,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4000"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 9600000,
+              "wood": 9600000,
+              "coal": 1900000,
+              "iron": 480000,
+              "steel": 200000,
+              "shards": 744
+            },
+            "seconds": 939991,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4500"
+          }
+        ]
+      },
+      {
+        "id": "helios-marksman",
+        "name": "Helios Marksman",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-marksman/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 85000000,
+              "wood": 85000000,
+              "coal": 17000000,
+              "iron": 4200000,
+              "steel": 1000000,
+              "shards": 2236
+            },
+            "seconds": 7892100,
+            "requirementsText": "War Academy FC 5 Flame Tomahawk 12 Flame Protection 12 Flame Legion 12",
+            "bonus": "Other: Unlock XI Helios Marksmen"
+          }
+        ]
+      },
+      {
+        "id": "helios-marksman-training",
+        "name": "Helios Marksman Training",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-marksman-training/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 2500000,
+              "wood": 2500000,
+              "coal": 500000,
+              "iron": 120000,
+              "steel": 30000,
+              "shards": 102
+            },
+            "seconds": 180000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen 1",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 3300000,
+              "wood": 3300000,
+              "coal": 670000,
+              "iron": 160000,
+              "steel": 40000,
+              "shards": 137
+            },
+            "seconds": 243000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 1",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 4600000,
+              "wood": 4600000,
+              "coal": 920000,
+              "iron": 230000,
+              "steel": 55000,
+              "shards": 188
+            },
+            "seconds": 333000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 2",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 75000,
+              "shards": 255
+            },
+            "seconds": 450000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 3",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 8300000,
+              "wood": 8300000,
+              "coal": 1600000,
+              "iron": 410000,
+              "steel": 100000,
+              "shards": 341
+            },
+            "seconds": 603000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 4",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 11000000,
+              "wood": 11000000,
+              "coal": 2200000,
+              "iron": 560000,
+              "steel": 130000,
+              "shards": 459
+            },
+            "seconds": 810000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 5",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 15000000,
+              "wood": 15000000,
+              "coal": 3000000,
+              "iron": 750000,
+              "steel": 180000,
+              "shards": 612
+            },
+            "seconds": 1080000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 6",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 20000000,
+              "wood": 20000000,
+              "coal": 4100000,
+              "iron": 1000000,
+              "steel": 240000,
+              "shards": 836
+            },
+            "seconds": 1476000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 7",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 27000000,
+              "wood": 27000000,
+              "coal": 5500000,
+              "iron": 1300000,
+              "steel": 330000,
+              "shards": 1122
+            },
+            "seconds": 1980000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 8",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 37000000,
+              "wood": 37000000,
+              "coal": 7500000,
+              "iron": 1800000,
+              "steel": 450000,
+              "shards": 1500
+            },
+            "seconds": 2700000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Training 9",
+            "bonus": "Helios Marksman Training Cost Reduction: 5.00% Troops Deployment Capacity: 100"
+          }
+        ]
+      },
+      {
+        "id": "helios-marksman-healing",
+        "name": "Helios Marksman Healing",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-marksman-healing/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 2500000,
+              "wood": 2500000,
+              "coal": 500000,
+              "iron": 120000,
+              "steel": 30000,
+              "shards": 102
+            },
+            "seconds": 180000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen 1",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 3300000,
+              "wood": 3300000,
+              "coal": 670000,
+              "iron": 160000,
+              "steel": 40000,
+              "shards": 137
+            },
+            "seconds": 243000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 1",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 4600000,
+              "wood": 4600000,
+              "coal": 920000,
+              "iron": 230000,
+              "steel": 55000,
+              "shards": 188
+            },
+            "seconds": 333000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 2",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 75000,
+              "shards": 255
+            },
+            "seconds": 450000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 3",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 8300000,
+              "wood": 8300000,
+              "coal": 1600000,
+              "iron": 410000,
+              "steel": 100000,
+              "shards": 341
+            },
+            "seconds": 603000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 4",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 11000000,
+              "wood": 11000000,
+              "coal": 2200000,
+              "iron": 560000,
+              "steel": 130000,
+              "shards": 459
+            },
+            "seconds": 810000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 5",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 15000000,
+              "wood": 15000000,
+              "coal": 3000000,
+              "iron": 750000,
+              "steel": 180000,
+              "shards": 612
+            },
+            "seconds": 1080000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 6",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 20000000,
+              "wood": 20000000,
+              "coal": 4100000,
+              "iron": 1000000,
+              "steel": 240000,
+              "shards": 836
+            },
+            "seconds": 1476000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 7",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 27000000,
+              "wood": 27000000,
+              "coal": 5500000,
+              "iron": 1300000,
+              "steel": 330000,
+              "shards": 1122
+            },
+            "seconds": 1980000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 8",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 37000000,
+              "wood": 37000000,
+              "coal": 7500000,
+              "iron": 1800000,
+              "steel": 450000,
+              "shards": 1500
+            },
+            "seconds": 2700000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen Healing 9",
+            "bonus": "Helios Marksman Healing Cost Reduction: 5% Marksman Attack: 2%"
+          }
+        ]
+      },
+      {
+        "id": "helios-marksman-first-aid",
+        "name": "Helios Marksman First Aid",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-marksman-first-aid/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 62000,
+              "steel": 15000,
+              "shards": 51
+            },
+            "seconds": 90000,
+            "requirementsText": "War Academy FC 5 Helios Marksmen 1",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1600000,
+              "wood": 1600000,
+              "coal": 330000,
+              "iron": 84000,
+              "steel": 20000,
+              "shards": 68
+            },
+            "seconds": 121500,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 270000,
+              "shards": 94
+            },
+            "seconds": 166500,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 3100000,
+              "wood": 3100000,
+              "coal": 620000,
+              "iron": 150000,
+              "steel": 37000,
+              "shards": 127
+            },
+            "seconds": 225000,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 4100000,
+              "wood": 4100000,
+              "coal": 830000,
+              "iron": 200000,
+              "steel": 50000,
+              "shards": 170
+            },
+            "seconds": 301500,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Cost Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 5600000,
+              "wood": 5600000,
+              "coal": 1100000,
+              "iron": 280000,
+              "steel": 67000,
+              "shards": 229
+            },
+            "seconds": 405000,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 7500000,
+              "wood": 7500000,
+              "coal": 1500000,
+              "iron": 370000,
+              "steel": 90000,
+              "shards": 306
+            },
+            "seconds": 540000,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 10000000,
+              "wood": 10000000,
+              "coal": 2000000,
+              "iron": 510000,
+              "steel": 120000,
+              "shards": 418
+            },
+            "seconds": 738000,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 13000000,
+              "wood": 13000000,
+              "coal": 2700000,
+              "iron": 680000,
+              "steel": 160000,
+              "shards": 561
+            },
+            "seconds": 990000,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 18000000,
+              "wood": 18000000,
+              "coal": 3700000,
+              "iron": 930000,
+              "steel": 220000,
+              "shards": 765
+            },
+            "seconds": 1350000,
+            "requirementsText": "",
+            "bonus": "Helios Marksman Healing Time Reduction: 1.50% Marksman Defense: 2%"
+          }
+        ]
+      }
+    ],
+    "lancer": [
+      {
+        "id": "flame-squad-3",
+        "name": "Flame Squad",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-squad-3/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 300000,
+              "wood": 300000,
+              "coal": 60000,
+              "iron": 15000,
+              "steel": 5000,
+              "shards": 16
+            },
+            "seconds": 28800,
+            "requirementsText": "War Academy FC 1",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 480000,
+              "wood": 480000,
+              "coal": 96000,
+              "iron": 24000,
+              "steel": 8000,
+              "shards": 25
+            },
+            "seconds": 46080,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 780000,
+              "wood": 780000,
+              "coal": 150000,
+              "iron": 39000,
+              "steel": 13000,
+              "shards": 41
+            },
+            "seconds": 74880,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 64000,
+              "steel": 21000,
+              "shards": 68
+            },
+            "seconds": 123840,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 33000,
+              "shards": 108
+            },
+            "seconds": 194400,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 200"
+          }
+        ]
+      },
+      {
+        "id": "blazing-armor",
+        "name": "Blazing Armor",
+        "source": "https://www.whiteoutsurvival.wiki/research/blazing-armor/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 800000,
+              "wood": 800000,
+              "coal": 160000,
+              "iron": 40000,
+              "steel": 10000,
+              "shards": 40
+            },
+            "seconds": 72000,
+            "requirementsText": "Flame Squad 3",
+            "bonus": "Lancer Health: 1.50%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1100000,
+              "wood": 1100000,
+              "coal": 220000,
+              "iron": 56000,
+              "steel": 14000,
+              "shards": 56
+            },
+            "seconds": 100800,
+            "requirementsText": "War Academy FC 2",
+            "bonus": "Lancer Health: 1.50%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1400000,
+              "wood": 1400000,
+              "coal": 290000,
+              "iron": 74000,
+              "steel": 18000,
+              "shards": 74
+            },
+            "seconds": 133200,
+            "requirementsText": "",
+            "bonus": "Lancer Health: 3.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 25000,
+              "shards": 102
+            },
+            "seconds": 183600,
+            "requirementsText": "",
+            "bonus": "Lancer Health: 3.00%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2700000,
+              "wood": 2700000,
+              "coal": 540000,
+              "iron": 130000,
+              "steel": 34000,
+              "shards": 136
+            },
+            "seconds": 244800,
+            "requirementsText": "Flame Squad 5",
+            "bonus": "Lancer Health: 3.00%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 3600000,
+              "wood": 3600000,
+              "coal": 730000,
+              "iron": 180000,
+              "steel": 46000,
+              "shards": 184
+            },
+            "seconds": 331200,
+            "requirementsText": "",
+            "bonus": "Lancer Health: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 4900000,
+              "wood": 4900000,
+              "coal": 990000,
+              "iron": 240000,
+              "steel": 62000,
+              "shards": 248
+            },
+            "seconds": 446400,
+            "requirementsText": "",
+            "bonus": "Lancer Health: 5.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 6600000,
+              "wood": 6600000,
+              "coal": 1300000,
+              "iron": 330000,
+              "steel": 83000,
+              "shards": 334
+            },
+            "seconds": 601200,
+            "requirementsText": "",
+            "bonus": "Lancer Health: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "blazing-charge",
+        "name": "Blazing Charge",
+        "source": "https://www.whiteoutsurvival.wiki/research/blazing-charge/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 800000,
+              "wood": 800000,
+              "coal": 160000,
+              "iron": 40000,
+              "steel": 10000,
+              "shards": 40
+            },
+            "seconds": 72000,
+            "requirementsText": "Flame Squad 3",
+            "bonus": "Lancer Lethality: 1.50%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1100000,
+              "wood": 1100000,
+              "coal": 220000,
+              "iron": 56000,
+              "steel": 14000,
+              "shards": 56
+            },
+            "seconds": 100800,
+            "requirementsText": "War Academy FC 2",
+            "bonus": "Lancer Lethality: 1.50%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1400000,
+              "wood": 1400000,
+              "coal": 290000,
+              "iron": 74000,
+              "steel": 18000,
+              "shards": 74
+            },
+            "seconds": 133200,
+            "requirementsText": "",
+            "bonus": "Lancer Lethality: 3.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 2000000,
+              "wood": 2000000,
+              "coal": 400000,
+              "iron": 100000,
+              "steel": 25000,
+              "shards": 102
+            },
+            "seconds": 183600,
+            "requirementsText": "",
+            "bonus": "Lancer Lethality: 3.00%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 2700000,
+              "wood": 2700000,
+              "coal": 540000,
+              "iron": 130000,
+              "steel": 34000,
+              "shards": 136
+            },
+            "seconds": 244800,
+            "requirementsText": "Flame Squad 5",
+            "bonus": "Lancer Lethality: 3.00%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 3600000,
+              "wood": 3600000,
+              "coal": 730000,
+              "iron": 180000,
+              "steel": 46000,
+              "shards": 184
+            },
+            "seconds": 331200,
+            "requirementsText": "",
+            "bonus": "Lancer Lethality: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 4900000,
+              "wood": 4900000,
+              "coal": 990000,
+              "iron": 240000,
+              "steel": 62000,
+              "shards": 248
+            },
+            "seconds": 446400,
+            "requirementsText": "",
+            "bonus": "Lancer Lethality: 5.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 6600000,
+              "wood": 6600000,
+              "coal": 1300000,
+              "iron": 330000,
+              "steel": 83000,
+              "shards": 334
+            },
+            "seconds": 601200,
+            "requirementsText": "",
+            "bonus": "Lancer Lethality: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "blazing-lance",
+        "name": "Blazing Lance",
+        "source": "https://www.whiteoutsurvival.wiki/research/blazing-lance/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 700000,
+              "wood": 700000,
+              "coal": 140000,
+              "iron": 35000,
+              "steel": 15000,
+              "shards": 54
+            },
+            "seconds": 68140,
+            "requirementsText": "War Academy FC 3 Blazing Charge 6",
+            "bonus": "Lancer Attack: 2.00%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 860000,
+              "wood": 860000,
+              "coal": 170000,
+              "iron": 43000,
+              "steel": 18000,
+              "shards": 66
+            },
+            "seconds": 83812,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 2.00%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 52000,
+              "steel": 22000,
+              "shards": 81
+            },
+            "seconds": 102210,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 2.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 63000,
+              "steel": 27000,
+              "shards": 97
+            },
+            "seconds": 122652,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 2.50%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 1500000,
+              "wood": 1500000,
+              "coal": 300000,
+              "iron": 77000,
+              "steel": 33000,
+              "shards": 118
+            },
+            "seconds": 149908,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 2.50%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 1800000,
+              "wood": 1800000,
+              "coal": 370000,
+              "iron": 94000,
+              "steel": 40000,
+              "shards": 145
+            },
+            "seconds": 183978,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 49000,
+              "shards": 178
+            },
+            "seconds": 224862,
+            "requirementsText": "War Academy FC 5 Blazing Charge 7",
+            "bonus": "Lancer Attack: 3.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 2800000,
+              "wood": 2800000,
+              "coal": 560000,
+              "iron": 140000,
+              "steel": 60000,
+              "shards": 216
+            },
+            "seconds": 272540,
+            "requirementsText": "Blazing Charge 8",
+            "bonus": "Lancer Attack: 3.00%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 700000,
+              "iron": 170000,
+              "steel": 75000,
+              "shards": 270
+            },
+            "seconds": 340700,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 5.00%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 4200000,
+              "wood": 4200000,
+              "coal": 840000,
+              "iron": 210000,
+              "steel": 90000,
+              "shards": 324
+            },
+            "seconds": 408840,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 5.00%"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 5000000,
+              "wood": 5000000,
+              "coal": 1000000,
+              "iron": 250000,
+              "steel": 100000,
+              "shards": 388
+            },
+            "seconds": 490608,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 5.00%"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 130000,
+              "shards": 480
+            },
+            "seconds": 606446,
+            "requirementsText": "",
+            "bonus": "Lancer Attack: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "blazing-guardian",
+        "name": "Blazing Guardian",
+        "source": "https://www.whiteoutsurvival.wiki/research/blazing-guardian/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 700000,
+              "wood": 700000,
+              "coal": 140000,
+              "iron": 35000,
+              "steel": 15000,
+              "shards": 54
+            },
+            "seconds": 68140,
+            "requirementsText": "War Academy FC 3 Blazing Armor 6",
+            "bonus": "Lancer Defense: 2.00%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 860000,
+              "wood": 860000,
+              "coal": 170000,
+              "iron": 43000,
+              "steel": 18000,
+              "shards": 66
+            },
+            "seconds": 83812,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 2.00%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 52000,
+              "steel": 22000,
+              "shards": 81
+            },
+            "seconds": 102210,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 2.00%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 63000,
+              "steel": 27000,
+              "shards": 97
+            },
+            "seconds": 122652,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 2.50%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 1500000,
+              "wood": 1500000,
+              "coal": 300000,
+              "iron": 77000,
+              "steel": 33000,
+              "shards": 118
+            },
+            "seconds": 149908,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 2.50%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 1800000,
+              "wood": 1800000,
+              "coal": 370000,
+              "iron": 94000,
+              "steel": 40000,
+              "shards": 145
+            },
+            "seconds": 183978,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 3.00%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 49000,
+              "shards": 178
+            },
+            "seconds": 224862,
+            "requirementsText": "War Academy FC 5 Blazing Armor 7",
+            "bonus": "Lancer Defense: 3.00%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 2800000,
+              "wood": 2800000,
+              "coal": 560000,
+              "iron": 140000,
+              "steel": 60000,
+              "shards": 216
+            },
+            "seconds": 272540,
+            "requirementsText": "Blazing Armor 8",
+            "bonus": "Lancer Defense: 3.00%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 700000,
+              "iron": 170000,
+              "steel": 75000,
+              "shards": 270
+            },
+            "seconds": 340700,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 5.00%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 4200000,
+              "wood": 4200000,
+              "coal": 840000,
+              "iron": 210000,
+              "steel": 90000,
+              "shards": 324
+            },
+            "seconds": 408840,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 5.00%"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 5000000,
+              "wood": 5000000,
+              "coal": 1000000,
+              "iron": 250000,
+              "steel": 100000,
+              "shards": 388
+            },
+            "seconds": 490608,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 5.00%"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 130000,
+              "shards": 480
+            },
+            "seconds": 606446,
+            "requirementsText": "",
+            "bonus": "Lancer Defense: 5.00%"
+          }
+        ]
+      },
+      {
+        "id": "flame-legion-3",
+        "name": "Flame Legion",
+        "source": "https://www.whiteoutsurvival.wiki/research/flame-legion-3/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 1000000,
+              "wood": 1000000,
+              "coal": 210000,
+              "iron": 54000,
+              "steel": 23000,
+              "shards": 83
+            },
+            "seconds": 105617,
+            "requirementsText": "War Academy FC 4 Blazing Armor 6 Blazing Charge 6",
+            "bonus": "Troops Deployment Capacity: 1500"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1300000,
+              "wood": 1300000,
+              "coal": 260000,
+              "iron": 66000,
+              "steel": 28000,
+              "shards": 102
+            },
+            "seconds": 129908,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 1500"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 1600000,
+              "wood": 1600000,
+              "coal": 320000,
+              "iron": 81000,
+              "steel": 34000,
+              "shards": 125
+            },
+            "seconds": 158425,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2000"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 1900000,
+              "wood": 1900000,
+              "coal": 390000,
+       "iron": 97000,
+              "steel": 41000,
+              "shards": 150
+            },
+            "seconds": 190110,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2000"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 230000,
+              "wood": 2300000,
+              "coal": 47000,
+              "iron": 110000,
+              "steel": 51000,
+              "shards": 184
+            },
+            "seconds": 232357,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 2900000,
+              "wood": 2900000,
+              "coal": 580000,
+              "iron": 140000,
+              "steel": 62000,
+              "shards": 225
+            },
+            "seconds": 285165,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 3500000,
+              "wood": 3500000,
+              "coal": 710000,
+              "iron": 170000,
+              "steel": 76000,
+              "shards": 276
+            },
+            "seconds": 348536,
+            "requirementsText": "Blazing Charge 7",
+            "bonus": "Troops Deployment Capacity: 2500"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 4300000,
+              "wood": 4300000,
+              "coal": 860000,
+              "iron": 210000,
+              "steel": 93000,
+              "shards": 334
+            },
+            "seconds": 422468,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 3000"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 5400000,
+              "wood": 5400000,
+              "coal": 1000000,
+              "iron": 270000,
+              "steel": 110000,
+              "shards": 418
+            },
+            "seconds": 528085,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 3500"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 6500000,
+              "wood": 6500000,
+              "coal": 1300000,
+              "iron": 320000,
+              "steel": 130000,
+              "shards": 502
+            },
+            "seconds": 633702,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4000"
+          },
+          {
+            "level": 11,
+            "cost": {
+              "meat": 7800000,
+              "wood": 7800000,
+              "coal": 1500000,
+              "iron": 390000,
+              "steel": 160000,
+              "shards": 602
+            },
+            "seconds": 760442,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4000"
+          },
+          {
+            "level": 12,
+            "cost": {
+              "meat": 9600000,
+              "wood": 9600000,
+              "coal": 1900000,
+              "iron": 480000,
+              "steel": 200000,
+              "shards": 744
+            },
+            "seconds": 939991,
+            "requirementsText": "",
+            "bonus": "Troops Deployment Capacity: 4500"
+          }
+        ]
+      },
+      {
+        "id": "helios-lancer",
+        "name": "Helios Lancer",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-lancer/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 85000000,
+              "wood": 85000000,
+              "coal": 17000000,
+              "iron": 4200000,
+              "steel": 1000000,
+              "shards": 2236
+            },
+            "seconds": 7892100,
+            "requirementsText": "War Academy FC 5 Flame Tomahawk 12 Flame Protection 12 Flame Legion 12",
+            "bonus": "Other: Unlock XI Helios Lancer"
+          }
+        ]
+      },
+      {
+        "id": "helios-lancer-training",
+        "name": "Helios Lancer Training",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-lancer-training/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 2500000,
+              "wood": 2500000,
+              "coal": 500000,
+              "iron": 120000,
+              "steel": 30000,
+              "shards": 102
+            },
+            "seconds": 180000,
+            "requirementsText": "War Academy FC 5 Helios Lancer 1",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 3300000,
+              "wood": 3300000,
+              "coal": 670000,
+              "iron": 160000,
+              "steel": 40000,
+              "shards": 137
+            },
+            "seconds": 243000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.1",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 4600000,
+              "wood": 4600000,
+              "coal": 920000,
+              "iron": 230000,
+              "steel": 55000,
+              "shards": 188
+            },
+            "seconds": 333000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.2",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 75000,
+              "shards": 255
+            },
+            "seconds": 450000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.3",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 8300000,
+              "wood": 8300000,
+              "coal": 1600000,
+              "iron": 410000,
+              "steel": 100000,
+              "shards": 341
+            },
+            "seconds": 603000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.4",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 11000000,
+              "wood": 11000000,
+              "coal": 2200000,
+              "iron": 560000,
+              "steel": 130000,
+              "shards": 459
+            },
+            "seconds": 810000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.5",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 15000000,
+              "wood": 15000000,
+              "coal": 3000000,
+              "iron": 750000,
+              "steel": 180000,
+              "shards": 612
+            },
+            "seconds": 1080000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.6",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 20000000,
+              "wood": 20000000,
+              "coal": 4100000,
+              "iron": 1000000,
+              "steel": 240000,
+              "shards": 836
+            },
+            "seconds": 1476000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.7",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 27000000,
+              "wood": 27000000,
+              "coal": 5500000,
+              "iron": 1300000,
+              "steel": 330000,
+              "shards": 561
+            },
+            "seconds": 1980000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.8",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 37000000,
+              "wood": 37000000,
+              "coal": 7500000,
+              "iron": 1800000,
+              "steel": 450000,
+              "shards": 1500
+            },
+            "seconds": 2700000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Training Lv.9",
+            "bonus": "Helios Lancer Training Cost Reduction: 5% Troops Deployment Capacity: 100"
+          }
+        ]
+      },
+      {
+        "id": "helios-lancer-healing",
+        "name": "Helios Lancer Healing",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-lancer-healing/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 2500000,
+              "wood": 2500000,
+              "coal": 500000,
+              "iron": 120000,
+              "steel": 30000,
+              "shards": 102
+            },
+            "seconds": 180000,
+            "requirementsText": "War Academy FC 5 Helios Lancer 1",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 3300000,
+              "wood": 3300000,
+              "coal": 670000,
+              "iron": 160000,
+              "steel": 40000,
+              "shards": 137
+            },
+            "seconds": 243000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.1",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 4600000,
+              "wood": 4600000,
+              "coal": 920000,
+              "iron": 230000,
+              "steel": 55000,
+              "shards": 188
+            },
+            "seconds": 333000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.2",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 6200000,
+              "wood": 6200000,
+              "coal": 1200000,
+              "iron": 310000,
+              "steel": 75000,
+              "shards": 255
+            },
+            "seconds": 450000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.3",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 8300000,
+              "wood": 8300000,
+              "coal": 1600000,
+              "iron": 410000,
+              "steel": 100000,
+              "shards": 341
+            },
+            "seconds": 603000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.4",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 11000000,
+              "wood": 11000000,
+              "coal": 2200000,
+              "iron": 560000,
+              "steel": 130000,
+              "shards": 459
+            },
+            "seconds": 810000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.5",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 15000000,
+              "wood": 15000000,
+              "coal": 3000000,
+              "iron": 750000,
+              "steel": 180000,
+              "shards": 612
+            },
+            "seconds": 1080000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.6",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 20000000,
+              "wood": 20000000,
+              "coal": 4100000,
+              "iron": 1000000,
+              "steel": 240000,
+              "shards": 836
+            },
+            "seconds": 1476000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.7",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 27000000,
+              "wood": 27000000,
+              "coal": 5500000,
+              "iron": 1300000,
+              "steel": 330000,
+              "shards": 1122
+            },
+            "seconds": 1980000,
+            "requirementsText": "War AcademyFC 5 Helios Lancer Healing Lv.8",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 37000000,
+              "wood": 37000000,
+              "coal": 7500000,
+              "iron": 1800000,
+              "steel": 450000,
+              "shards": 1500
+            },
+            "seconds": 2700000,
+            "requirementsText": "War Academy FC 5 Helios Lancer Healing Lv.9",
+            "bonus": "Helios Lancer Healing Cost Reduction: 5% Lancer Attack: 2%"
+          }
+        ]
+      },
+      {
+        "id": "helios-lancer-first-aid",
+        "name": "Helios Lancer First Aid",
+        "source": "https://www.whiteoutsurvival.wiki/research/helios-lancer-first-aid/",
+        "levels": [
+          {
+            "level": 1,
+            "cost": {
+              "meat": 1200000,
+              "wood": 1200000,
+              "coal": 250000,
+              "iron": 62000,
+              "steel": 15000,
+              "shards": 51
+            },
+            "seconds": 90000,
+            "requirementsText": "War Academy FC 5 Helios Lancer 1",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 2,
+            "cost": {
+              "meat": 1600000,
+              "wood": 1600000,
+              "coal": 330000,
+              "iron": 84000,
+              "steel": 20000,
+              "shards": 68
+            },
+            "seconds": 121500,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 3,
+            "cost": {
+              "meat": 2300000,
+              "wood": 2300000,
+              "coal": 460000,
+              "iron": 110000,
+              "steel": 27000,
+              "shards": 94
+            },
+            "seconds": 166500,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 4,
+            "cost": {
+              "meat": 3100000,
+              "wood": 3100000,
+              "coal": 620000,
+              "iron": 150000,
+              "steel": 37000,
+              "shards": 127
+            },
+            "seconds": 225000,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 5,
+            "cost": {
+              "meat": 4100000,
+              "wood": 4100000,
+              "coal": 830000,
+              "iron": 200000,
+              "steel": 50000,
+              "shards": 170
+            },
+            "seconds": 301500,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 6,
+            "cost": {
+              "meat": 5600000,
+              "wood": 5600000,
+              "coal": 1100000,
+              "iron": 280000,
+              "steel": 67000,
+              "shards": 229
+            },
+            "seconds": 405000,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 7,
+            "cost": {
+              "meat": 7500000,
+              "wood": 7500000,
+              "coal": 1500000,
+              "iron": 370000,
+              "steel": 90000,
+              "shards": 306
+            },
+            "seconds": 540000,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 8,
+            "cost": {
+              "meat": 10000000,
+              "wood": 10000000,
+              "coal": 2000000,
+              "iron": 510000,
+              "steel": 120000,
+              "shards": 418
+            },
+            "seconds": 738000,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 9,
+            "cost": {
+              "meat": 13000000,
+              "wood": 13000000,
+              "coal": 2700000,
+              "iron": 680000,
+              "steel": 160000,
+              "shards": 561
+            },
+            "seconds": 990000,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          },
+          {
+            "level": 10,
+            "cost": {
+              "meat": 18000000,
+              "wood": 18000000,
+              "coal": 3700000,
+              "iron": 930000,
+              "steel": 220000,
+              "shards": 765
+            },
+            "seconds": 1350000,
+            "requirementsText": "",
+            "bonus": "Helios Lancer Healing Time Reduction: 1.5% Lancer Defense: 2%"
+          }
+        ]
+      }
+    ]
+  },
+  "building": [
+    {
+      "label": "FC 1",
+      "cost": {},
+      "seconds": 2
+    },
+    {
+      "label": "FC 1-1",
+      "cost": {
+        "meat": 36000000,
+        "wood": 36000000,
+        "coal": 7200000,
+        "iron": 1800000,
+        "fc": 71
+      },
+      "seconds": 155520
+    },
+    {
+      "label": "FC 1-2",
+      "cost": {
+        "meat": 36000000,
+        "wood": 36000000,
+        "coal": 7200000,
+        "iron": 1800000,
+        "fc": 71
+      },
+      "seconds": 155520
+    },
+    {
+      "label": "FC 1-3",
+      "cost": {
+        "meat": 36000000,
+        "wood": 36000000,
+        "coal": 7200000,
+        "iron": 1800000,
+        "fc": 71
+      },
+      "seconds": 155520
+    },
+    {
+      "label": "FC 1-4",
+      "cost": {
+        "meat": 36000000,
+        "wood": 36000000,
+        "coal": 7200000,
+        "iron": 1800000,
+        "fc": 71
+      },
+      "seconds": 155520
+    },
+    {
+      "label": "FC 2",
+      "cost": {
+        "meat": 36000000,
+        "wood": 36000000,
+        "coal": 7200000,
+        "iron": 1800000,
+        "fc": 71
+      },
+      "seconds": 155520
+    },
+    {
+      "label": "FC 2-1",
+      "cost": {
+        "meat": 39000000,
+        "wood": 39000000,
+        "coal": 7900000,
+        "iron": 1900000,
+        "fc": 107
+      },
+      "seconds": 190080
+    },
+    {
+      "label": "FC 2-2",
+      "cost": {
+        "meat": 39000000,
+        "wood": 39000000,
+        "coal": 7900000,
+        "iron": 1900000,
+        "fc": 107
+      },
+      "seconds": 190080
+    },
+    {
+      "label": "FC 2-3",
+      "cost": {
+        "meat": 39000000,
+        "wood": 39000000,
+        "coal": 7900000,
+        "iron": 1900000,
+        "fc": 107
+      },
+      "seconds": 190080
+    },
+    {
+      "label": "FC 2-4",
+      "cost": {
+        "meat": 39000000,
+        "wood": 39000000,
+        "coal": 7900000,
+        "iron": 1900000,
+        "fc": 107
+      },
+      "seconds": 190080
+    },
+    {
+      "label": "FC 3",
+      "cost": {
+        "meat": 39000000,
+        "wood": 39000000,
+        "coal": 7900000,
+        "iron": 1900000,
+        "fc": 107
+      },
+      "seconds": 190080
+    },
+    {
+      "label": "FC 3-1",
+      "cost": {
+        "meat": 41000000,
+        "wood": 41000000,
+        "coal": 8200000,
+        "iron": 2000000,
+        "fc": 126
+      },
+      "seconds": 207360
+    },
+    {
+      "label": "FC 3-2",
+      "cost": {
+        "meat": 41000000,
+        "wood": 41000000,
+        "coal": 8200000,
+        "iron": 2000000,
+        "fc": 126
+      },
+      "seconds": 207360
+    },
+    {
+      "label": "FC 3-3",
+      "cost": {
+        "meat": 41000000,
+        "wood": 41000000,
+        "coal": 8200000,
+        "iron": 2000000,
+        "fc": 126
+      },
+      "seconds": 207360
+    },
+    {
+      "label": "FC 3-4",
+      "cost": {
+        "meat": 41000000,
+        "wood": 41000000,
+        "coal": 8200000,
+        "iron": 2000000,
+        "fc": 126
+      },
+      "seconds": 207360
+    },
+    {
+      "label": "FC 4",
+      "cost": {
+        "meat": 41000000,
+        "wood": 41000000,
+        "coal": 8200000,
+        "iron": 2000000,
+        "fc": 126
+      },
+      "seconds": 207360
+    },
+    {
+      "label": "FC 4-1",
+      "cost": {
+        "meat": 42000000,
+        "wood": 42000000,
+        "coal": 8400000,
+        "iron": 2100000,
+        "fc": 150
+      },
+      "seconds": 241920
+    },
+    {
+      "label": "FC 4-2",
+      "cost": {
+        "meat": 42000000,
+        "wood": 42000000,
+        "coal": 8400000,
+        "iron": 2100000,
+  "fc": 150
+      },
+      "seconds": 241920
+    },
+    {
+      "label": "FC 4-3",
+      "cost": {
+        "meat": 42000000,
+        "wood": 42000000,
+        "coal": 8400000,
+        "iron": 2100000,
+        "fc": 150
+      },
+      "seconds": 241920
+    },
+    {
+      "label": "FC 4-4",
+      "cost": {
+        "meat": 42000000,
+        "wood": 42000000,
+        "coal": 8400000,
+        "iron": 2100000,
+        "fc": 150
+      },
+      "seconds": 241920
+    },
+    {
+      "label": "FC 5",
+      "cost": {
+        "meat": 42000000,
+        "wood": 42000000,
+        "coal": 8400000,
+        "iron": 2100000,
+        "fc": 150
+      },
+      "seconds": 241920
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "verified": "2026-10-04",
+  "sources": [
+    "https://www.whiteoutsurvival.wiki/ja/hero-gears/%E8%8B%B1%E9%9B%84%E8%A3%85%E5%82%99%E7%A5%9E%E8%A9%B1/",
+    "https://www.whiteoutsurvival.wiki/hero-gears/hero-gear/",
+    "https://www.whiteoutsurvival.wiki/ja/items/%E5%BC%B7%E5%8C%96%E7%B5%8C%E9%A8%93%E5%80%A4%E3%83%91%E3%83%BC%E3%83%84/"
+  ],
+  "xp_chart": "https://gom-s3-user-avatar.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/11/IMG_3270.png",
+  "note": "Official chart by TAMAGO, including Lv20→21 = 3500 XP; integer mastery costs aggregate five sub-stages. Red Lv1 conversion already completed and not included. Sub-stage costs verified against the official Hero Master Forging table on 2026-10-04; gear costs are not evenly divided.",
+  "mythic": [
+    {
+      "xp": 0,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 0,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2550,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2650,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2750,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2850,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 2950,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3050,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3150,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3250,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3350,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 0,
+      "mithril": 10,
+      "gear": 3
+    },
+    {
+      "xp": 3500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3550,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3650,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3750,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3850,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 3950,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4050,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4150,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4250,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4350,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4400,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 0,
+      "mithril": 20,
+      "gear": 5
+    },
+    {
+      "xp": 4450,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4550,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4650,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4750,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4850,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 4950,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5050,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5150,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5250,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5350,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 0,
+      "mithril": 30,
+      "gear": 5
+    },
+    {
+      "xp": 5500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 5900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6400,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 6900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 0,
+      "mithril": 40,
+      "gear": 10
+    },
+    {
+      "xp": 7500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 7900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8400,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8500,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8600,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8700,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8800,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 8900,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 9000,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 9100,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 9200,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 9300,
+      "mithril": 0,
+      "gear": 0
+    },
+    {
+      "xp": 0,
+      "mithril": 50,
+      "gear": 10
+    }
+  ],
+  "forge": [
+    {
+      "stone": 0,
+      "gear": 0
+    },
+    {
+      "stone": 10,
+      "gear": 0
+    },
+    {
+      "stone": 20,
+      "gear": 0
+    },
+    {
+      "stone": 30,
+      "gear": 0
+    },
+    {
+      "stone": 40,
+      "gear": 0
+    },
+    {
+      "stone": 50,
+      "gear": 0
+    },
+    {
+      "stone": 60,
+      "gear": 0
+    },
+    {
+      "stone": 70,
+      "gear": 0
+    },
+    {
+      "stone": 80,
+      "gear": 0
+    },
+    {
+      "stone": 90,
+      "gear": 0
+    },
+    {
+      "stone": 100,
+      "gear": 0
+    },
+    {
+      "stone": 110,
+      "gear": 1
+    },
+    {
+      "stone": 120,
+      "gear": 2
+    },
+    {
+      "stone": 130,
+      "gear": 3
+    },
+    {
+      "stone": 140,
+      "gear": 4
+    },
+    {
+      "stone": 150,
+      "gear": 5
+    },
+    {
+      "stone": 160,
+      "gear": 6
+    },
+    {
+      "stone": 170,
+      "gear": 7
+    },
+    {
+      "stone": 180,
+      "gear": 8
+    },
+    {
+      "stone": 190,
+      "gear": 9
+    },
+    {
+      "stone": 200,
+      "gear": 10
+    }
+  ],
+  "forgeStages": {
+    "50": {
+      "stone": 20,
+      "gear": 0
+    },
+    "51": {
+      "stone": 22,
+      "gear": 0
+    },
+    "52": {
+      "stone": 22,
+      "gear": 0
+    },
+    "53": {
+      "stone": 22,
+      "gear": 0
+    },
+    "54": {
+      "stone": 22,
+      "gear": 0
+    },
+    "55": {
+      "stone": 22,
+      "gear": 1
+    },
+    "56": {
+      "stone": 24,
+      "gear": 0
+    },
+    "57": {
+      "stone": 24,
+      "gear": 0
+    },
+    "58": {
+      "stone": 24,
+      "gear": 1
+    },
+    "59": {
+      "stone": 24,
+      "gear": 0
+    },
+    "60": {
+      "stone": 24,
+      "gear": 1
+    },
+    "61": {
+      "stone": 26,
+      "gear": 0
+    },
+    "62": {
+      "stone": 26,
+      "gear": 1
+    },
+    "63": {
+      "stone": 26,
+      "gear": 0
+    },
+    "64": {
+      "stone": 26,
+      "gear": 1
+    },
+    "65": {
+      "stone": 26,
+      "gear": 1
+    },
+    "66": {
+      "stone": 28,
+      "gear": 0
+    },
+    "67": {
+      "stone": 28,
+      "gear": 1
+    },
+    "68": {
+      "stone": 28,
+      "gear": 1
+    },
+    "69": {
+      "stone": 28,
+      "gear": 1
+    },
+    "70": {
+      "stone": 28,
+      "gear": 1
+    },
+    "71": {
+      "stone": 30,
+      "gear": 1
+    },
+    "72": {
+      "stone": 30,
+      "gear": 1
+    },
+    "73": {
+      "stone": 30,
+      "gear": 1
+    },
+    "74": {
+      "stone": 30,
+      "gear": 1
+    },
+    "75": {
+      "stone": 30,
+      "gear": 1
+    },
+    "76": {
+      "stone": 32,
+      "gear": 1
+    },
+    "77": {
+      "stone": 32,
+      "gear": 1
+    },
+    "78": {
+      "stone": 32,
+      "gear": 1
+    },
+    "79": {
+      "stone": 32,
+      "gear": 1
+    },
+    "80": {
+      "stone": 32,
+      "gear": 2
+    },
+    "81": {
+      "stone": 34,
+      "gear": 1
+    },
+    "82": {
+      "stone": 34,
+      "gear": 1
+    },
+    "83": {
+      "stone": 34,
+      "gear": 2
+    },
+    "84": {
+      "stone": 34,
+      "gear": 1
+    },
+    "85": {
+      "stone": 34,
+      "gear": 2
+    },
+    "86": {
+      "stone": 36,
+      "gear": 1
+    },
+    "87": {
+      "stone": 36,
+      "gear": 2
+    },
+    "88": {
+      "stone": 36,
+      "gear": 1
+    },
+    "89": {
+      "stone": 36,
+      "gear": 2
+    },
+    "90": {
+      "stone": 36,
+      "gear": 2
+    },
+    "91": {
+      "stone": 38,
+      "gear": 1
+    },
+    "92": {
+      "stone": 38,
+      "gear": 2
+    },
+    "93": {
+      "stone": 38,
+      "gear": 2
+    },
+    "94": {
+      "stone": 38,
+      "gear": 2
+    },
+    "95": {
+      "stone": 38,
+      "gear": 2
+    },
+    "96": {
+      "stone": 40,
+      "gear": 2
+    },
+    "97": {
+      "stone": 40,
+      "gear": 2
+    },
+    "98": {
+      "stone": 40,
+      "gear": 2
+    },
+    "99": {
+      "stone": 40,
+      "gear": 2
+    },
+    "100": {
+      "stone": 40,
+      "gear": 2
+    }
+  }
+}

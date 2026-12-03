@@ -1,0 +1,561 @@
+{
+  "source": "https://www.whiteoutsurvival.wiki/ja/wos-calculator/chief-charms-ja/",
+  "api": "https://www.whiteoutsurvival.wiki/wp-json/wos/v1/calculator/chief-charms/levels",
+  "verified": "2026-10-05",
+  "unit": "Cost from previous integer level to this integer level. Intermediate stages summed.",
+  "costs": [
+    {
+      "guide": 0,
+      "design": 0,
+      "secret": 0
+    },
+    {
+      "guide": 5,
+      "design": 5,
+      "secret": 0
+    },
+    {
+      "guide": 40,
+      "design": 15,
+      "secret": 0
+    },
+    {
+      "guide": 60,
+      "design": 40,
+      "secret": 0
+    },
+    {
+      "guide": 80,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "guide": 100,
+      "design": 200,
+      "secret": 0
+    },
+    {
+      "guide": 120,
+      "design": 300,
+      "secret": 0
+    },
+    {
+      "guide": 140,
+      "design": 400,
+      "secret": 0
+    },
+    {
+      "guide": 200,
+      "design": 400,
+      "secret": 0
+    },
+    {
+      "guide": 300,
+      "design": 400,
+      "secret": 0
+    },
+    {
+      "guide": 420,
+      "design": 420,
+      "secret": 0
+    },
+    {
+      "guide": 560,
+      "design": 420,
+      "secret": 0
+    },
+    {
+      "guide": 580,
+      "design": 450,
+      "secret": 15
+    },
+    {
+      "guide": 580,
+      "design": 450,
+      "secret": 30
+    },
+    {
+      "guide": 600,
+      "design": 500,
+      "secret": 45
+    },
+ {
+      "guide": 600,
+      "design": 500,
+      "secret": 70
+    },
+    {
+      "guide": 650,
+      "design": 550,
+      "secret": 100
+    },
+    {
+      "guide": 765,
+      "design": 630,
+      "secret": 135
+    },
+    {
+      "guide": 1300,
+      "design": 1130,
+      "secret": 180
+    }
+  ],
+  "stages": [
+    {
+      "value": 0,
+      "guide": 0,
+      "design": 0,
+      "secret": 0
+    },
+    {
+      "value": 1.0,
+      "guide": 5,
+      "design": 5,
+      "secret": 0
+    },
+    {
+      "value": 2.0,
+      "guide": 40,
+      "design": 15,
+      "secret": 0
+    },
+    {
+      "value": 3.0,
+      "guide": 60,
+      "design": 40,
+      "secret": 0
+    },
+    {
+      "value": 4.0,
+      "guide": 80,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 4.1,
+      "guide": 25,
+      "design": 50,
+      "secret": 0
+    },
+    {
+      "value": 4.2,
+      "guide": 25,
+      "design": 50,
+      "secret": 0
+    },
+    {
+      "value": 4.3,
+      "guide": 25,
+      "design": 50,
+      "secret": 0
+    },
+    {
+      "value": 5.0,
+      "guide": 25,
+      "design": 50,
+      "secret": 0
+    },
+    {
+      "value": 5.1,
+      "guide": 30,
+      "design": 75,
+      "secret": 0
+    },
+    {
+      "value": 5.2,
+      "guide": 30,
+      "design": 75,
+      "secret": 0
+    },
+    {
+      "value": 5.3,
+      "guide": 30,
+      "design": 75,
+      "secret": 0
+    },
+    {
+      "value": 6.0,
+      "guide": 30,
+      "design": 75,
+      "secret": 0
+    },
+    {
+      "value": 6.1,
+      "guide": 35,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 6.2,
+      "guide": 35,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 6.3,
+      "guide": 35,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 7.0,
+      "guide": 35,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 7.1,
+      "guide": 50,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 7.2,
+      "guide": 50,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 7.3,
+      "guide": 50,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 8.0,
+      "guide": 50,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 8.1,
+      "guide": 75,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 8.2,
+      "guide": 75,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 8.3,
+      "guide": 75,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 9.0,
+      "guide": 75,
+      "design": 100,
+      "secret": 0
+    },
+    {
+      "value": 9.1,
+      "guide": 105,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 9.2,
+      "guide": 105,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 9.3,
+      "guide": 105,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 10.0,
+      "guide": 105,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 10.1,
+      "guide": 140,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 10.2,
+      "guide": 140,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 10.3,
+      "guide": 140,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 11.0,
+      "guide": 140,
+      "design": 105,
+      "secret": 0
+    },
+    {
+      "value": 11.1,
+      "guide": 116,
+      "design": 90,
+      "secret": 3
+    },
+    {
+      "value": 11.2,
+      "guide": 116,
+      "design": 90,
+      "secret": 3
+    },
+    {
+      "value": 11.3,
+      "guide": 116,
+      "design": 90,
+      "secret": 3
+    },
+    {
+      "value": 11.4,
+      "guide": 116,
+      "design": 90,
+      "secret": 3
+    },
+    {
+      "value": 12.0,
+      "guide": 116,
+      "design": 90,
+      "secret": 3
+    },
+    {
+      "value": 12.1,
+      "guide": 116,
+      "design": 90,
+      "secret": 6
+    },
+    {
+      "value": 12.2,
+      "guide": 116,
+      "design": 90,
+      "secret": 6
+    },
+    {
+      "value": 12.3,
+      "guide": 116,
+      "design": 90,
+      "secret": 6
+    },
+    {
+      "value": 12.4,
+      "guide": 116,
+      "design": 90,
+      "secret": 6
+    },
+    {
+      "value": 13.0,
+      "guide": 116,
+      "design": 90,
+      "secret": 6
+    },
+    {
+      "value": 13.1,
+      "guide": 120,
+      "design": 100,
+      "secret": 9
+    },
+    {
+      "value": 13.2,
+      "guide": 120,
+      "design": 100,
+      "secret": 9
+    },
+    {
+      "value": 13.3,
+      "guide": 120,
+      "design": 100,
+      "secret": 9
+    },
+    {
+      "value": 13.4,
+      "guide": 120,
+      "design": 100,
+      "secret": 9
+    },
+    {
+      "value": 14.0,
+      "guide": 120,
+      "design": 100,
+      "secret": 9
+    },
+    {
+      "value": 14.1,
+      "guide": 120,
+      "design": 100,
+      "secret": 14
+    },
+    {
+      "value": 14.2,
+      "guide": 120,
+      "design": 100,
+      "secret": 14
+    },
+    {
+      "value": 14.3,
+      "guide": 120,
+      "design": 100,
+      "secret": 14
+    },
+    {
+      "value": 14.4,
+      "guide": 120,
+      "design": 100,
+      "secret": 14
+    },
+    {
+      "value": 15.0,
+      "guide": 120,
+      "design": 100,
+      "secret": 14
+    },
+    {
+      "value": 15.1,
+      "guide": 130,
+      "design": 110,
+      "secret": 20
+    },
+    {
+      "value": 15.2,
+      "guide": 130,
+      "design": 110,
+      "secret": 20
+    },
+    {
+      "value": 15.3,
+      "guide": 130,
+      "design": 110,
+      "secret": 20
+    },
+    {
+      "value": 15.4,
+      "guide": 130,
+      "design": 110,
+      "secret": 20
+    },
+    {
+      "value": 16.0,
+      "guide": 130,
+      "design": 110,
+      "secret": 20
+    },
+    {
+      "value": 16.1,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.2,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.3,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.4,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.5,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.6,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.7,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 16.8,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 17.0,
+      "guide": 85,
+      "design": 70,
+      "secret": 15
+    },
+    {
+      "value": 17.1,
+      "guide": 100,
+      "design": 90,
+      "secret": 20
+    },
+    {
+      "value": 17.2,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 17.3,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 17.4,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 17.5,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 17.6,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 17.7,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 17.8,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    },
+    {
+      "value": 18.0,
+      "guide": 150,
+      "design": 130,
+      "secret": 20
+    }
+  ]
+}

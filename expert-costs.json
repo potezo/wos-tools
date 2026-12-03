@@ -1,0 +1,9297 @@
+{
+  "verified": "2026-09-11",
+  "experts": [
+    {
+      "id": "romulus",
+      "name": "ロムルス",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%83%AD%E3%83%A0%E3%83%AB%E3%82%B9/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 1100,
+          "sigil": 0
+        },
+        {
+          "xp": 1160,
+          "sigil": 0
+        },
+        {
+          "xp": 1210,
+          "sigil": 0
+        },
+        {
+          "xp": 1270,
+          "sigil": 0
+        },
+        {
+          "xp": 1320,
+          "sigil": 0
+        },
+        {
+          "xp": 1430,
+          "sigil": 0
+        },
+        {
+          "xp": 1540,
+          "sigil": 0
+        },
+        {
+          "xp": 1650,
+          "sigil": 0
+        },
+        {
+          "xp": 1760,
+          "sigil": 20
+        },
+        {
+          "xp": 1870,
+          "sigil": 0
+        },
+        {
+          "xp": 1980,
+          "sigil": 0
+        },
+        {
+          "xp": 2090,
+          "sigil": 0
+        },
+        {
+          "xp": 2200,
+          "sigil": 0
+        },
+        {
+          "xp": 2310,
+          "sigil": 0
+        },
+        {
+          "xp": 2420,
+          "sigil": 0
+        },
+        {
+          "xp": 2530,
+          "sigil": 0
+        },
+        {
+          "xp": 2640,
+          "sigil": 0
+        },
+        {
+          "xp": 2750,
+          "sigil": 0
+        },
+        {
+          "xp": 2860,
+          "sigil": 40
+        },
+        {
+          "xp": 2970,
+          "sigil": 0
+        },
+        {
+          "xp": 3080,
+          "sigil": 0
+        },
+        {
+          "xp": 3190,
+          "sigil": 0
+        },
+        {
+          "xp": 3300,
+          "sigil": 0
+        },
+        {
+          "xp": 3410,
+          "sigil": 0
+        },
+        {
+          "xp": 3520,
+          "sigil": 0
+        },
+        {
+          "xp": 3630,
+          "sigil": 0
+        },
+        {
+          "xp": 3740,
+          "sigil": 0
+        },
+        {
+          "xp": 3850,
+          "sigil": 0
+        },
+        {
+          "xp": 4020,
+          "sigil": 80
+        },
+        {
+          "xp": 4180,
+          "sigil": 0
+        },
+        {
+          "xp": 4350,
+          "sigil": 0
+        },
+        {
+          "xp": 4510,
+          "sigil": 0
+        },
+        {
+          "xp": 4680,
+          "sigil": 0
+        },
+        {
+          "xp": 4840,
+          "sigil": 0
+        },
+        {
+          "xp": 5010,
+          "sigil": 0
+        },
+        {
+          "xp": 5170,
+          "sigil": 0
+        },
+        {
+          "xp": 5340,
+          "sigil": 0
+        },
+        {
+          "xp": 5500,
+          "sigil": 0
+        },
+        {
+          "xp": 5720,
+          "sigil": 120
+        },
+        {
+          "xp": 5940,
+          "sigil": 0
+        },
+        {
+          "xp": 6160,
+          "sigil": 0
+        },
+        {
+          "xp": 6380,
+          "sigil": 0
+        },
+        {
+          "xp": 6600,
+          "sigil": 0
+        },
+        {
+          "xp": 6820,
+          "sigil": 0
+        },
+        {
+          "xp": 7040,
+          "sigil": 0
+        },
+        {
+          "xp": 7260,
+          "sigil": 0
+        },
+        {
+          "xp": 7480,
+          "sigil": 0
+        },
+        {
+          "xp": 7700,
+          "sigil": 0
+        },
+        {
+          "xp": 7980,
+          "sigil": 160
+        },
+        {
+          "xp": 8250,
+          "sigil": 0
+        },
+        {
+          "xp": 8530,
+          "sigil": 0
+        },
+        {
+          "xp": 8800,
+          "sigil": 0
+        },
+        {
+          "xp": 9080,
+          "sigil": 0
+        },
+        {
+          "xp": 9350,
+          "sigil": 0
+        },
+        {
+          "xp": 9630,
+          "sigil": 0
+        },
+        {
+          "xp": 9900,
+          "sigil": 0
+        },
+        {
+          "xp": 10180,
+          "sigil": 0
+        },
+        {
+          "xp": 10450,
+          "sigil": 0
+        },
+        {
+          "xp": 10730,
+          "sigil": 200
+        },
+        {
+          "xp": 11000,
+          "sigil": 0
+        },
+        {
+          "xp": 11280,
+          "sigil": 0
+        },
+        {
+          "xp": 11550,
+          "sigil": 0
+        },
+        {
+          "xp": 11830,
+          "sigil": 0
+        },
+        {
+          "xp": 12100,
+          "sigil": 0
+        },
+        {
+          "xp": 12380,
+          "sigil": 0
+        },
+        {
+          "xp": 12650,
+          "sigil": 0
+        },
+        {
+          "xp": 12930,
+          "sigil": 0
+        },
+        {
+          "xp": 13200,
+          "sigil": 0
+        },
+        {
+          "xp": 13480,
+          "sigil": 240
+        },
+        {
+          "xp": 13750,
+          "sigil": 0
+        },
+        {
+          "xp": 14030,
+          "sigil": 0
+        },
+        {
+          "xp": 14300,
+          "sigil": 0
+        },
+        {
+          "xp": 14580,
+          "sigil": 0
+        },
+        {
+          "xp": 14850,
+          "sigil": 0
+        },
+        {
+          "xp": 15130,
+          "sigil": 0
+        },
+        {
+          "xp": 15400,
+          "sigil": 0
+        },
+        {
+          "xp": 15680,
+          "sigil": 0
+        },
+        {
+          "xp": 15950,
+          "sigil": 0
+        },
+        {
+          "xp": 16230,
+          "sigil": 280
+        },
+        {
+          "xp": 16500,
+          "sigil": 0
+        },
+        {
+          "xp": 16780,
+          "sigil": 0
+        },
+        {
+          "xp": 17050,
+          "sigil": 0
+        },
+        {
+          "xp": 17330,
+          "sigil": 0
+        },
+        {
+          "xp": 17600,
+          "sigil": 0
+        },
+        {
+          "xp": 17880,
+          "sigil": 0
+        },
+        {
+          "xp": 18150,
+          "sigil": 0
+        },
+        {
+          "xp": 18430,
+          "sigil": 0
+        },
+        {
+          "xp": 18700,
+          "sigil": 0
+        },
+        {
+          "xp": 18980,
+          "sigil": 320
+        },
+        {
+          "xp": 19250,
+          "sigil": 0
+        },
+        {
+          "xp": 19530,
+          "sigil": 0
+        },
+        {
+          "xp": 19800,
+          "sigil": 0
+        },
+        {
+          "xp": 20080,
+          "sigil": 0
+        },
+        {
+          "xp": 20350,
+          "sigil": 0
+        },
+        {
+          "xp": 20630,
+          "sigil": 0
+        },
+        {
+          "xp": 20900,
+          "sigil": 0
+        },
+        {
+          "xp": 21180,
+          "sigil": 0
+        },
+        {
+          "xp": 21450,
+          "sigil": 0
+        },
+        {
+          "xp": 21730,
+          "sigil": 360
+        }
+      ],
+      "skills": [
+        {
+          "name": "戦火の咆哮",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 30600,
+              "book": 300
+            },
+            {
+              "xp": 61800,
+              "book": 600
+            },
+            {
+              "xp": 93000,
+              "book": 900
+            },
+            {
+              "xp": 124200,
+              "book": 1200
+            },
+            {
+              "xp": 155400,
+              "book": 1500
+            },
+            {
+              "xp": 186600,
+              "book": 1800
+            },
+            {
+              "xp": 217200,
+              "book": 2100
+            },
+            {
+              "xp": 248400,
+              "book": 2400
+            },
+            {
+              "xp": 279600,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "最終防衛線",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 86400,
+              "book": 500
+            },
+            {
+              "xp": 172800,
+              "book": 1000
+            },
+            {
+              "xp": 259200,
+              "book": 1500
+            },
+            {
+              "xp": 345600,
+              "book": 2000
+            },
+            {
+              "xp": 432000,
+              "book": 2500
+            },
+            {
+              "xp": 518400,
+              "book": 3000
+            },
+            {
+              "xp": 604800,
+              "book": 3500
+            },
+            {
+              "xp": 691200,
+              "book": 4000
+            },
+            {
+              "xp": 777600,
+              "book": 4500
+            },
+            {
+              "xp": 864000,
+              "book": 5000
+            },
+            {
+              "xp": 950400,
+              "book": 5500
+            },
+            {
+              "xp": 1036800,
+              "book": 6000
+            },
+            {
+              "xp": 1209600,
+              "book": 7000
+            },
+            {
+              "xp": 1382400,
+              "book": 8000
+            },
+            {
+              "xp": 1382400,
+              "book": 8000
+            },
+            {
+              "xp": 1555200,
+              "book": 9000
+            },
+            {
+              "xp": 1555200,
+              "book": 9000
+            },
+            {
+              "xp": 1728000,
+              "book": 10000
+            },
+            {
+              "xp": 1728000,
+              "book": 10000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "relationship": 8
+            },
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "name": "アイエーテースの威光",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 159000,
+              "book": 800
+            },
+            {
+              "xp": 297600,
+              "book": 1500
+            },
+            {
+              "xp": 436800,
+              "book": 2200
+            },
+            {
+              "xp": 595800,
+              "book": 3000
+            },
+            {
+              "xp": 754800,
+              "book": 3800
+            },
+            {
+              "xp": 894000,
+              "book": 4500
+            },
+            {
+              "xp": 1033200,
+              "book": 5200
+            },
+            {
+              "xp": 1192200,
+              "book": 6000
+            },
+            {
+              "xp": 1351200,
+              "book": 6800
+            },
+            {
+              "xp": 1490400,
+              "book": 7500
+            },
+            {
+              "xp": 1629000,
+              "book": 8200
+            },
+            {
+              "xp": 1788000,
+              "book": 9000
+            },
+            {
+              "xp": 2086200,
+              "book": 10500
+            },
+            {
+              "xp": 2384400,
+              "book": 12000
+            },
+            {
+              "xp": 2384400,
+              "book": 12000
+            },
+            {
+              "xp": 2682600,
+              "book": 13500
+            },
+            {
+              "xp": 2682600,
+              "book": 13500
+            },
+            {
+              "xp": 2980800,
+              "book": 15000
+            },
+            {
+              "xp": 2980800,
+              "book": 15000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 40
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 50
+            }
+          ]
+        },
+        {
+          "name": "一致団結",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 179400,
+              "book": 800
+            },
+            {
+              "xp": 336600,
+              "book": 1500
+            },
+            {
+              "xp": 493800,
+              "book": 2200
+            },
+            {
+              "xp": 673800,
+              "book": 3000
+            },
+            {
+              "xp": 853200,
+              "book": 3800
+            },
+            {
+              "xp": 1010400,
+              "book": 4500
+            },
+            {
+              "xp": 1167600,
+              "book": 5200
+            },
+            {
+              "xp": 1347600,
+              "book": 6000
+            },
+            {
+              "xp": 1527600,
+              "book": 6800
+            },
+            {
+              "xp": 1684800,
+              "book": 7500
+            },
+            {
+              "xp": 1842000,
+              "book": 8200
+            },
+            {
+              "xp": 2021400,
+              "book": 9000
+            },
+            {
+              "xp": 2358600,
+              "book": 10500
+            },
+            {
+              "xp": 2695200,
+              "book": 12000
+            },
+            {
+              "xp": 2695200,
+              "book": 12000
+            },
+            {
+              "xp": 3032400,
+              "book": 13500
+            },
+            {
+              "xp": 3032400,
+              "book": 13500
+            },
+            {
+              "xp": 3369600,
+              "book": 15000
+            },
+            {
+              "xp": 3369600,
+              "book": 15000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 45
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 55
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 69
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/romulus/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/romulus/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "holger",
+      "name": "ホルガー",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%83%9B%E3%83%AB%E3%82%AC%E3%83%BC/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 600,
+          "sigil": 0
+        },
+        {
+          "xp": 630,
+          "sigil": 0
+        },
+        {
+          "xp": 660,
+          "sigil": 0
+        },
+        {
+          "xp": 690,
+          "sigil": 0
+        },
+        {
+          "xp": 720,
+          "sigil": 0
+        },
+        {
+          "xp": 780,
+          "sigil": 0
+        },
+        {
+          "xp": 840,
+          "sigil": 0
+        },
+        {
+          "xp": 900,
+          "sigil": 0
+        },
+        {
+          "xp": 960,
+          "sigil": 8
+        },
+        {
+          "xp": 1020,
+          "sigil": 0
+        },
+        {
+          "xp": 1080,
+          "sigil": 0
+        },
+        {
+          "xp": 1140,
+          "sigil": 0
+        },
+        {
+          "xp": 1200,
+          "sigil": 0
+        },
+        {
+          "xp": 1260,
+          "sigil": 0
+        },
+        {
+          "xp": 1320,
+          "sigil": 0
+        },
+        {
+          "xp": 1380,
+          "sigil": 0
+        },
+        {
+          "xp": 1440,
+          "sigil": 0
+        },
+        {
+          "xp": 1500,
+          "sigil": 0
+        },
+        {
+          "xp": 1560,
+          "sigil": 16
+        },
+        {
+          "xp": 1620,
+          "sigil": 0
+        },
+        {
+          "xp": 1680,
+          "sigil": 0
+        },
+        {
+          "xp": 1740,
+          "sigil": 0
+        },
+        {
+          "xp": 1800,
+          "sigil": 0
+        },
+        {
+          "xp": 1860,
+          "sigil": 0
+        },
+        {
+          "xp": 1920,
+          "sigil": 0
+        },
+        {
+          "xp": 1980,
+          "sigil": 0
+        },
+        {
+          "xp": 2040,
+          "sigil": 0
+        },
+        {
+          "xp": 2100,
+          "sigil": 0
+        },
+        {
+          "xp": 2190,
+          "sigil": 24
+        },
+        {
+          "xp": 2280,
+          "sigil": 0
+        },
+        {
+          "xp": 2370,
+          "sigil": 0
+        },
+        {
+          "xp": 2460,
+          "sigil": 0
+        },
+        {
+          "xp": 2550,
+          "sigil": 0
+        },
+        {
+          "xp": 2640,
+          "sigil": 0
+        },
+        {
+          "xp": 2730,
+          "sigil": 0
+        },
+        {
+          "xp": 2820,
+          "sigil": 0
+        },
+        {
+          "xp": 2910,
+          "sigil": 0
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3120,
+          "sigil": 32
+        },
+        {
+          "xp": 3240,
+          "sigil": 0
+        },
+        {
+          "xp": 3360,
+          "sigil": 0
+        },
+        {
+          "xp": 3480,
+          "sigil": 0
+        },
+        {
+          "xp": 3600,
+          "sigil": 0
+        },
+        {
+          "xp": 3720,
+          "sigil": 0
+        },
+        {
+          "xp": 3840,
+          "sigil": 0
+        },
+        {
+          "xp": 3960,
+          "sigil": 0
+        },
+        {
+          "xp": 4080,
+          "sigil": 0
+        },
+        {
+          "xp": 4200,
+          "sigil": 0
+        },
+        {
+          "xp": 4350,
+          "sigil": 40
+        },
+        {
+          "xp": 4500,
+          "sigil": 0
+        },
+        {
+          "xp": 4650,
+          "sigil": 0
+        },
+        {
+          "xp": 4800,
+          "sigil": 0
+        },
+        {
+          "xp": 4950,
+          "sigil": 0
+        },
+        {
+          "xp": 5100,
+          "sigil": 0
+        },
+        {
+          "xp": 5250,
+          "sigil": 0
+        },
+        {
+          "xp": 5400,
+          "sigil": 0
+        },
+        {
+          "xp": 5550,
+          "sigil": 0
+        },
+        {
+          "xp": 5700,
+          "sigil": 0
+        },
+        {
+          "xp": 5850,
+          "sigil": 48
+        },
+        {
+          "xp": 6000,
+          "sigil": 0
+        },
+        {
+          "xp": 6150,
+          "sigil": 0
+        },
+        {
+          "xp": 6300,
+          "sigil": 0
+        },
+        {
+          "xp": 6450,
+          "sigil": 0
+        },
+        {
+          "xp": 6600,
+          "sigil": 0
+        },
+        {
+          "xp": 6750,
+          "sigil": 0
+        },
+        {
+          "xp": 6900,
+          "sigil": 0
+        },
+        {
+          "xp": 7050,
+          "sigil": 0
+        },
+        {
+          "xp": 7200,
+          "sigil": 0
+        },
+        {
+          "xp": 7350,
+          "sigil": 56
+        },
+        {
+          "xp": 7500,
+          "sigil": 0
+        },
+        {
+          "xp": 7650,
+          "sigil": 0
+        },
+        {
+          "xp": 7800,
+          "sigil": 0
+        },
+        {
+          "xp": 7950,
+          "sigil": 0
+        },
+        {
+          "xp": 8100,
+          "sigil": 0
+        },
+        {
+          "xp": 8250,
+          "sigil": 0
+        },
+        {
+          "xp": 8400,
+          "sigil": 0
+        },
+        {
+          "xp": 8550,
+          "sigil": 0
+        },
+        {
+          "xp": 8700,
+          "sigil": 0
+        },
+        {
+          "xp": 8850,
+          "sigil": 64
+        },
+        {
+          "xp": 9000,
+          "sigil": 0
+        },
+        {
+          "xp": 9150,
+          "sigil": 0
+        },
+        {
+          "xp": 9300,
+          "sigil": 0
+        },
+        {
+          "xp": 9450,
+          "sigil": 0
+        },
+        {
+          "xp": 9600,
+          "sigil": 0
+        },
+        {
+          "xp": 9750,
+          "sigil": 0
+        },
+        {
+          "xp": 9900,
+          "sigil": 0
+        },
+        {
+          "xp": 10050,
+          "sigil": 0
+        },
+        {
+          "xp": 10200,
+          "sigil": 0
+        },
+        {
+          "xp": 10350,
+          "sigil": 72
+ },
+        {
+          "xp": 10500,
+          "sigil": 0
+        },
+        {
+          "xp": 10650,
+          "sigil": 0
+        },
+        {
+          "xp": 10800,
+          "sigil": 0
+        },
+        {
+          "xp": 10950,
+          "sigil": 0
+        },
+        {
+          "xp": 11100,
+          "sigil": 0
+        },
+        {
+          "xp": 11250,
+          "sigil": 0
+        },
+        {
+          "xp": 11400,
+          "sigil": 0
+        },
+        {
+          "xp": 11550,
+          "sigil": 0
+        },
+        {
+          "xp": 11700,
+          "sigil": 0
+        },
+        {
+          "xp": 11850,
+          "sigil": 80
+        }
+      ],
+      "skills": [
+        {
+          "name": "エリート剣闘士",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 82800,
+              "book": 600
+            },
+            {
+              "xp": 165600,
+              "book": 1200
+            },
+            {
+              "xp": 248400,
+              "book": 1800
+            },
+            {
+              "xp": 331800,
+              "book": 2400
+            },
+            {
+              "xp": 414600,
+              "book": 3000
+            },
+            {
+              "xp": 497400,
+              "book": 3600
+            },
+            {
+              "xp": 580200,
+              "book": 4200
+            },
+            {
+              "xp": 663600,
+              "book": 4800
+            },
+            {
+              "xp": 746400,
+              "book": 5400
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "煌めくリング",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 30600,
+              "book": 300
+            },
+            {
+              "xp": 61800,
+              "book": 600
+            },
+            {
+              "xp": 93000,
+              "book": 900
+            },
+            {
+              "xp": 124200,
+              "book": 1200
+            },
+            {
+              "xp": 155400,
+              "book": 1500
+            },
+            {
+              "xp": 186600,
+              "book": 1800
+            },
+            {
+              "xp": 217200,
+              "book": 2100
+            },
+            {
+              "xp": 248400,
+              "book": 2400
+            },
+            {
+              "xp": 279600,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {
+              "relationship": 7
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "競技場の星",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 30600,
+              "book": 300
+            },
+            {
+              "xp": 61800,
+              "book": 600
+            },
+            {
+              "xp": 93000,
+              "book": 900
+            },
+            {
+              "xp": 124200,
+              "book": 1200
+            },
+            {
+              "xp": 155400,
+              "book": 1500
+            },
+            {
+              "xp": 186600,
+              "book": 1800
+            },
+            {
+              "xp": 217200,
+              "book": 2100
+            },
+            {
+              "xp": 248400,
+              "book": 2400
+            },
+            {
+              "xp": 279600,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 14
+            },
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {
+              "skillTotal": 28
+            }
+          ]
+        },
+        {
+          "name": "勇猛果敢",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 82800,
+              "book": 600
+            },
+            {
+              "xp": 165600,
+              "book": 1200
+            },
+            {
+              "xp": 248400,
+              "book": 1800
+            },
+            {
+              "xp": 331800,
+              "book": 2400
+            },
+            {
+              "xp": 414600,
+              "book": 3000
+            },
+            {
+              "xp": 497400,
+              "book": 3600
+            },
+            {
+              "xp": 580200,
+              "book": 4200
+            },
+            {
+              "xp": 663600,
+              "book": 4800
+            },
+            {
+              "xp": 746400,
+              "book": 5400
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 22
+            },
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {
+              "skillTotal": 39
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/holger/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/holger/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "agnes",
+      "name": "アグネス",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%82%A2%E3%82%B0%E3%83%8D%E3%82%B9/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 240,
+          "sigil": 0
+        },
+        {
+          "xp": 260,
+          "sigil": 0
+        },
+        {
+          "xp": 270,
+          "sigil": 0
+        },
+        {
+          "xp": 280,
+          "sigil": 0
+        },
+        {
+          "xp": 290,
+          "sigil": 0
+        },
+        {
+          "xp": 320,
+          "sigil": 0
+        },
+        {
+          "xp": 340,
+          "sigil": 0
+        },
+        {
+          "xp": 360,
+          "sigil": 0
+        },
+        {
+          "xp": 390,
+          "sigil": 5
+        },
+        {
+          "xp": 410,
+          "sigil": 0
+        },
+        {
+          "xp": 440,
+          "sigil": 0
+        },
+        {
+          "xp": 460,
+          "sigil": 0
+        },
+        {
+          "xp": 480,
+          "sigil": 0
+        },
+        {
+          "xp": 510,
+          "sigil": 0
+        },
+        {
+          "xp": 530,
+          "sigil": 0
+        },
+        {
+          "xp": 560,
+          "sigil": 0
+        },
+        {
+          "xp": 580,
+          "sigil": 0
+        },
+        {
+          "xp": 600,
+          "sigil": 0
+        },
+        {
+          "xp": 630,
+          "sigil": 10
+        },
+        {
+          "xp": 650,
+          "sigil": 0
+        },
+        {
+          "xp": 680,
+          "sigil": 0
+        },
+        {
+          "xp": 700,
+          "sigil": 0
+        },
+        {
+          "xp": 720,
+          "sigil": 0
+        },
+        {
+          "xp": 750,
+          "sigil": 0
+        },
+        {
+          "xp": 770,
+          "sigil": 0
+        },
+        {
+          "xp": 800,
+          "sigil": 0
+        },
+        {
+          "xp": 820,
+          "sigil": 0
+        },
+        {
+          "xp": 840,
+          "sigil": 0
+        },
+        {
+          "xp": 880,
+          "sigil": 15
+        },
+        {
+          "xp": 920,
+          "sigil": 0
+        },
+        {
+          "xp": 950,
+          "sigil": 0
+        },
+        {
+          "xp": 990,
+          "sigil": 0
+        },
+        {
+          "xp": 1020,
+          "sigil": 0
+        },
+        {
+          "xp": 1060,
+          "sigil": 0
+        },
+        {
+          "xp": 1100,
+          "sigil": 0
+        },
+        {
+          "xp": 1130,
+          "sigil": 0
+        },
+        {
+          "xp": 1170,
+          "sigil": 0
+        },
+        {
+          "xp": 1200,
+          "sigil": 0
+        },
+        {
+          "xp": 1250,
+          "sigil": 20
+        },
+        {
+          "xp": 1300,
+          "sigil": 0
+        },
+        {
+          "xp": 1350,
+          "sigil": 0
+        },
+        {
+          "xp": 1400,
+          "sigil": 0
+        },
+        {
+          "xp": 1440,
+          "sigil": 0
+        },
+        {
+          "xp": 1490,
+          "sigil": 0
+        },
+        {
+          "xp": 1540,
+          "sigil": 0
+        },
+        {
+          "xp": 1590,
+          "sigil": 0
+        },
+        {
+          "xp": 1640,
+          "sigil": 0
+        },
+        {
+          "xp": 1680,
+          "sigil": 0
+        },
+        {
+          "xp": 1740,
+          "sigil": 25
+        },
+        {
+          "xp": 1800,
+          "sigil": 0
+        },
+        {
+          "xp": 1860,
+          "sigil": 0
+        },
+        {
+          "xp": 1920,
+          "sigil": 0
+        },
+        {
+          "xp": 1980,
+          "sigil": 0
+        },
+        {
+          "xp": 2040,
+          "sigil": 0
+        },
+        {
+          "xp": 2100,
+          "sigil": 0
+        },
+        {
+          "xp": 2160,
+          "sigil": 0
+        },
+        {
+          "xp": 2220,
+          "sigil": 0
+        },
+        {
+          "xp": 2280,
+          "sigil": 0
+        },
+        {
+          "xp": 2340,
+          "sigil": 30
+        },
+        {
+          "xp": 2400,
+          "sigil": 0
+        },
+        {
+          "xp": 2460,
+          "sigil": 0
+        },
+        {
+          "xp": 2520,
+          "sigil": 0
+        },
+        {
+          "xp": 2580,
+          "sigil": 0
+        },
+        {
+          "xp": 2640,
+          "sigil": 0
+        },
+        {
+          "xp": 2700,
+          "sigil": 0
+        },
+        {
+          "xp": 2760,
+          "sigil": 0
+        },
+        {
+          "xp": 2820,
+          "sigil": 0
+        },
+        {
+          "xp": 2880,
+          "sigil": 0
+        },
+        {
+          "xp": 2940,
+          "sigil": 35
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3060,
+          "sigil": 0
+        },
+        {
+          "xp": 3120,
+          "sigil": 0
+        },
+        {
+          "xp": 3180,
+          "sigil": 0
+        },
+        {
+          "xp": 3240,
+          "sigil": 0
+        },
+        {
+          "xp": 3300,
+          "sigil": 0
+        },
+        {
+          "xp": 3360,
+          "sigil": 0
+        },
+        {
+          "xp": 3420,
+          "sigil": 0
+        },
+        {
+          "xp": 3480,
+          "sigil": 0
+        },
+        {
+          "xp": 3540,
+          "sigil": 40
+        },
+        {
+          "xp": 3600,
+          "sigil": 0
+        },
+        {
+          "xp": 3660,
+          "sigil": 0
+        },
+        {
+          "xp": 3720,
+          "sigil": 0
+        },
+        {
+          "xp": 3780,
+          "sigil": 0
+        },
+        {
+          "xp": 3840,
+          "sigil": 0
+        },
+        {
+          "xp": 3900,
+          "sigil": 0
+        },
+        {
+          "xp": 3960,
+          "sigil": 0
+        },
+        {
+          "xp": 4020,
+          "sigil": 0
+        },
+        {
+          "xp": 4080,
+          "sigil": 0
+        },
+        {
+          "xp": 4140,
+          "sigil": 45
+        },
+        {
+          "xp": 4200,
+          "sigil": 0
+        },
+        {
+          "xp": 4260,
+          "sigil": 0
+        },
+        {
+          "xp": 4320,
+          "sigil": 0
+        },
+        {
+          "xp": 4380,
+          "sigil": 0
+        },
+        {
+          "xp": 4440,
+          "sigil": 0
+        },
+        {
+          "xp": 4500,
+          "sigil": 0
+        },
+        {
+          "xp": 4560,
+          "sigil": 0
+        },
+        {
+          "xp": 4620,
+          "sigil": 0
+        },
+        {
+          "xp": 4680,
+          "sigil": 0
+        },
+        {
+          "xp": 4740,
+          "sigil": 50
+        }
+      ],
+      "skills": [
+        {
+          "name": "高効率偵察",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 43200,
+              "book": 500
+            },
+            {
+              "xp": 86400,
+              "book": 1000
+            },
+            {
+              "xp": 172800,
+              "book": 2000
+            },
+            {
+              "xp": 345600,
+              "book": 4000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {
+              "relationship": 6
+            }
+          ]
+        },
+        {
+          "name": "生産革命",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 34200,
+              "book": 400
+            },
+            {
+              "xp": 69000,
+              "book": 800
+            },
+            {
+              "xp": 138000,
+              "book": 1600
+            },
+            {
+              "xp": 276000,
+              "book": 3200
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {
+              "relationship": 7
+            }
+          ]
+        },
+        {
+          "name": "工程管理",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 13800,
+              "book": 200
+            },
+            {
+              "xp": 27600,
+              "book": 400
+            },
+            {
+              "xp": 55200,
+              "book": 800
+            },
+            {
+              "xp": 110400,
+              "book": 1600
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {
+              "skillTotal": 8
+            },
+            {},
+            {
+              "skillTotal": 12
+            }
+          ]
+        },
+        {
+          "name": "神秘の知識",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 10200,
+              "book": 100
+            },
+            {
+              "xp": 20400,
+              "book": 200
+            },
+            {
+              "xp": 30600,
+              "book": 300
+            },
+            {
+              "xp": 41400,
+              "book": 400
+            },
+            {
+              "xp": 51600,
+              "book": 500
+            },
+            {
+              "xp": 61800,
+              "book": 600
+            },
+            {
+              "xp": 72600,
+              "book": 700
+            },
+            {
+              "xp": 82800,
+              "book": 800
+            },
+            {
+              "xp": 93000,
+              "book": 900
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 15
+            },
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {
+              "skillTotal": 24
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/agnes/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/agnes/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "cyrille",
+      "name": "シリル",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%82%B7%E3%83%AA%E3%83%AB/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 200,
+          "sigil": 0
+        },
+        {
+          "xp": 210,
+          "sigil": 0
+        },
+        {
+          "xp": 220,
+          "sigil": 0
+        },
+        {
+          "xp": 230,
+          "sigil": 0
+        },
+        {
+          "xp": 240,
+          "sigil": 0
+        },
+        {
+          "xp": 260,
+          "sigil": 0
+        },
+        {
+          "xp": 280,
+          "sigil": 0
+        },
+        {
+          "xp": 300,
+          "sigil": 0
+        },
+        {
+          "xp": 320,
+          "sigil": 5
+        },
+        {
+          "xp": 340,
+          "sigil": 0
+        },
+        {
+          "xp": 360,
+          "sigil": 0
+        },
+        {
+          "xp": 380,
+          "sigil": 0
+        },
+        {
+          "xp": 400,
+          "sigil": 0
+        },
+        {
+          "xp": 420,
+          "sigil": 0
+        },
+        {
+          "xp": 440,
+          "sigil": 0
+        },
+        {
+          "xp": 460,
+          "sigil": 0
+        },
+        {
+          "xp": 480,
+          "sigil": 0
+        },
+        {
+          "xp": 500,
+          "sigil": 0
+        },
+        {
+          "xp": 520,
+          "sigil": 10
+        },
+        {
+          "xp": 540,
+          "sigil": 0
+        },
+        {
+          "xp": 560,
+          "sigil": 0
+        },
+        {
+          "xp": 580,
+          "sigil": 0
+        },
+        {
+          "xp": 600,
+          "sigil": 0
+        },
+        {
+          "xp": 620,
+          "sigil": 0
+        },
+        {
+          "xp": 640,
+          "sigil": 0
+        },
+        {
+          "xp": 660,
+          "sigil": 0
+        },
+        {
+          "xp": 680,
+          "sigil": 0
+        },
+        {
+          "xp": 700,
+          "sigil": 0
+        },
+        {
+          "xp": 730,
+          "sigil": 15
+        },
+        {
+          "xp": 760,
+          "sigil": 0
+        },
+        {
+          "xp": 790,
+          "sigil": 0
+        },
+        {
+          "xp": 820,
+          "sigil": 0
+        },
+        {
+          "xp": 850,
+          "sigil": 0
+        },
+        {
+          "xp": 880,
+          "sigil": 0
+        },
+        {
+          "xp": 910,
+          "sigil": 0
+        },
+        {
+          "xp": 940,
+          "sigil": 0
+        },
+        {
+          "xp": 970,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 1040,
+          "sigil": 20
+        },
+        {
+          "xp": 1080,
+          "sigil": 0
+        },
+        {
+          "xp": 1120,
+          "sigil": 0
+        },
+        {
+          "xp": 1160,
+          "sigil": 0
+        },
+        {
+          "xp": 1200,
+          "sigil": 0
+        },
+        {
+          "xp": 1240,
+          "sigil": 0
+        },
+        {
+          "xp": 1280,
+          "sigil": 0
+        },
+        {
+          "xp": 1320,
+          "sigil": 0
+        },
+        {
+          "xp": 1360,
+          "sigil": 0
+        },
+        {
+          "xp": 1400,
+          "sigil": 0
+        },
+        {
+          "xp": 1450,
+          "sigil": 25
+        },
+        {
+          "xp": 1500,
+          "sigil": 0
+        },
+        {
+          "xp": 1550,
+          "sigil": 0
+        },
+        {
+          "xp": 1600,
+          "sigil": 0
+        },
+        {
+          "xp": 1650,
+          "sigil": 0
+        },
+        {
+          "xp": 1700,
+          "sigil": 0
+        },
+        {
+          "xp": 1750,
+          "sigil": 0
+        },
+        {
+          "xp": 1800,
+          "sigil": 0
+        },
+        {
+          "xp": 1850,
+          "sigil": 0
+        },
+        {
+          "xp": 1900,
+          "sigil": 0
+        },
+        {
+          "xp": 1950,
+          "sigil": 30
+        },
+        {
+          "xp": 2000,
+          "sigil": 0
+        },
+        {
+          "xp": 2050,
+          "sigil": 0
+        },
+        {
+          "xp": 2100,
+          "sigil": 0
+        },
+        {
+          "xp": 2150,
+          "sigil": 0
+        },
+        {
+          "xp": 2200,
+          "sigil": 0
+        },
+        {
+          "xp": 2250,
+          "sigil": 0
+        },
+        {
+          "xp": 2300,
+          "sigil": 0
+        },
+        {
+          "xp": 2350,
+          "sigil": 0
+        },
+        {
+          "xp": 2400,
+          "sigil": 0
+        },
+        {
+          "xp": 2450,
+          "sigil": 35
+        },
+        {
+          "xp": 2500,
+          "sigil": 0
+        },
+        {
+          "xp": 2550,
+          "sigil": 0
+        },
+        {
+          "xp": 2600,
+          "sigil": 0
+        },
+        {
+          "xp": 2650,
+          "sigil": 0
+        },
+        {
+          "xp": 2700,
+          "sigil": 0
+        },
+        {
+          "xp": 2750,
+          "sigil": 0
+        },
+        {
+          "xp": 2800,
+          "sigil": 0
+        },
+        {
+          "xp": 2850,
+          "sigil": 0
+        },
+        {
+          "xp": 2900,
+          "sigil": 0
+        },
+        {
+          "xp": 2950,
+          "sigil": 40
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3050,
+          "sigil": 0
+        },
+        {
+          "xp": 3100,
+          "sigil": 0
+        },
+        {
+          "xp": 3150,
+          "sigil": 0
+        },
+        {
+          "xp": 3200,
+          "sigil": 0
+        },
+        {
+          "xp": 3250,
+          "sigil": 0
+        },
+        {
+          "xp": 3300,
+          "sigil": 0
+        },
+        {
+          "xp": 3350,
+          "sigil": 0
+        },
+        {
+          "xp": 3400,
+          "sigil": 0
+        },
+        {
+          "xp": 3450,
+          "sigil": 45
+        },
+        {
+          "xp": 3500,
+          "sigil": 0
+        },
+        {
+          "xp": 3550,
+          "sigil": 0
+        },
+        {
+          "xp": 3600,
+          "sigil": 0
+        },
+        {
+          "xp": 3650,
+          "sigil": 0
+        },
+        {
+          "xp": 3700,
+          "sigil": 0
+        },
+        {
+          "xp": 3750,
+          "sigil": 0
+        },
+        {
+          "xp": 3800,
+          "sigil": 0
+        },
+        {
+          "xp": 3850,
+          "sigil": 0
+        },
+        {
+          "xp": 3900,
+          "sigil": 0
+        },
+        {
+          "xp": 3950,
+          "sigil": 50
+        }
+      ],
+      "skills": [
+        {
+          "name": "包囲狩猟",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 3600,
+              "book": 70
+            },
+            {
+              "xp": 7200,
+              "book": 140
+            },
+            {
+              "xp": 10800,
+              "book": 210
+            },
+            {
+              "xp": 14400,
+              "book": 280
+            },
+            {
+              "xp": 18000,
+              "book": 350
+            },
+            {
+              "xp": 21600,
+              "book": 420
+            },
+            {
+              "xp": 25200,
+              "book": 490
+            },
+            {
+              "xp": 28800,
+              "book": 560
+            },
+            {
+              "xp": 32400,
+              "book": 630
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 1
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "リサイクル",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 27600,
+              "book": 400
+            },
+            {
+              "xp": 55200,
+              "book": 800
+            },
+            {
+              "xp": 110400,
+              "book": 1600
+            },
+            {
+              "xp": 220800,
+              "book": 3200
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "武装特化",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 43200,
+              "book": 500
+            },
+            {
+              "xp": 86400,
+              "book": 1000
+            },
+            {
+              "xp": 172800,
+              "book": 2000
+            },
+            {
+              "xp": 345600,
+              "book": 4000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {
+              "skillTotal": 10
+            },
+            {},
+            {
+              "skillTotal": 15
+            }
+          ]
+        },
+        {
+          "name": "巨熊キラー",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 10200,
+              "book": 100
+            },
+            {
+              "xp": 20400,
+              "book": 200
+            },
+            {
+              "xp": 30600,
+              "book": 300
+            },
+            {
+              "xp": 41400,
+              "book": 400
+            },
+            {
+              "xp": 51600,
+              "book": 500
+            },
+            {
+              "xp": 61800,
+              "book": 600
+            },
+            {
+              "xp": 72600,
+              "book": 700
+            },
+            {
+              "xp": 82800,
+              "book": 800
+            },
+            {
+              "xp": 93000,
+              "book": 900
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 18
+            },
+            {},
+            {},
+            {
+              "skillTotal": 24
+            },
+            {},
+            {
+              "skillTotal": 29
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/cyrille/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/cyrille/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "baldur",
+      "name": "バルド",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%83%90%E3%83%AB%E3%83%89/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 400,
+          "sigil": 0
+        },
+        {
+          "xp": 420,
+          "sigil": 0
+        },
+        {
+          "xp": 440,
+          "sigil": 0
+        },
+        {
+          "xp": 460,
+          "sigil": 0
+        },
+        {
+          "xp": 480,
+          "sigil": 0
+        },
+        {
+          "xp": 520,
+          "sigil": 0
+        },
+        {
+          "xp": 560,
+          "sigil": 0
+        },
+        {
+          "xp": 600,
+          "sigil": 0
+        },
+        {
+          "xp": 640,
+          "sigil": 6
+        },
+        {
+          "xp": 680,
+          "sigil": 0
+        },
+        {
+    "xp": 720,
+          "sigil": 0
+        },
+        {
+          "xp": 760,
+          "sigil": 0
+        },
+        {
+          "xp": 800,
+          "sigil": 0
+        },
+        {
+          "xp": 840,
+          "sigil": 0
+        },
+        {
+          "xp": 880,
+          "sigil": 0
+        },
+        {
+          "xp": 920,
+          "sigil": 0
+        },
+        {
+          "xp": 960,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 1040,
+          "sigil": 12
+        },
+        {
+          "xp": 1080,
+          "sigil": 0
+        },
+        {
+          "xp": 1120,
+          "sigil": 0
+        },
+        {
+          "xp": 1160,
+          "sigil": 0
+        },
+        {
+          "xp": 1200,
+          "sigil": 0
+        },
+        {
+          "xp": 1240,
+          "sigil": 0
+        },
+        {
+          "xp": 1280,
+          "sigil": 0
+        },
+        {
+          "xp": 1320,
+          "sigil": 0
+        },
+        {
+          "xp": 1360,
+          "sigil": 0
+        },
+        {
+          "xp": 1400,
+          "sigil": 0
+        },
+        {
+          "xp": 1460,
+          "sigil": 18
+        },
+        {
+          "xp": 1520,
+          "sigil": 0
+        },
+        {
+          "xp": 1580,
+          "sigil": 0
+        },
+        {
+          "xp": 1640,
+          "sigil": 0
+        },
+        {
+          "xp": 1700,
+          "sigil": 0
+        },
+        {
+          "xp": 1760,
+          "sigil": 0
+        },
+        {
+          "xp": 1820,
+          "sigil": 0
+        },
+        {
+          "xp": 1880,
+          "sigil": 0
+        },
+        {
+          "xp": 1940,
+          "sigil": 0
+        },
+        {
+          "xp": 2000,
+          "sigil": 0
+        },
+        {
+          "xp": 2080,
+          "sigil": 24
+        },
+        {
+          "xp": 2160,
+          "sigil": 0
+        },
+        {
+          "xp": 2240,
+          "sigil": 0
+        },
+        {
+          "xp": 2320,
+          "sigil": 0
+        },
+        {
+          "xp": 2400,
+          "sigil": 0
+        },
+        {
+          "xp": 2480,
+          "sigil": 0
+        },
+        {
+          "xp": 2560,
+          "sigil": 0
+        },
+        {
+          "xp": 2640,
+          "sigil": 0
+        },
+        {
+          "xp": 2720,
+          "sigil": 0
+        },
+        {
+          "xp": 2800,
+          "sigil": 0
+        },
+        {
+          "xp": 2900,
+          "sigil": 30
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3100,
+          "sigil": 0
+        },
+        {
+          "xp": 3200,
+          "sigil": 0
+        },
+        {
+          "xp": 3300,
+          "sigil": 0
+        },
+        {
+          "xp": 3400,
+          "sigil": 0
+        },
+        {
+          "xp": 3500,
+          "sigil": 0
+        },
+        {
+          "xp": 3600,
+          "sigil": 0
+        },
+        {
+          "xp": 3700,
+          "sigil": 0
+        },
+        {
+          "xp": 3800,
+          "sigil": 0
+        },
+        {
+          "xp": 3900,
+          "sigil": 36
+        },
+        {
+          "xp": 4000,
+          "sigil": 0
+        },
+        {
+          "xp": 4100,
+          "sigil": 0
+        },
+        {
+          "xp": 4200,
+          "sigil": 0
+        },
+        {
+          "xp": 4300,
+          "sigil": 0
+        },
+        {
+          "xp": 4400,
+          "sigil": 0
+        },
+        {
+          "xp": 4500,
+          "sigil": 0
+        },
+        {
+          "xp": 4600,
+          "sigil": 0
+        },
+        {
+          "xp": 4700,
+          "sigil": 0
+        },
+        {
+          "xp": 4800,
+          "sigil": 0
+        },
+        {
+          "xp": 4900,
+          "sigil": 42
+        },
+        {
+          "xp": 5000,
+          "sigil": 0
+        },
+        {
+          "xp": 5100,
+          "sigil": 0
+        },
+        {
+          "xp": 5200,
+          "sigil": 0
+        },
+        {
+          "xp": 5300,
+          "sigil": 0
+        },
+        {
+          "xp": 5400,
+          "sigil": 0
+        },
+        {
+          "xp": 5500,
+          "sigil": 0
+        },
+        {
+          "xp": 5600,
+          "sigil": 0
+        },
+        {
+          "xp": 5700,
+          "sigil": 0
+        },
+        {
+          "xp": 5800,
+          "sigil": 0
+        },
+        {
+          "xp": 5900,
+          "sigil": 48
+        },
+        {
+          "xp": 6000,
+          "sigil": 0
+        },
+        {
+          "xp": 6100,
+          "sigil": 0
+        },
+        {
+          "xp": 6200,
+          "sigil": 0
+        },
+        {
+          "xp": 6300,
+          "sigil": 0
+        },
+        {
+          "xp": 6400,
+          "sigil": 0
+        },
+        {
+          "xp": 6500,
+          "sigil": 0
+        },
+        {
+          "xp": 6600,
+          "sigil": 0
+        },
+        {
+          "xp": 6700,
+          "sigil": 0
+        },
+        {
+          "xp": 6800,
+          "sigil": 0
+        },
+        {
+          "xp": 6900,
+          "sigil": 54
+        },
+        {
+          "xp": 7000,
+          "sigil": 0
+        },
+        {
+          "xp": 7100,
+          "sigil": 0
+        },
+        {
+          "xp": 7200,
+          "sigil": 0
+        },
+        {
+          "xp": 7300,
+          "sigil": 0
+        },
+        {
+          "xp": 7400,
+          "sigil": 0
+        },
+        {
+          "xp": 7500,
+          "sigil": 0
+        },
+        {
+          "xp": 7600,
+          "sigil": 0
+        },
+        {
+          "xp": 7700,
+          "sigil": 0
+        },
+        {
+          "xp": 7800,
+          "sigil": 0
+        },
+        {
+          "xp": 7900,
+          "sigil": 60
+        }
+      ],
+      "skills": [
+        {
+          "name": "曙光の栄誉",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "戦火の栄誉",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {
+              "relationship": 7
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "大金懸賞",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 14
+            },
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {
+              "skillTotal": 28
+            }
+          ]
+        },
+        {
+          "name": "曙光戦歌",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 51600,
+              "book": 500
+            },
+            {
+              "xp": 103200,
+              "book": 1000
+            },
+            {
+              "xp": 155400,
+              "book": 1500
+            },
+            {
+              "xp": 207000,
+              "book": 2000
+            },
+            {
+              "xp": 259200,
+              "book": 2500
+            },
+            {
+              "xp": 310800,
+              "book": 3000
+            },
+            {
+              "xp": 362400,
+              "book": 3500
+            },
+            {
+              "xp": 414600,
+              "book": 4000
+            },
+            {
+              "xp": 466200,
+              "book": 4500
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 22
+            },
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {
+              "skillTotal": 39
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/baldur/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/baldur/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "fabian",
+      "name": "ファビアン",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%83%95%E3%82%A1%E3%83%93%E3%82%A2%E3%83%B3/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 1050,
+          "sigil": 0
+        },
+        {
+          "xp": 1100,
+          "sigil": 0
+        },
+        {
+          "xp": 1150,
+          "sigil": 0
+        },
+        {
+          "xp": 1200,
+          "sigil": 0
+        },
+        {
+          "xp": 1300,
+          "sigil": 0
+        },
+        {
+          "xp": 1400,
+          "sigil": 0
+        },
+        {
+          "xp": 1500,
+          "sigil": 0
+        },
+        {
+          "xp": 1600,
+          "sigil": 12
+        },
+        {
+          "xp": 1700,
+          "sigil": 0
+        },
+        {
+          "xp": 1800,
+          "sigil": 0
+        },
+        {
+          "xp": 1900,
+          "sigil": 0
+        },
+        {
+          "xp": 2000,
+          "sigil": 0
+        },
+        {
+          "xp": 2100,
+          "sigil": 0
+        },
+        {
+          "xp": 2200,
+          "sigil": 0
+        },
+        {
+          "xp": 2300,
+          "sigil": 0
+        },
+        {
+          "xp": 2400,
+          "sigil": 0
+        },
+        {
+          "xp": 2500,
+          "sigil": 0
+        },
+        {
+          "xp": 2600,
+          "sigil": 24
+        },
+        {
+          "xp": 2700,
+          "sigil": 0
+        },
+        {
+          "xp": 2800,
+          "sigil": 0
+        },
+        {
+          "xp": 2900,
+          "sigil": 0
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3100,
+          "sigil": 0
+        },
+        {
+          "xp": 3200,
+          "sigil": 0
+        },
+        {
+          "xp": 3300,
+          "sigil": 0
+        },
+        {
+          "xp": 3400,
+          "sigil": 0
+        },
+        {
+          "xp": 3500,
+          "sigil": 0
+        },
+        {
+          "xp": 3650,
+          "sigil": 36
+        },
+        {
+          "xp": 3800,
+          "sigil": 0
+        },
+        {
+          "xp": 3950,
+          "sigil": 0
+        },
+        {
+          "xp": 4100,
+          "sigil": 0
+        },
+        {
+          "xp": 4250,
+          "sigil": 0
+        },
+        {
+          "xp": 4400,
+          "sigil": 0
+        },
+        {
+          "xp": 4550,
+          "sigil": 0
+        },
+        {
+          "xp": 4700,
+          "sigil": 0
+        },
+        {
+          "xp": 4850,
+          "sigil": 0
+        },
+        {
+          "xp": 5000,
+          "sigil": 0
+        },
+        {
+          "xp": 5200,
+          "sigil": 48
+        },
+        {
+          "xp": 5400,
+          "sigil": 0
+        },
+        {
+          "xp": 5600,
+          "sigil": 0
+        },
+        {
+          "xp": 5800,
+          "sigil": 0
+        },
+        {
+          "xp": 6000,
+          "sigil": 0
+        },
+        {
+          "xp": 6200,
+          "sigil": 0
+        },
+        {
+          "xp": 6400,
+          "sigil": 0
+        },
+        {
+          "xp": 6600,
+          "sigil": 0
+        },
+        {
+          "xp": 6800,
+          "sigil": 0
+        },
+        {
+          "xp": 7000,
+          "sigil": 0
+        },
+        {
+          "xp": 7250,
+          "sigil": 60
+        },
+        {
+          "xp": 7500,
+          "sigil": 0
+        },
+        {
+          "xp": 7750,
+          "sigil": 0
+        },
+        {
+          "xp": 8000,
+          "sigil": 0
+        },
+        {
+          "xp": 8250,
+          "sigil": 0
+        },
+        {
+          "xp": 8500,
+          "sigil": 0
+        },
+        {
+          "xp": 8750,
+          "sigil": 0
+        },
+        {
+          "xp": 9000,
+          "sigil": 0
+        },
+        {
+          "xp": 9250,
+          "sigil": 0
+        },
+        {
+          "xp": 9500,
+          "sigil": 0
+        },
+        {
+          "xp": 9750,
+          "sigil": 72
+        },
+        {
+          "xp": 10000,
+          "sigil": 0
+        },
+        {
+          "xp": 10250,
+          "sigil": 0
+        },
+        {
+          "xp": 10500,
+          "sigil": 0
+        },
+        {
+          "xp": 10750,
+          "sigil": 0
+        },
+        {
+          "xp": 11000,
+          "sigil": 0
+        },
+        {
+          "xp": 11250,
+          "sigil": 0
+        },
+        {
+          "xp": 11500,
+          "sigil": 0
+        },
+        {
+          "xp": 11750,
+          "sigil": 0
+        },
+        {
+          "xp": 12000,
+          "sigil": 0
+        },
+        {
+          "xp": 12250,
+          "sigil": 84
+        },
+        {
+          "xp": 12500,
+          "sigil": 0
+        },
+        {
+          "xp": 12750,
+          "sigil": 0
+        },
+        {
+          "xp": 13000,
+          "sigil": 0
+        },
+        {
+          "xp": 13250,
+          "sigil": 0
+        },
+        {
+          "xp": 13500,
+          "sigil": 0
+        },
+        {
+          "xp": 13750,
+          "sigil": 0
+        },
+        {
+          "xp": 14000,
+          "sigil": 0
+        },
+        {
+          "xp": 14250,
+          "sigil": 0
+        },
+        {
+          "xp": 14500,
+          "sigil": 0
+        },
+        {
+          "xp": 14750,
+          "sigil": 96
+        },
+        {
+          "xp": 15000,
+          "sigil": 0
+        },
+     {
+          "xp": 15250,
+          "sigil": 0
+        },
+        {
+          "xp": 15500,
+          "sigil": 0
+        },
+        {
+          "xp": 15750,
+          "sigil": 0
+        },
+        {
+          "xp": 16000,
+          "sigil": 0
+        },
+        {
+          "xp": 16250,
+          "sigil": 0
+        },
+        {
+          "xp": 16500,
+          "sigil": 0
+        },
+        {
+          "xp": 16750,
+          "sigil": 0
+        },
+        {
+          "xp": 17000,
+          "sigil": 0
+        },
+        {
+          "xp": 17250,
+          "sigil": 108
+        },
+        {
+          "xp": 17500,
+          "sigil": 0
+        },
+        {
+          "xp": 17750,
+          "sigil": 0
+        },
+        {
+          "xp": 18000,
+          "sigil": 0
+        },
+        {
+          "xp": 18250,
+          "sigil": 0
+        },
+        {
+          "xp": 18500,
+          "sigil": 0
+        },
+        {
+          "xp": 18750,
+          "sigil": 0
+        },
+        {
+          "xp": 19000,
+          "sigil": 0
+        },
+        {
+          "xp": 19250,
+          "sigil": 0
+        },
+        {
+          "xp": 19500,
+          "sigil": 0
+        },
+        {
+          "xp": 19750,
+          "sigil": 120
+        }
+      ],
+      "skills": [
+        {
+          "name": "溶解回収",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "絶境救援",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 33053,
+              "book": 500
+            },
+            {
+              "xp": 107400,
+              "book": 1000
+            },
+            {
+              "xp": 160800,
+              "book": 1500
+            },
+            {
+              "xp": 214800,
+              "book": 2000
+            },
+            {
+              "xp": 268800,
+              "book": 2500
+            },
+            {
+              "xp": 322200,
+              "book": 3000
+            },
+            {
+              "xp": 376200,
+              "book": 3500
+            },
+            {
+              "xp": 429600,
+              "book": 4000
+            },
+            {
+              "xp": 483600,
+              "book": 4500
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {
+              "relationship": 7
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "烈火武装",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 27600,
+              "book": 200
+            },
+            {
+              "xp": 69000,
+              "book": 500
+            },
+            {
+              "xp": 96600,
+              "book": 700
+            },
+            {
+              "xp": 138000,
+              "book": 1000
+            },
+            {
+              "xp": 165600,
+              "book": 1200
+            },
+            {
+              "xp": 207000,
+              "book": 1500
+            },
+            {
+              "xp": 234600,
+              "book": 1700
+            },
+            {
+              "xp": 276000,
+              "book": 2000
+            },
+            {
+              "xp": 318000,
+              "book": 2300
+            },
+            {
+              "xp": 345600,
+              "book": 2500
+            },
+            {
+              "xp": 373200,
+              "book": 2700
+            },
+            {
+              "xp": 414600,
+              "book": 3000
+            },
+            {
+              "xp": 483600,
+              "book": 3500
+            },
+            {
+              "xp": 552600,
+              "book": 4000
+            },
+            {
+              "xp": 552600,
+              "book": 4000
+            },
+            {
+              "xp": 621600,
+              "book": 4500
+            },
+            {
+              "xp": 621600,
+              "book": 4500
+            },
+            {
+              "xp": 705000,
+              "book": 5100
+            },
+            {
+              "xp": 705000,
+              "book": 5100
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 16
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 24
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 32
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 40
+            }
+          ]
+        },
+        {
+          "name": "軍需産業の巨頭",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 46200,
+              "book": 300
+            },
+            {
+              "xp": 108600,
+              "book": 700
+            },
+            {
+              "xp": 155400,
+              "book": 1000
+            },
+            {
+              "xp": 217200,
+              "book": 1400
+            },
+            {
+              "xp": 279600,
+              "book": 1800
+            },
+            {
+              "xp": 326400,
+              "book": 2100
+            },
+            {
+              "xp": 373200,
+              "book": 2400
+            },
+            {
+              "xp": 435000,
+              "book": 2800
+            },
+            {
+              "xp": 497400,
+              "book": 3200
+            },
+            {
+              "xp": 544200,
+              "book": 3500
+            },
+            {
+              "xp": 591000,
+              "book": 3800
+            },
+            {
+              "xp": 652800,
+              "book": 4200
+            },
+            {
+              "xp": 762000,
+              "book": 4900
+            },
+            {
+              "xp": 886200,
+              "book": 5700
+            },
+            {
+              "xp": 886200,
+              "book": 5700
+            },
+            {
+              "xp": 994800,
+              "book": 6400
+            },
+            {
+              "xp": 994800,
+              "book": 6400
+            },
+            {
+              "xp": 1104000,
+              "book": 7100
+            },
+            {
+              "xp": 1104000,
+              "book": 7100
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 24
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 36
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 48
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 59
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/fabian/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/fabian/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "valeria",
+      "name": "ヴァレリア",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%AA%E3%82%A2/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 1840,
+          "sigil": 0
+        },
+        {
+          "xp": 1940,
+          "sigil": 0
+        },
+        {
+          "xp": 2030,
+          "sigil": 0
+        },
+        {
+          "xp": 2120,
+          "sigil": 0
+        },
+        {
+          "xp": 2210,
+          "sigil": 0
+        },
+        {
+          "xp": 2400,
+          "sigil": 0
+        },
+        {
+          "xp": 2580,
+          "sigil": 0
+        },
+        {
+          "xp": 2760,
+          "sigil": 0
+        },
+        {
+          "xp": 2950,
+          "sigil": 20
+        },
+        {
+          "xp": 3130,
+          "sigil": 0
+        },
+        {
+          "xp": 3320,
+          "sigil": 0
+        },
+        {
+          "xp": 3500,
+          "sigil": 0
+        },
+        {
+          "xp": 3680,
+          "sigil": 0
+        },
+        {
+          "xp": 3870,
+          "sigil": 0
+        },
+        {
+          "xp": 4050,
+          "sigil": 0
+        },
+        {
+          "xp": 4240,
+          "sigil": 0
+        },
+        {
+          "xp": 4420,
+          "sigil": 0
+        },
+        {
+          "xp": 4600,
+          "sigil": 0
+        },
+        {
+          "xp": 4790,
+          "sigil": 40
+        },
+        {
+          "xp": 4970,
+          "sigil": 0
+        },
+        {
+          "xp": 5160,
+          "sigil": 0
+        },
+        {
+          "xp": 5340,
+          "sigil": 0
+        },
+        {
+          "xp": 5520,
+          "sigil": 0
+        },
+        {
+          "xp": 5710,
+          "sigil": 0
+        },
+        {
+          "xp": 5890,
+          "sigil": 0
+        },
+        {
+          "xp": 6080,
+          "sigil": 0
+        },
+        {
+          "xp": 6260,
+          "sigil": 0
+        },
+        {
+          "xp": 6440,
+          "sigil": 0
+        },
+        {
+          "xp": 6720,
+          "sigil": 60
+        },
+        {
+          "xp": 7000,
+          "sigil": 0
+        },
+        {
+          "xp": 7270,
+          "sigil": 0
+        },
+        {
+          "xp": 7550,
+          "sigil": 0
+        },
+        {
+          "xp": 7820,
+          "sigil": 0
+        },
+        {
+          "xp": 8100,
+          "sigil": 0
+        },
+        {
+          "xp": 8380,
+          "sigil": 0
+        },
+        {
+          "xp": 8650,
+          "sigil": 0
+        },
+        {
+          "xp": 8930,
+          "sigil": 0
+        },
+        {
+          "xp": 9200,
+          "sigil": 0
+        },
+        {
+          "xp": 9570,
+          "sigil": 80
+        },
+        {
+          "xp": 9940,
+          "sigil": 0
+        },
+        {
+          "xp": 10310,
+          "sigil": 0
+        },
+        {
+          "xp": 10680,
+          "sigil": 0
+        },
+        {
+          "xp": 11040,
+          "sigil": 0
+        },
+        {
+          "xp": 11410,
+          "sigil": 0
+        },
+        {
+          "xp": 11780,
+          "sigil": 0
+        },
+        {
+          "xp": 12150,
+          "sigil": 0
+        },
+        {
+          "xp": 12520,
+          "sigil": 0
+        },
+        {
+          "xp": 12880,
+          "sigil": 0
+        },
+        {
+          "xp": 13340,
+          "sigil": 100
+        },
+        {
+          "xp": 13800,
+          "sigil": 0
+        },
+        {
+          "xp": 14260,
+          "sigil": 0
+        },
+        {
+          "xp": 14720,
+          "sigil": 0
+        },
+        {
+          "xp": 15180,
+          "sigil": 0
+        },
+        {
+          "xp": 15640,
+          "sigil": 0
+        },
+        {
+          "xp": 16100,
+          "sigil": 0
+        },
+        {
+          "xp": 16560,
+          "sigil": 0
+        },
+        {
+          "xp": 17020,
+          "sigil": 0
+        },
+        {
+          "xp": 17480,
+          "sigil": 0
+        },
+        {
+          "xp": 17940,
+          "sigil": 120
+        },
+        {
+          "xp": 18400,
+          "sigil": 0
+        },
+        {
+          "xp": 18860,
+          "sigil": 0
+        },
+        {
+          "xp": 19320,
+          "sigil": 0
+        },
+        {
+          "xp": 19780,
+          "sigil": 0
+        },
+        {
+          "xp": 20240,
+          "sigil": 0
+        },
+        {
+          "xp": 20700,
+          "sigil": 0
+        },
+        {
+          "xp": 21160,
+          "sigil": 0
+        },
+        {
+          "xp": 21620,
+          "sigil": 0
+        },
+        {
+          "xp": 22080,
+          "sigil": 0
+        },
+        {
+          "xp": 22540,
+          "sigil": 140
+        },
+        {
+          "xp": 23000,
+          "sigil": 0
+        },
+        {
+          "xp": 23460,
+          "sigil": 0
+        },
+        {
+          "xp": 23920,
+          "sigil": 0
+        },
+        {
+          "xp": 24380,
+          "sigil": 0
+        },
+        {
+          "xp": 24840,
+          "sigil": 0
+        },
+        {
+          "xp": 25300,
+          "sigil": 0
+        },
+        {
+          "xp": 25760,
+          "sigil": 0
+        },
+        {
+          "xp": 26220,
+          "sigil": 0
+        },
+        {
+          "xp": 26680,
+          "sigil": 0
+        },
+        {
+          "xp": 27140,
+          "sigil": 160
+        },
+        {
+          "xp": 27600,
+          "sigil": 0
+        },
+        {
+          "xp": 28060,
+          "sigil": 0
+        },
+        {
+          "xp": 28520,
+          "sigil": 0
+        },
+        {
+          "xp": 28980,
+          "sigil": 0
+        },
+        {
+          "xp": 29440,
+          "sigil": 0
+        },
+        {
+          "xp": 29900,
+          "sigil": 0
+        },
+        {
+          "xp": 30360,
+          "sigil": 0
+        },
+        {
+          "xp": 30820,
+          "sigil": 0
+        },
+        {
+          "xp": 31280,
+          "sigil": 0
+        },
+        {
+          "xp": 31740,
+          "sigil": 180
+        },
+        {
+          "xp": 32200,
+          "sigil": 0
+        },
+        {
+          "xp": 32660,
+          "sigil": 0
+        },
+        {
+          "xp": 33120,
+          "sigil": 0
+        },
+        {
+          "xp": 33580,
+          "sigil": 0
+        },
+        {
+          "xp": 34040,
+          "sigil": 0
+        },
+        {
+          "xp": 34500,
+          "sigil": 0
+        },
+        {
+          "xp": 34960,
+          "sigil": 0
+        },
+        {
+          "xp": 34960,
+          "sigil": 0
+        },
+        {
+          "xp": 35880,
+          "sigil": 0
+        },
+        {
+          "xp": 36340,
+          "sigil": 200
+        }
+      ],
+      "skills": [
+        {
+          "name": "出撃準備",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 43200,
+              "book": 500
+            },
+            {
+              "xp": 86400,
+              "book": 1000
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 172800,
+              "book": 2000
+            },
+            {
+              "xp": 216000,
+              "book": 2500
+            },
+            {
+              "xp": 259200,
+              "book": 3000
+            },
+            {
+              "xp": 302400,
+              "book": 3500
+            },
+            {
+              "xp": 345600,
+              "book": 4000
+            },
+            {
+              "xp": 388800,
+              "book": 4500
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+             "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "烈日勲章",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 60000,
+              "book": 500
+            },
+            {
+              "xp": 120600,
+              "book": 1000
+            },
+            {
+              "xp": 181200,
+              "book": 1500
+            },
+            {
+              "xp": 241800,
+              "book": 2000
+            },
+            {
+              "xp": 302400,
+              "book": 2500
+            },
+            {
+              "xp": 362400,
+              "book": 3000
+            },
+            {
+              "xp": 423000,
+              "book": 3500
+            },
+            {
+              "xp": 483600,
+              "book": 4000
+            },
+            {
+              "xp": 544200,
+              "book": 4500
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {
+              "relationship": 7
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "戦場の協奏曲",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 110400,
+              "book": 800
+            },
+            {
+              "xp": 207000,
+              "book": 1500
+            },
+            {
+              "xp": 303600,
+              "book": 2200
+            },
+            {
+              "xp": 414600,
+              "book": 3000
+            },
+            {
+              "xp": 525000,
+              "book": 3800
+            },
+            {
+              "xp": 621600,
+              "book": 4500
+            },
+            {
+              "xp": 718800,
+              "book": 5200
+            },
+            {
+              "xp": 829200,
+              "book": 6000
+            },
+            {
+              "xp": 939600,
+              "book": 6800
+            },
+            {
+              "xp": 1036800,
+              "book": 7500
+            },
+            {
+              "xp": 1133400,
+              "book": 8200
+            },
+            {
+              "xp": 1243800,
+              "book": 9000
+            },
+            {
+              "xp": 1451400,
+              "book": 10500
+            },
+            {
+              "xp": 1658400,
+              "book": 12000
+            },
+            {
+              "xp": 1658400,
+              "book": 12000
+            },
+            {
+              "xp": 1866000,
+              "book": 13500
+            },
+            {
+              "xp": 1866000,
+              "book": 13500
+            },
+            {
+              "xp": 2073600,
+              "book": 15000
+            },
+            {
+              "xp": 2073600,
+              "book": 15000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 16
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 24
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 32
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 40
+            }
+          ]
+        },
+        {
+          "name": "圧倒する力",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 124200,
+              "book": 800
+            },
+            {
+              "xp": 232800,
+              "book": 1500
+            },
+            {
+              "xp": 342000,
+              "book": 2200
+            },
+            {
+              "xp": 466200,
+              "book": 3000
+            },
+            {
+              "xp": 591000,
+              "book": 3800
+            },
+            {
+              "xp": 699600,
+              "book": 4500
+            },
+            {
+              "xp": 808200,
+              "book": 5200
+            },
+            {
+              "xp": 933000,
+              "book": 6000
+            },
+            {
+              "xp": 1057200,
+              "book": 6800
+            },
+            {
+              "xp": 1166400,
+              "book": 7500
+            },
+            {
+              "xp": 1275000,
+              "book": 8200
+            },
+            {
+              "xp": 1399200,
+              "book": 9000
+            },
+            {
+              "xp": 1632600,
+              "book": 10500
+            },
+            {
+              "xp": 1866000,
+              "book": 12000
+            },
+            {
+              "xp": 1866000,
+              "book": 12000
+            },
+            {
+              "xp": 2099400,
+              "book": 13500
+            },
+            {
+              "xp": 2099400,
+              "book": 13500
+            },
+            {
+              "xp": 2332800,
+              "book": 15000
+            },
+            {
+              "xp": 2332800,
+              "book": 15000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 24
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 36
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 48
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 59
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/valeria/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/valeria/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "ronne",
+      "name": "ロニ－",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%83%AD%E3%83%8B%EF%BC%8D/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 600,
+          "sigil": 0
+        },
+        {
+          "xp": 630,
+          "sigil": 0
+        },
+        {
+          "xp": 660,
+          "sigil": 0
+        },
+        {
+          "xp": 690,
+          "sigil": 0
+        },
+        {
+          "xp": 720,
+          "sigil": 0
+        },
+        {
+          "xp": 780,
+          "sigil": 0
+        },
+        {
+          "xp": 840,
+          "sigil": 0
+        },
+        {
+          "xp": 900,
+          "sigil": 0
+        },
+        {
+          "xp": 960,
+          "sigil": 8
+        },
+        {
+          "xp": 1020,
+          "sigil": 0
+        },
+        {
+          "xp": 1080,
+          "sigil": 0
+        },
+        {
+          "xp": 1140,
+          "sigil": 0
+        },
+        {
+          "xp": 1200,
+          "sigil": 0
+        },
+        {
+          "xp": 1260,
+          "sigil": 0
+        },
+        {
+          "xp": 1320,
+          "sigil": 0
+        },
+        {
+          "xp": 1380,
+          "sigil": 0
+        },
+        {
+          "xp": 1440,
+          "sigil": 0
+        },
+        {
+          "xp": 1500,
+          "sigil": 0
+        },
+        {
+          "xp": 1560,
+          "sigil": 16
+        },
+        {
+          "xp": 1620,
+          "sigil": 0
+        },
+        {
+          "xp": 1680,
+          "sigil": 0
+        },
+        {
+          "xp": 1740,
+          "sigil": 0
+        },
+        {
+          "xp": 1800,
+          "sigil": 0
+        },
+        {
+          "xp": 1860,
+          "sigil": 0
+        },
+        {
+          "xp": 1920,
+          "sigil": 0
+        },
+        {
+          "xp": 1980,
+          "sigil": 0
+        },
+        {
+          "xp": 2040,
+          "sigil": 0
+        },
+        {
+          "xp": 2100,
+          "sigil": 0
+        },
+        {
+          "xp": 2190,
+          "sigil": 24
+        },
+        {
+          "xp": 2280,
+          "sigil": 0
+        },
+        {
+          "xp": 2370,
+          "sigil": 0
+        },
+        {
+          "xp": 2460,
+          "sigil": 0
+        },
+        {
+          "xp": 2550,
+          "sigil": 0
+        },
+        {
+          "xp": 2640,
+          "sigil": 0
+        },
+        {
+          "xp": 2730,
+          "sigil": 0
+        },
+        {
+          "xp": 2820,
+          "sigil": 0
+        },
+        {
+          "xp": 2910,
+          "sigil": 0
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3120,
+          "sigil": 32
+        },
+        {
+          "xp": 3240,
+          "sigil": 0
+        },
+        {
+          "xp": 3360,
+          "sigil": 0
+        },
+        {
+          "xp": 3480,
+          "sigil": 0
+        },
+        {
+          "xp": 3600,
+          "sigil": 0
+        },
+        {
+          "xp": 3720,
+          "sigil": 0
+        },
+        {
+          "xp": 3840,
+          "sigil": 0
+        },
+        {
+          "xp": 3960,
+          "sigil": 0
+        },
+        {
+          "xp": 4080,
+          "sigil": 0
+        },
+        {
+          "xp": 4200,
+          "sigil": 0
+        },
+        {
+          "xp": 4350,
+          "sigil": 40
+        },
+        {
+          "xp": 4500,
+          "sigil": 0
+        },
+        {
+          "xp": 4650,
+          "sigil": 0
+        },
+        {
+          "xp": 4800,
+          "sigil": 0
+        },
+        {
+          "xp": 4950,
+          "sigil": 0
+        },
+        {
+          "xp": 5100,
+          "sigil": 0
+        },
+        {
+          "xp": 5250,
+          "sigil": 0
+        },
+        {
+          "xp": 5400,
+          "sigil": 0
+        },
+        {
+          "xp": 5550,
+          "sigil": 0
+        },
+        {
+          "xp": 5700,
+          "sigil": 0
+        },
+        {
+          "xp": 5850,
+          "sigil": 48
+        },
+        {
+          "xp": 6000,
+          "sigil": 0
+        },
+        {
+          "xp": 6150,
+          "sigil": 0
+        },
+        {
+          "xp": 6300,
+          "sigil": 0
+        },
+        {
+          "xp": 6450,
+          "sigil": 0
+        },
+        {
+          "xp": 6600,
+          "sigil": 0
+        },
+        {
+          "xp": 6750,
+          "sigil": 0
+        },
+        {
+          "xp": 6900,
+          "sigil": 0
+        },
+        {
+          "xp": 7050,
+          "sigil": 0
+        },
+        {
+          "xp": 7200,
+          "sigil": 0
+        },
+        {
+          "xp": 7350,
+          "sigil": 56
+        },
+        {
+          "xp": 7500,
+          "sigil": 0
+        },
+        {
+          "xp": 7650,
+          "sigil": 0
+        },
+        {
+          "xp": 7800,
+          "sigil": 0
+        },
+        {
+          "xp": 7950,
+          "sigil": 0
+        },
+        {
+          "xp": 8100,
+          "sigil": 0
+        },
+        {
+          "xp": 8250,
+          "sigil": 0
+        },
+        {
+          "xp": 8400,
+          "sigil": 0
+        },
+        {
+          "xp": 8550,
+          "sigil": 0
+        },
+        {
+          "xp": 8700,
+          "sigil": 0
+        },
+        {
+          "xp": 8850,
+          "sigil": 64
+        },
+        {
+          "xp": 9000,
+          "sigil": 0
+        },
+        {
+          "xp": 9150,
+          "sigil": 0
+        },
+        {
+          "xp": 9300,
+          "sigil": 0
+        },
+        {
+          "xp": 9450,
+          "sigil": 0
+        },
+        {
+          "xp": 9600,
+          "sigil": 0
+        },
+        {
+          "xp": 9750,
+          "sigil": 0
+        },
+        {
+          "xp": 9900,
+          "sigil": 0
+        },
+        {
+          "xp": 10050,
+          "sigil": 0
+        },
+        {
+          "xp": 10200,
+          "sigil": 0
+        },
+        {
+          "xp": 10350,
+          "sigil": 72
+        },
+        {
+          "xp": 10500,
+          "sigil": 0
+        },
+        {
+          "xp": 10650,
+          "sigil": 0
+        },
+        {
+          "xp": 10800,
+          "sigil": 0
+        },
+        {
+          "xp": 10950,
+          "sigil": 0
+        },
+        {
+          "xp": 11100,
+          "sigil": 0
+        },
+        {
+          "xp": 11250,
+          "sigil": 0
+        },
+        {
+          "xp": 11400,
+          "sigil": 0
+        },
+        {
+          "xp": 11550,
+          "sigil": 0
+        },
+        {
+          "xp": 11700,
+          "sigil": 0
+        },
+        {
+          "xp": 11850,
+          "sigil": 80
+        }
+      ],
+      "skills": [
+        {
+          "name": "路線計画",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "鋭い洞察",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 36000,
+              "book": 300
+            },
+            {
+              "xp": 72600,
+              "book": 600
+            },
+            {
+              "xp": 108600,
+              "book": 900
+            },
+            {
+              "xp": 145200,
+              "book": 1200
+            },
+            {
+              "xp": 181200,
+              "book": 1500
+            },
+            {
+              "xp": 217200,
+              "book": 1800
+            },
+            {
+              "xp": 253800,
+              "book": 2100
+            },
+            {
+              "xp": 289800,
+              "book": 2400
+            },
+            {
+              "xp": 326400,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {
+              "relationship": 7
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "迅猛反撃",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 82800,
+              "book": 600
+            },
+            {
+              "xp": 165600,
+              "book": 1200
+            },
+            {
+              "xp": 248400,
+              "book": 1800
+            },
+            {
+              "xp": 331800,
+              "book": 2400
+            },
+            {
+              "xp": 414600,
+              "book": 3000
+            },
+            {
+              "xp": 497400,
+              "book": 3600
+            },
+            {
+              "xp": 580200,
+              "book": 4200
+            },
+            {
+              "xp": 663600,
+              "book": 4800
+            },
+            {
+"xp": 746400,
+              "book": 5400
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 14
+            },
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {
+              "skillTotal": 28
+            }
+          ]
+        },
+        {
+          "name": "最強護衛",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 186600,
+              "book": 1200
+            },
+            {
+              "xp": 373200,
+              "book": 2400
+            },
+            {
+              "xp": 559800,
+              "book": 3600
+            },
+            {
+              "xp": 746400,
+              "book": 4800
+            },
+            {
+              "xp": 933000,
+              "book": 6000
+            },
+            {
+              "xp": 1119600,
+              "book": 7200
+            },
+            {
+              "xp": 1306200,
+              "book": 8400
+            },
+            {
+              "xp": 1492800,
+              "book": 9600
+            },
+            {
+              "xp": 1679400,
+              "book": 10800
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 22
+            },
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {
+              "skillTotal": 39
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/ronne/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop ATK",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/ronne/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "kathy",
+      "name": "ケイシー",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%82%B1%E3%82%A4%E3%82%B7%E3%83%BC/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 900,
+          "sigil": 0
+        },
+        {
+          "xp": 950,
+          "sigil": 0
+        },
+        {
+          "xp": 990,
+          "sigil": 0
+        },
+        {
+          "xp": 1040,
+          "sigil": 0
+        },
+        {
+          "xp": 1080,
+          "sigil": 0
+        },
+        {
+          "xp": 1170,
+          "sigil": 0
+        },
+        {
+          "xp": 1260,
+          "sigil": 0
+        },
+        {
+          "xp": 1350,
+          "sigil": 0
+        },
+        {
+          "xp": 1440,
+          "sigil": 10
+        },
+        {
+          "xp": 1530,
+          "sigil": 0
+        },
+        {
+          "xp": 1620,
+          "sigil": 0
+        },
+        {
+          "xp": 1710,
+          "sigil": 0
+        },
+        {
+          "xp": 1800,
+          "sigil": 0
+        },
+        {
+          "xp": 1890,
+          "sigil": 0
+        },
+        {
+          "xp": 1980,
+          "sigil": 0
+        },
+        {
+          "xp": 2070,
+          "sigil": 0
+        },
+        {
+          "xp": 2160,
+          "sigil": 0
+        },
+        {
+          "xp": 2250,
+          "sigil": 0
+        },
+        {
+          "xp": 2340,
+          "sigil": 20
+        },
+        {
+          "xp": 2430,
+          "sigil": 0
+        },
+        {
+          "xp": 2520,
+          "sigil": 0
+        },
+        {
+          "xp": 2610,
+          "sigil": 0
+        },
+        {
+          "xp": 2700,
+          "sigil": 0
+        },
+        {
+          "xp": 2790,
+          "sigil": 0
+        },
+        {
+          "xp": 2880,
+          "sigil": 0
+        },
+        {
+          "xp": 2970,
+          "sigil": 0
+        },
+        {
+          "xp": 3060,
+          "sigil": 0
+        },
+        {
+          "xp": 3150,
+          "sigil": 0
+        },
+        {
+          "xp": 3290,
+          "sigil": 30
+        },
+        {
+          "xp": 3420,
+          "sigil": 0
+        },
+        {
+          "xp": 3560,
+          "sigil": 0
+        },
+        {
+          "xp": 3690,
+          "sigil": 0
+        },
+        {
+          "xp": 3830,
+          "sigil": 0
+        },
+        {
+          "xp": 3960,
+          "sigil": 0
+        },
+        {
+          "xp": 4100,
+          "sigil": 0
+        },
+        {
+          "xp": 4230,
+          "sigil": 0
+        },
+        {
+          "xp": 4370,
+          "sigil": 0
+        },
+        {
+          "xp": 4500,
+          "sigil": 0
+        },
+        {
+          "xp": 4680,
+          "sigil": 40
+        },
+        {
+          "xp": 4860,
+          "sigil": 0
+        },
+        {
+          "xp": 5040,
+          "sigil": 0
+        },
+        {
+          "xp": 5220,
+          "sigil": 0
+        },
+        {
+          "xp": 5400,
+          "sigil": 0
+        },
+        {
+          "xp": 5580,
+          "sigil": 0
+        },
+        {
+          "xp": 5760,
+          "sigil": 0
+        },
+        {
+          "xp": 5940,
+          "sigil": 0
+        },
+        {
+          "xp": 6120,
+          "sigil": 0
+        },
+        {
+          "xp": 6300,
+          "sigil": 0
+        },
+        {
+          "xp": 6530,
+          "sigil": 50
+        },
+        {
+          "xp": 6750,
+          "sigil": 0
+        },
+        {
+          "xp": 6980,
+          "sigil": 0
+        },
+        {
+          "xp": 7200,
+          "sigil": 0
+        },
+        {
+          "xp": 7430,
+          "sigil": 0
+        },
+        {
+          "xp": 7650,
+          "sigil": 0
+        },
+        {
+          "xp": 7880,
+          "sigil": 0
+        },
+        {
+          "xp": 8100,
+          "sigil": 0
+        },
+        {
+          "xp": 8330,
+          "sigil": 0
+        },
+        {
+          "xp": 8550,
+          "sigil": 0
+        },
+        {
+          "xp": 8780,
+          "sigil": 60
+        },
+        {
+          "xp": 9000,
+          "sigil": 0
+        },
+        {
+          "xp": 9230,
+          "sigil": 0
+        },
+        {
+          "xp": 9450,
+          "sigil": 0
+        },
+        {
+          "xp": 9680,
+          "sigil": 0
+        },
+        {
+          "xp": 9900,
+          "sigil": 0
+        },
+        {
+          "xp": 10130,
+          "sigil": 0
+        },
+        {
+          "xp": 10350,
+          "sigil": 0
+        },
+        {
+          "xp": 10580,
+          "sigil": 0
+        },
+        {
+          "xp": 10800,
+          "sigil": 0
+        },
+        {
+          "xp": 11030,
+          "sigil": 70
+        },
+        {
+          "xp": 11250,
+          "sigil": 0
+        },
+        {
+          "xp": 11480,
+          "sigil": 0
+        },
+        {
+          "xp": 11700,
+          "sigil": 0
+        },
+        {
+          "xp": 11930,
+          "sigil": 0
+        },
+        {
+          "xp": 12150,
+          "sigil": 0
+        },
+        {
+          "xp": 12380,
+          "sigil": 0
+        },
+        {
+          "xp": 12600,
+          "sigil": 0
+        },
+        {
+          "xp": 12830,
+          "sigil": 0
+        },
+        {
+          "xp": 13050,
+          "sigil": 0
+        },
+        {
+          "xp": 13280,
+          "sigil": 80
+        },
+        {
+          "xp": 13500,
+          "sigil": 0
+        },
+        {
+          "xp": 13730,
+          "sigil": 0
+        },
+        {
+          "xp": 13950,
+          "sigil": 0
+        },
+        {
+          "xp": 14180,
+          "sigil": 0
+        },
+        {
+          "xp": 14400,
+          "sigil": 0
+        },
+        {
+          "xp": 14630,
+          "sigil": 0
+        },
+        {
+          "xp": 14850,
+          "sigil": 0
+        },
+        {
+          "xp": 15080,
+          "sigil": 0
+        },
+        {
+          "xp": 15300,
+          "sigil": 0
+        },
+        {
+          "xp": 15530,
+          "sigil": 90
+        },
+        {
+          "xp": 15750,
+          "sigil": 0
+        },
+        {
+          "xp": 15980,
+          "sigil": 0
+        },
+        {
+          "xp": 16200,
+          "sigil": 0
+        },
+        {
+          "xp": 16430,
+          "sigil": 0
+        },
+        {
+          "xp": 16650,
+          "sigil": 0
+        },
+        {
+          "xp": 16880,
+          "sigil": 0
+        },
+        {
+          "xp": 17100,
+          "sigil": 0
+        },
+        {
+          "xp": 17330,
+          "sigil": 0
+        },
+        {
+          "xp": 17550,
+          "sigil": 0
+        },
+        {
+          "xp": 17780,
+          "sigil": 100
+        }
+      ],
+      "skills": [
+        {
+          "name": "氷火游猟",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "霜風烈火",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 36000,
+              "book": 300
+            },
+            {
+              "xp": 72600,
+              "book": 600
+            },
+            {
+              "xp": 108600,
+              "book": 900
+            },
+            {
+              "xp": 145200,
+              "book": 1200
+            },
+            {
+              "xp": 181200,
+              "book": 1500
+            },
+            {
+              "xp": 217200,
+              "book": 1800
+            },
+            {
+              "xp": 253800,
+              "book": 2100
+            },
+            {
+              "xp": 289800,
+              "book": 2400
+            },
+            {
+              "xp": 326400,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {
+              "relationship": 7
+            },
+            {},
+            {
+              "relationship": 9
+            }
+          ]
+        },
+        {
+          "name": "霜炎珍宝",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 138000,
+              "book": 1000
+            },
+            {
+              "xp": 276000,
+              "book": 2000
+            },
+            {
+              "xp": 414600,
+              "book": 3000
+            },
+            {
+              "xp": 552600,
+              "book": 4000
+            },
+            {
+              "xp": 691200,
+              "book": 5000
+            },
+            {
+              "xp": 829200,
+              "book": 6000
+            },
+            {
+              "xp": 967200,
+              "book": 7000
+            },
+            {
+              "xp": 1105800,
+              "book": 8000
+            },
+            {
+              "xp": 1243800,
+              "book": 9000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 14
+            },
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {
+              "skillTotal": 28
+            }
+          ]
+        },
+        {
+          "name": "効率採掘",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 186600,
+              "book": 1200
+            },
+            {
+              "xp": 373200,
+              "book": 2400
+            },
+            {
+              "xp": 559800,
+              "book": 3600
+            },
+            {
+              "xp": 746400,
+              "book": 4800
+            },
+            {
+              "xp": 933000,
+              "book": 6000
+            },
+            {
+              "xp": 1119600,
+              "book": 7200
+            },
+            {
+              "xp": 1306200,
+              "book": 8400
+            },
+            {
+              "xp": 1492800,
+              "book": 9600
+            },
+            {
+              "xp": 1679400,
+              "book": 10800
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 22
+            },
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {
+              "skillTotal": 39
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/kathy/",
+        "verified": "2026-10-04",
+        "max": 600,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 40,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 60,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 80,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 100,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 120,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 140,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 160,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 180,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 200,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 240,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 260,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 280,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 300,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 320,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 340,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 360,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 380,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 400,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 440,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 460,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 480,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 500,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 520,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 540,
+                "stat": "Troop HP",
+                "percent": 0.6
+              },
+              {
+                "progress": 560,
+                "stat": "Troop DEF",
+                "percent": 0.6
+              },
+              {
+                "progress": 580,
+                "stat": "Troop Lethality",
+                "percent": 0.6
+              },
+              {
+                "progress": 600,
+                "stat": "Troop HP",
+                "percent": 0.6
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/kathy/",
+      "requirementsVerified": "2026-10-04"
+    },
+    {
+      "id": "gareth",
+      "name": "ガレス",
+      "source": "https://www.whiteoutsurvival.wiki/ja/experts/%E3%82%AC%E3%83%AC%E3%82%B9/",
+      "affinity": [
+        {
+          "xp": 0,
+          "sigil": 0
+        },
+        {
+          "xp": 1000,
+          "sigil": 0
+        },
+        {
+          "xp": 3000,
+          "sigil": 0
+        },
+        {
+          "xp": 3150,
+          "sigil": 0
+        },
+        {
+          "xp": 3300,
+          "sigil": 0
+        },
+        {
+          "xp": 3450,
+          "sigil": 0
+        },
+        {
+          "xp": 3600,
+          "sigil": 0
+        },
+        {
+          "xp": 3900,
+          "sigil": 0
+        },
+        {
+          "xp": 4200,
+          "sigil": 0
+        },
+        {
+          "xp": 4500,
+          "sigil": 0
+        },
+        {
+          "xp": 4800,
+          "sigil": 30
+        },
+        {
+          "xp": 5100,
+          "sigil": 0
+        },
+        {
+          "xp": 5400,
+          "sigil": 0
+        },
+        {
+          "xp": 5700,
+          "sigil": 0
+        },
+        {
+          "xp": 6000,
+          "sigil": 0
+        },
+        {
+          "xp": 6300,
+          "sigil": 0
+        },
+        {
+          "xp": 6600,
+          "sigil": 0
+        },
+        {
+          "xp": 6900,
+          "sigil": 0
+        },
+        {
+          "xp": 7200,
+          "sigil": 0
+        },
+        {
+          "xp": 7500,
+          "sigil": 0
+        },
+        {
+          "xp": 7800,
+          "sigil": 60
+        },
+        {
+          "xp": 8100,
+          "sigil": 0
+        },
+        {
+          "xp": 8400,
+          "sigil": 0
+        },
+        {
+          "xp": 8700,
+          "sigil": 0
+        },
+        {
+          "xp": 9000,
+          "sigil": 0
+        },
+        {
+          "xp": 9300,
+          "sigil": 0
+        },
+        {
+          "xp": 9600,
+          "sigil": 0
+        },
+        {
+          "xp": 9900,
+          "sigil": 0
+        },
+        {
+          "xp": 10200,
+          "sigil": 0
+        },
+        {
+          "xp": 10500,
+          "sigil": 0
+        },
+        {
+          "xp": 10950,
+          "sigil": 120
+        },
+        {
+          "xp": 11400,
+          "sigil": 0
+        },
+        {
+          "xp": 11850,
+          "sigil": 0
+        },
+        {
+          "xp": 12300,
+          "sigil": 0
+        },
+        {
+          "xp": 12750,
+          "sigil": 0
+        },
+        {
+          "xp": 13200,
+          "sigil": 0
+        },
+        {
+          "xp": 13650,
+          "sigil": 0
+        },
+        {
+          "xp": 14100,
+          "sigil": 0
+        },
+        {
+          "xp": 14550,
+          "sigil": 0
+        },
+        {
+          "xp": 15000,
+          "sigil": 0
+        },
+        {
+          "xp": 15600,
+          "sigil": 180
+        },
+        {
+          "xp": 16200,
+          "sigil": 0
+        },
+        {
+          "xp": 16800,
+          "sigil": 0
+        },
+        {
+          "xp": 17400,
+          "sigil": 0
+        },
+        {
+          "xp": 18000,
+          "sigil": 0
+        },
+        {
+          "xp": 18600,
+          "sigil": 0
+        },
+        {
+          "xp": 19200,
+          "sigil": 0
+        },
+        {
+          "xp": 19800,
+          "sigil": 0
+        },
+        {
+          "xp": 20400,
+          "sigil": 0
+        },
+        {
+          "xp": 21000,
+          "sigil": 0
+        },
+        {
+          "xp": 21750,
+          "sigil": 240
+        },
+        {
+          "xp": 22500,
+          "sigil": 0
+        },
+        {
+          "xp": 23250,
+          "sigil": 0
+        },
+        {
+          "xp": 24000,
+          "sigil": 0
+        },
+        {
+          "xp": 24750,
+          "sigil": 0
+        },
+        {
+          "xp": 25500,
+          "sigil": 0
+        },
+        {
+          "xp": 26250,
+          "sigil": 0
+        },
+        {
+          "xp": 27000,
+          "sigil": 0
+        },
+        {
+          "xp": 27750,
+          "sigil": 0
+        },
+        {
+          "xp": 28500,
+          "sigil": 0
+        },
+        {
+          "xp": 29250,
+          "sigil": 300
+        },
+        {
+          "xp": 30000,
+          "sigil": 0
+        },
+        {
+          "xp": 30750,
+          "sigil": 0
+        },
+        {
+          "xp": 31500,
+          "sigil": 0
+        },
+        {
+          "xp": 32250,
+          "sigil": 0
+        },
+        {
+          "xp": 33000,
+          "sigil": 0
+        },
+        {
+          "xp": 33750,
+          "sigil": 0
+        },
+        {
+          "xp": 34500,
+          "sigil": 0
+        },
+        {
+          "xp": 35250,
+          "sigil": 0
+        },
+        {
+          "xp": 36000,
+          "sigil": 0
+        },
+        {
+          "xp": 36750,
+          "sigil": 360
+        },
+        {
+          "xp": 37500,
+          "sigil": 0
+        },
+        {
+          "xp": 38250,
+          "sigil": 0
+        },
+        {
+          "xp": 39000,
+          "sigil": 0
+        },
+        {
+          "xp": 39750,
+          "sigil": 0
+        },
+        {
+          "xp": 40500,
+          "sigil": 0
+        },
+        {
+          "xp": 41250,
+          "sigil": 0
+        },
+        {
+          "xp": 42000,
+          "sigil": 0
+        },
+        {
+          "xp": 42750,
+          "sigil": 0
+        },
+        {
+          "xp": 43500,
+          "sigil": 0
+        },
+        {
+          "xp": 44250,
+          "sigil": 420
+        },
+        {
+          "xp": 45000,
+          "sigil": 0
+        },
+        {
+          "xp": 45750,
+          "sigil": 0
+        },
+        {
+          "xp": 46500,
+          "sigil": 0
+        },
+        {
+          "xp": 47250,
+          "sigil": 0
+        },
+        {
+          "xp": 48000,
+          "sigil": 0
+        },
+        {
+          "xp": 48750,
+          "sigil": 0
+        },
+        {
+          "xp": 49500,
+          "sigil": 0
+        },
+        {
+          "xp": 50250,
+          "sigil": 0
+        },
+        {
+          "xp": 51000,
+          "sigil": 0
+        },
+        {
+          "xp": 51750,
+          "sigil": 480
+        },
+        {
+          "xp": 52500,
+          "sigil": 0
+        },
+        {
+          "xp": 53250,
+          "sigil": 0
+        },
+        {
+          "xp": 54000,
+          "sigil": 0
+        },
+        {
+          "xp": 54750,
+          "sigil": 0
+        },
+        {
+          "xp": 55500,
+          "sigil": 0
+        },
+        {
+          "xp": 56250,
+          "sigil": 0
+        },
+        {
+          "xp": 57000,
+          "sigil": 0
+        },
+        {
+          "xp": 57750,
+          "sigil": 0
+        },
+        {
+          "xp": 58500,
+          "sigil": 0
+        },
+        {
+          "xp": 59250,
+          "sigil": 540
+        }
+      ],
+      "skills": [
+        {
+          "name": "鉄林の贈物",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 25800,
+              "book": 300
+            },
+            {
+              "xp": 51600,
+              "book": 600
+            },
+            {
+              "xp": 77400,
+              "book": 900
+            },
+            {
+              "xp": 103200,
+              "book": 1200
+            },
+            {
+              "xp": 129600,
+              "book": 1500
+            },
+            {
+              "xp": 155400,
+              "book": 1800
+            },
+            {
+              "xp": 181200,
+              "book": 2100
+            },
+            {
+              "xp": 207000,
+              "book": 2400
+            },
+            {
+              "xp": 232800,
+              "book": 2700
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 2
+            },
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {
+              "relationship": 8
+            }
+          ]
+        },
+        {
+          "name": "鉄棘戦陣",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 172800,
+              "book": 1250
+            },
+            {
+              "xp": 345600,
+              "book": 2500
+            },
+            {
+              "xp": 518400,
+              "book": 3750
+            },
+            {
+              "xp": 691200,
+              "book": 5000
+            },
+            {
+              "xp": 864000,
+              "book": 6250
+            },
+            {
+              "xp": 1036800,
+              "book": 7500
+            },
+            {
+              "xp": 1209600,
+              "book": 8750
+            },
+            {
+              "xp": 1382400,
+              "book": 10000
+            },
+            {
+              "xp": 1555200,
+              "book": 11250
+            },
+            {
+              "xp": 1728000,
+              "book": 12500
+            },
+            {
+              "xp": 1900800,
+              "book": 13750
+            },
+            {
+              "xp": 2073600,
+              "book": 15000
+            },
+            {
+              "xp": 2419200,
+              "book": 17500
+            },
+            {
+              "xp": 2764800,
+              "book": 20000
+            },
+            {
+              "xp": 2764800,
+              "book": 20000
+            },
+            {
+              "xp": 3110400,
+              "book": 22500
+            },
+            {
+              "xp": 3110400,
+              "book": 22500
+            },
+            {
+              "xp": 3456000,
+              "book": 25000
+            },
+            {
+              "xp": 3456000,
+              "book": 25000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 3
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "relationship": 6
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "relationship": 8
+            },
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "name": "不敗の鉄軍",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 194400,
+              "book": 1250
+            },
+            {
+              "xp": 388800,
+              "book": 2500
+            },
+            {
+              "xp": 583200,
+              "book": 3750
+            },
+            {
+              "xp": 777600,
+              "book": 5000
+            },
+            {
+              "xp": 972000,
+              "book": 6250
+            },
+            {
+              "xp": 1166400,
+              "book": 7500
+            },
+            {
+              "xp": 1360800,
+              "book": 8750
+            },
+            {
+              "xp": 1555200,
+              "book": 10000
+            },
+            {
+              "xp": 1749600,
+              "book": 11250
+            },
+            {
+              "xp": 1944000,
+              "book": 12500
+            },
+            {
+              "xp": 2138400,
+              "book": 13750
+            },
+            {
+              "xp": 2332800,
+              "book": 15000
+            },
+            {
+              "xp": 2721600,
+              "book": 17500
+            },
+            {
+              "xp": 3110400,
+              "book": 20000
+            },
+            {
+              "xp": 3110400,
+              "book": 20000
+            },
+            {
+              "xp": 3499200,
+              "book": 22500
+            },
+            {
+              "xp": 3499200,
+              "book": 22500
+            },
+            {
+              "xp": 3888000,
+              "book": 25000
+            },
+            {
+              "xp": 3888000,
+              "book": 25000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 4
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 20
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 40
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 50
+            }
+          ]
+        },
+        {
+          "name": "威風震天",
+          "levels": [
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 0,
+              "book": 0
+            },
+            {
+              "xp": 760200,
+              "book": 4000
+            },
+            {
+              "xp": 1520400,
+              "book": 8000
+            },
+            {
+              "xp": 2280600,
+              "book": 12000
+            },
+            {
+              "xp": 3040800,
+              "book": 16000
+            },
+            {
+              "xp": 3801600,
+              "book": 20000
+            },
+            {
+              "xp": 4561800,
+              "book": 24000
+            },
+            {
+              "xp": 5322000,
+              "book": 28000
+            },
+            {
+              "xp": 6082200,
+              "book": 32000
+            },
+            {
+              "xp": 6842400,
+              "book": 36000
+            },
+            {
+              "xp": 7603200,
+              "book": 40000
+            },
+            {
+              "xp": 8363400,
+              "book": 44000
+            },
+            {
+              "xp": 9123600,
+              "book": 48000
+            },
+            {
+              "xp": 10644000,
+              "book": 56000
+            },
+            {
+              "xp": 12165000,
+              "book": 64000
+            },
+            {
+              "xp": 12165000,
+              "book": 64000
+            },
+            {
+              "xp": 13685400,
+              "book": 72000
+            },
+            {
+              "xp": 13685400,
+              "book": 72000
+            },
+            {
+              "xp": 15206400,
+              "book": 80000
+            },
+            {
+              "xp": 15206400,
+              "book": 80000
+            }
+          ],
+          "requirements": [
+            null,
+            {
+              "relationship": 5
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 30
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 45
+            },
+            {},
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 55
+            },
+            {},
+            {},
+            {},
+            {
+              "skillTotal": 69
+            }
+          ]
+        }
+      ],
+      "research": {
+        "source": "https://wosheroes.com/experts/gareth/",
+        "verified": "2026-10-04",
+        "max": 1200,
+        "paths": [
+          {
+            "start": 1,
+            "end": 200,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 20,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 40,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 60,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 80,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 100,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 120,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 140,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 160,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 180,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 200,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              }
+            ]
+          },
+          {
+            "start": 201,
+            "end": 400,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 220,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 240,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 260,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 280,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 300,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 320,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 340,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 360,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 380,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 400,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              }
+            ]
+          },
+          {
+            "start": 401,
+            "end": 600,
+            "sigil": 10,
+            "milestones": [
+              {
+                "progress": 420,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 440,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 460,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 480,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 500,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 520,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 540,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              },
+              {
+                "progress": 560,
+                "stat": "Lancer HP",
+                "percent": 1.8
+              },
+              {
+                "progress": 580,
+                "stat": "Lancer ATK",
+                "percent": 1.8
+              },
+              {
+                "progress": 600,
+                "stat": "Lancer DEF",
+                "percent": 1.8
+              }
+            ]
+          },
+          {
+            "start": 601,
+            "end": 800,
+            "sigil": 20,
+            "milestones": [
+              {
+                "progress": 620,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 640,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 660,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 680,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 700,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 720,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 740,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 760,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 780,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 800,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              }
+            ]
+          },
+          {
+            "start": 801,
+            "end": 1000,
+            "sigil": 20,
+            "milestones": [
+              {
+                "progress": 820,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 840,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 860,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 880,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 900,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 920,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 940,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 960,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 980,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 1000,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              }
+            ]
+          },
+          {
+            "start": 1001,
+            "end": 1200,
+            "sigil": 20,
+            "milestones": [
+              {
+                "progress": 1020,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 1040,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 1060,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 1080,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 1100,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 1120,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 1140,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              },
+              {
+                "progress": 1160,
+                "stat": "Lancer HP",
+                "percent": 3.0
+              },
+              {
+                "progress": 1180,
+                "stat": "Lancer ATK",
+                "percent": 3.0
+              },
+              {
+                "progress": 1200,
+                "stat": "Lancer DEF",
+                "percent": 3.0
+              }
+            ]
+          }
+        ],
+        "confirmedGateMax": 600
+      },
+      "requirementsSource": "https://wosheroes.com/experts/gareth/",
+      "requirementsVerified": "2026-10-04"
+    }
+  ]
+}

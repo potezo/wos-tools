@@ -1,0 +1,1516 @@
+{
+  "verified": "2026-09-13",
+  "source": "https://www.whiteoutsurvival.wiki/ja/chief-gear/chief-ja/",
+  "ranks": [
+    {
+      "name": "未装備",
+      "tier": "未装備",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 0,
+      "polish": 0,
+      "design": 0,
+      "amber": 0
+    },
+    {
+      "name": "ノーマル ☆0",
+      "tier": "ノーマル",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 1500,
+      "polish": 15,
+      "design": 0,
+      "amber": 0
+    },
+    {
+      "name": "ノーマル ☆1",
+      "tier": "ノーマル",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 3800,
+      "polish": 40,
+      "design": 0,
+      "amber": 0
+    },
+    {
+      "name": "レア ☆0",
+      "tier": "レア",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 7000,
+      "polish": 70,
+      "design": 0,
+      "amber": 0
+    },
+    {
+      "name": "レア ☆1",
+      "tier": "レア",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 9700,
+      "polish": 95,
+      "design": 0,
+      "amber": 0
+    },
+    {
+      "name": "レア ☆2",
+      "tier": "レア",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 0,
+      "polish": 0,
+      "design": 45,
+      "amber": 0
+    },
+    {
+      "name": "レア ☆3",
+      "tier": "レア",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 0,
+      "polish": 0,
+      "design": 50,
+      "amber": 0
+    },
+    {
+      "name": "エピック ☆0",
+      "tier": "エピック",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 0,
+      "polish": 0,
+      "design": 60,
+      "amber": 0
+    },
+    {
+      "name": "エピック ☆1",
+      "tier": "エピック",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 0,
+      "polish": 0,
+      "design": 70,
+      "amber": 0
+    },
+    {
+      "name": "エピック ☆2",
+      "tier": "エピック",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 6500,
+      "polish": 65,
+      "design": 40,
+      "amber": 0
+    },
+    {
+      "name": "エピック ☆3",
+      "tier": "エピック",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 8000,
+      "polish": 80,
+      "design": 50,
+      "amber": 0
+    },
+    {
+      "name": "エピックT1 ☆0",
+      "tier": "エピックT1",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 10000,
+      "polish": 95,
+      "design": 60,
+      "amber": 0
+    },
+    {
+      "name": "エピックT1 ☆1",
+      "tier": "エピックT1",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 11000,
+      "polish": 110,
+      "design": 70,
+      "amber": 0
+    },
+    {
+      "name": "エピックT1 ☆2",
+      "tier": "エピックT1",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 13000,
+      "polish": 130,
+      "design": 85,
+      "amber": 0
+    },
+    {
+      "name": "エピックT1 ☆3",
+      "tier": "エピックT1",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 15000,
+      "polish": 160,
+      "design": 100,
+      "amber": 0
+    },
+    {
+      "name": "レジェンド ☆0",
+      "tier": "レジェンド",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 22000,
+      "polish": 220,
+      "design": 40,
+      "amber": 0
+    },
+    {
+      "name": "レジェンド ☆1",
+      "tier": "レジェンド",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 23000,
+      "polish": 230,
+      "design": 40,
+      "amber": 0
+    },
+    {
+      "name": "レジェンド ☆2",
+      "tier": "レジェンド",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 25000,
+      "polish": 250,
+      "design": 45,
+      "amber": 0
+    },
+    {
+      "name": "レジェンド ☆3",
+      "tier": "レジェンド",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 26000,
+      "polish": 260,
+      "design": 45,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT1 ☆0",
+      "tier": "レジェンドT1",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 28000,
+      "polish": 280,
+      "design": 45,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT1 ☆1",
+      "tier": "レジェンドT1",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 30000,
+      "polish": 300,
+      "design": 55,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT1 ☆2",
+      "tier": "レジェンドT1",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 32000,
+      "polish": 320,
+      "design": 55,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT1 ☆3",
+      "tier": "レジェンドT1",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 35000,
+      "polish": 340,
+      "design": 55,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT2 ☆0",
+      "tier": "レジェンドT2",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 38000,
+      "polish": 360,
+      "design": 55,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT2 ☆1",
+      "tier": "レジェンドT2",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 43000,
+      "polish": 430,
+      "design": 75,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT2 ☆2",
+      "tier": "レジェンドT2",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 45000,
+      "polish": 460,
+      "design": 80,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT2 ☆3・段階0",
+      "tier": "レジェンドT2",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 48000,
+      "polish": 500,
+      "design": 85,
+      "amber": 0
+    },
+    {
+      "name": "レジェンドT2 ☆3・段階1",
+      "tier": "レジェンドT2",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 12500,
+      "polish": 132,
+      "design": 21,
+      "amber": 2
+    },
+    {
+      "name": "レジェンドT2 ☆3・段階2",
+      "tier": "レジェンドT2",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 12500,
+      "polish": 132,
+      "design": 21,
+      "amber": 2
+    },
+    {
+      "name": "レジェンドT2 ☆3・段階3",
+      "tier": "レジェンドT2",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 12500,
+      "polish": 132,
+      "design": 21,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆0・段階0",
+      "tier": "神話",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 12500,
+      "polish": 134,
+      "design": 22,
+      "amber": 4
+    },
+    {
+      "name": "神話 ☆0・段階1",
+      "tier": "神話",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 13000,
+      "polish": 140,
+      "design": 22,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆0・段階2",
+      "tier": "神話",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 13000,
+      "polish": 140,
+      "design": 22,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆0・段階3",
+      "tier": "神話",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 13000,
+      "polish": 140,
+      "design": 22,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆1・段階0",
+      "tier": "神話",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 13000,
+      "polish": 140,
+      "design": 24,
+      "amber": 4
+    },
+    {
+      "name": "神話 ☆1・段階1",
+      "tier": "神話",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 13500,
+      "polish": 147,
+      "design": 23,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆1・段階2",
+      "tier": "神話",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 13500,
+      "polish": 147,
+      "design": 23,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆1・段階3",
+      "tier": "神話",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 13500,
+      "polish": 147,
+      "design": 23,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆2・段階0",
+      "tier": "神話",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 13500,
+      "polish": 149,
+      "design": 26,
+      "amber": 4
+    },
+    {
+      "name": "神話 ☆2・段階1",
+      "tier": "神話",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 14000,
+      "polish": 155,
+      "design": 25,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆2・段階2",
+      "tier": "神話",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 14000,
+      "polish": 155,
+      "design": 25,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆2・段階3",
+      "tier": "神話",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 14000,
+      "polish": 155,
+      "design": 25,
+      "amber": 2
+    },
+    {
+      "name": "神話 ☆3・段階0",
+      "tier": "神話",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 14000,
+      "polish": 155,
+      "design": 25,
+      "amber": 4
+    },
+    {
+      "name": "神話 ☆3・段階1",
+      "tier": "神話",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 14750,
+      "polish": 167,
+      "design": 27,
+      "amber": 3
+    },
+    {
+      "name": "神話 ☆3・段階2",
+      "tier": "神話",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 14750,
+      "polish": 167,
+      "design": 27,
+      "amber": 3
+    },
+    {
+      "name": "神話 ☆3・段階3",
+      "tier": "神話",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 14750,
+      "polish": 167,
+      "design": 27,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆0・段階0",
+      "tier": "神話T1",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 14750,
+      "polish": 169,
+      "design": 29,
+      "amber": 6
+    },
+    {
+      "name": "神話T1 ☆0・段階1",
+      "tier": "神話T1",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 15250,
+      "polish": 175,
+      "design": 28,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆0・段階2",
+      "tier": "神話T1",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 15250,
+      "polish": 175,
+      "design": 28,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆0・段階3",
+      "tier": "神話T1",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 15250,
+      "polish": 175,
+      "design": 28,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆1・段階0",
+      "tier": "神話T1",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 15250,
+      "polish": 175,
+      "design": 31,
+      "amber": 6
+    },
+    {
+      "name": "神話T1 ☆1・段階1",
+      "tier": "神話T1",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 15750,
+      "polish": 182,
+      "design": 30,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆1・段階2",
+      "tier": "神話T1",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 15750,
+      "polish": 182,
+      "design": 30,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆1・段階3",
+      "tier": "神話T1",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 15750,
+      "polish": 182,
+      "design": 30,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆2・段階0",
+      "tier": "神話T1",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 15750,
+      "polish": 184,
+      "design": 30,
+      "amber": 6
+    },
+    {
+      "name": "神話T1 ☆2・段階1",
+      "tier": "神話T1",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 16250,
+      "polish": 190,
+      "design": 31,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆2・段階2",
+      "tier": "神話T1",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 16250,
+      "polish": 190,
+      "design": 31,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆2・段階3",
+      "tier": "神話T1",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 16250,
+      "polish": 190,
+      "design": 31,
+      "amber": 3
+    },
+    {
+      "name": "神話T1 ☆3・段階0",
+      "tier": "神話T1",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 16250,
+      "polish": 190,
+      "design": 32,
+      "amber": 6
+    },
+    {
+      "name": "神話T1 ☆3・段階1",
+      "tier": "神話T1",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 17000,
+      "polish": 202,
+      "design": 33,
+      "amber": 5
+    },
+    {
+      "name": "神話T1 ☆3・段階2",
+      "tier": "神話T1",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 17000,
+      "polish": 202,
+      "design": 33,
+      "amber": 5
+    },
+    {
+      "name": "神話T1 ☆3・段階3",
+      "tier": "神話T1",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 17000,
+      "polish": 202,
+      "design": 33,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆0・段階0",
+      "tier": "神話T2",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 17000,
+      "polish": 204,
+      "design": 36,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆0・段階1",
+      "tier": "神話T2",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 17500,
+      "polish": 210,
+      "design": 35,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆0・段階2",
+      "tier": "神話T2",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 17500,
+      "polish": 210,
+      "design": 35,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆0・段階3",
+      "tier": "神話T2",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 17500,
+      "polish": 210,
+      "design": 35,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆1・段階0",
+      "tier": "神話T2",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 17500,
+      "polish": 210,
+      "design": 35,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆1・段階1",
+      "tier": "神話T2",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 18000,
+      "polish": 217,
+      "design": 36,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆1・段階2",
+      "tier": "神話T2",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 18000,
+      "polish": 217,
+      "design": 36,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆1・段階3",
+      "tier": "神話T2",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 18000,
+      "polish": 217,
+      "design": 36,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆2・段階0",
+      "tier": "神話T2",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 18000,
+      "polish": 219,
+      "design": 37,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆2・段階1",
+      "tier": "神話T2",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 18500,
+      "polish": 225,
+      "design": 37,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆2・段階2",
+      "tier": "神話T2",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 18500,
+      "polish": 225,
+      "design": 37,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆2・段階3",
+      "tier": "神話T2",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 18500,
+      "polish": 225,
+      "design": 37,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆3・段階0",
+      "tier": "神話T2",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 18500,
+      "polish": 225,
+      "design": 39,
+      "amber": 5
+    },
+    {
+      "name": "神話T2 ☆3・段階1",
+      "tier": "神話T2",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 19250,
+      "polish": 237,
+      "design": 40,
+      "amber": 6
+    },
+    {
+      "name": "神話T2 ☆3・段階2",
+      "tier": "神話T2",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 19250,
+      "polish": 237,
+      "design": 40,
+      "amber": 6
+    },
+    {
+      "name": "神話T2 ☆3・段階3",
+      "tier": "神話T2",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 19250,
+      "polish": 237,
+      "design": 40,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆0・段階0",
+      "tier": "神話T3",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 19250,
+      "polish": 239,
+      "design": 40,
+      "amber": 7
+    },
+    {
+      "name": "神話T3 ☆0・段階1",
+      "tier": "神話T3",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 20000,
+      "polish": 247,
+      "design": 41,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆0・段階2",
+      "tier": "神話T3",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 20000,
+      "polish": 247,
+      "design": 41,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆0・段階3",
+      "tier": "神話T3",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 20000,
+      "polish": 247,
+      "design": 41,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆1・段階0",
+      "tier": "神話T3",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 20000,
+      "polish": 249,
+      "design": 42,
+      "amber": 7
+    },
+    {
+      "name": "神話T3 ☆1・段階1",
+      "tier": "神話T3",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 20750,
+      "polish": 257,
+      "design": 42,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆1・段階2",
+      "tier": "神話T3",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 20750,
+      "polish": 257,
+      "design": 42,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆1・段階3",
+      "tier": "神話T3",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 20750,
+      "polish": 257,
+      "design": 42,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆2・段階0",
+      "tier": "神話T3",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 20750,
+      "polish": 259,
+      "design": 44,
+      "amber": 7
+    },
+    {
+      "name": "神話T3 ☆2・段階1",
+      "tier": "神話T3",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 21500,
+      "polish": 267,
+      "design": 45,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆2・段階2",
+      "tier": "神話T3",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 21500,
+      "polish": 267,
+      "design": 45,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆2・段階3",
+      "tier": "神話T3",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 21500,
+      "polish": 267,
+      "design": 45,
+      "amber": 6
+    },
+    {
+      "name": "神話T3 ☆3・段階0",
+      "tier": "神話T3",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 21500,
+      "polish": 269,
+      "design": 45,
+      "amber": 7
+    },
+    {
+      "name": "神話T3 ☆3・段階1",
+      "tier": "神話T3",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 24000,
+      "polish": 300,
+      "design": 50,
+      "amber": 8
+    },
+    {
+      "name": "神話T3 ☆3・段階2",
+      "tier": "神話T3",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 24000,
+      "polish": 300,
+      "design": 50,
+      "amber": 8
+    },
+    {
+      "name": "神話T3 ☆3・段階3",
+      "tier": "神話T3",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 24000,
+      "polish": 300,
+      "design": 50,
+      "amber": 8
+    },
+    {
+      "name": "神話T3 ☆3・段階4",
+      "tier": "神話T3",
+      "stars": 3,
+      "stage": 4,
+      "alloy": 24000,
+      "polish": 300,
+      "design": 50,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆0・段階0",
+      "tier": "神話T4",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 24000,
+      "polish": 300,
+      "design": 50,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆0・段階1",
+      "tier": "神話T4",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 28000,
+      "polish": 330,
+      "design": 55,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆0・段階2",
+      "tier": "神話T4",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 28000,
+      "polish": 330,
+      "design": 55,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆0・段階3",
+      "tier": "神話T4",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 28000,
+      "polish": 330,
+      "design": 55,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆0・段階4",
+      "tier": "神話T4",
+      "stars": 0,
+      "stage": 4,
+      "alloy": 28000,
+      "polish": 330,
+      "design": 55,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆1・段階0",
+      "tier": "神話T4",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 28000,
+      "polish": 330,
+      "design": 55,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆1・段階1",
+      "tier": "神話T4",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 32000,
+      "polish": 360,
+      "design": 60,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆1・段階2",
+      "tier": "神話T4",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 32000,
+      "polish": 360,
+      "design": 60,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆1・段階3",
+      "tier": "神話T4",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 32000,
+      "polish": 360,
+      "design": 60,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆1・段階4",
+      "tier": "神話T4",
+      "stars": 1,
+      "stage": 4,
+      "alloy": 32000,
+      "polish": 360,
+      "design": 60,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆2・段階0",
+      "tier": "神話T4",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 32000,
+      "polish": 360,
+      "design": 60,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆2・段階1",
+      "tier": "神話T4",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 36000,
+      "polish": 390,
+      "design": 65,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆2・段階2",
+      "tier": "神話T4",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 36000,
+      "polish": 390,
+      "design": 65,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆2・段階3",
+      "tier": "神話T4",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 36000,
+      "polish": 390,
+      "design": 65,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆2・段階4",
+      "tier": "神話T4",
+      "stars": 2,
+      "stage": 4,
+      "alloy": 36000,
+      "polish": 390,
+      "design": 65,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆3・段階0",
+      "tier": "神話T4",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 36000,
+      "polish": 390,
+      "design": 65,
+      "amber": 8
+    },
+    {
+      "name": "神話T4 ☆3・段階1",
+      "tier": "神話T4",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 40000,
+      "polish": 420,
+      "design": 70,
+      "amber": 12
+    },
+    {
+      "name": "神話T4 ☆3・段階2",
+      "tier": "神話T4",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 40000,
+      "polish": 420,
+      "design": 70,
+      "amber": 12
+    },
+    {
+      "name": "神話T4 ☆3・段階3",
+      "tier": "神話T4",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 40000,
+      "polish": 420,
+      "design": 70,
+      "amber": 12
+    },
+    {
+      "name": "神話T4 ☆3・段階4",
+      "tier": "神話T4",
+      "stars": 3,
+      "stage": 4,
+      "alloy": 40000,
+      "polish": 420,
+      "design": 70,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆0・段階0",
+      "tier": "神話T5",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 40000,
+      "polish": 420,
+      "design": 70,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆0・段階1",
+      "tier": "神話T5",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 44000,
+      "polish": 450,
+      "design": 75,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆0・段階2",
+      "tier": "神話T5",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 44000,
+      "polish": 450,
+      "design": 75,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆0・段階3",
+      "tier": "神話T5",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 44000,
+      "polish": 450,
+      "design": 75,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆0・段階4",
+      "tier": "神話T5",
+      "stars": 0,
+      "stage": 4,
+      "alloy": 44000,
+      "polish": 450,
+      "design": 75,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆1・段階0",
+      "tier": "神話T5",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 44000,
+      "polish": 450,
+      "design": 75,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆1・段階1",
+      "tier": "神話T5",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 48000,
+      "polish": 480,
+      "design": 80,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆1・段階2",
+      "tier": "神話T5",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 48000,
+      "polish": 480,
+      "design": 80,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆1・段階3",
+      "tier": "神話T5",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 48000,
+      "polish": 480,
+      "design": 80,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆1・段階4",
+      "tier": "神話T5",
+      "stars": 1,
+      "stage": 4,
+      "alloy": 48000,
+      "polish": 480,
+      "design": 80,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆2・段階0",
+      "tier": "神話T5",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 48000,
+      "polish": 480,
+      "design": 80,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆2・段階1",
+      "tier": "神話T5",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 52000,
+      "polish": 510,
+      "design": 85,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆2・段階2",
+      "tier": "神話T5",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 52000,
+      "polish": 510,
+      "design": 85,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆2・段階3",
+      "tier": "神話T5",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 52000,
+      "polish": 510,
+      "design": 85,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆2・段階4",
+      "tier": "神話T5",
+      "stars": 2,
+      "stage": 4,
+      "alloy": 52000,
+      "polish": 510,
+      "design": 85,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆3・段階0",
+      "tier": "神話T5",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 52000,
+      "polish": 510,
+      "design": 85,
+      "amber": 12
+    },
+    {
+      "name": "神話T5 ☆3・段階1",
+      "tier": "神話T5",
+      "stars": 3,
+      "stage": 1,
+      "alloy": 56000,
+      "polish": 540,
+      "design": 90,
+      "amber": 16
+    },
+    {
+      "name": "神話T5 ☆3・段階2",
+      "tier": "神話T5",
+      "stars": 3,
+      "stage": 2,
+      "alloy": 56000,
+      "polish": 540,
+      "design": 90,
+      "amber": 16
+    },
+    {
+      "name": "神話T5 ☆3・段階3",
+      "tier": "神話T5",
+      "stars": 3,
+      "stage": 3,
+      "alloy": 56000,
+      "polish": 540,
+      "design": 90,
+      "amber": 16
+    },
+    {
+      "name": "神話T5 ☆3・段階4",
+      "tier": "神話T5",
+      "stars": 3,
+      "stage": 4,
+      "alloy": 56000,
+      "polish": 540,
+      "design": 90,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆0・段階0",
+      "tier": "神話T6",
+      "stars": 0,
+      "stage": 0,
+      "alloy": 56000,
+      "polish": 540,
+      "design": 90,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆0・段階1",
+      "tier": "神話T6",
+      "stars": 0,
+      "stage": 1,
+      "alloy": 60000,
+      "polish": 570,
+      "design": 95,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆0・段階2",
+      "tier": "神話T6",
+      "stars": 0,
+      "stage": 2,
+      "alloy": 60000,
+      "polish": 570,
+      "design": 95,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆0・段階3",
+      "tier": "神話T6",
+      "stars": 0,
+      "stage": 3,
+      "alloy": 60000,
+      "polish": 570,
+      "design": 95,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆0・段階4",
+      "tier": "神話T6",
+      "stars": 0,
+      "stage": 4,
+      "alloy": 60000,
+      "polish": 570,
+      "design": 95,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆1・段階0",
+      "tier": "神話T6",
+      "stars": 1,
+      "stage": 0,
+      "alloy": 60000,
+      "polish": 570,
+      "design": 95,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆1・段階1",
+      "tier": "神話T6",
+      "stars": 1,
+      "stage": 1,
+      "alloy": 64000,
+      "polish": 600,
+      "design": 100,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆1・段階2",
+      "tier": "神話T6",
+      "stars": 1,
+      "stage": 2,
+      "alloy": 64000,
+      "polish": 600,
+      "design": 100,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆1・段階3",
+      "tier": "神話T6",
+      "stars": 1,
+      "stage": 3,
+      "alloy": 64000,
+      "polish": 600,
+      "design": 100,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆1・段階4",
+      "tier": "神話T6",
+      "stars": 1,
+      "stage": 4,
+      "alloy": 64000,
+      "polish": 600,
+      "design": 100,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆2・段階0",
+      "tier": "神話T6",
+      "stars": 2,
+      "stage": 0,
+      "alloy": 64000,
+      "polish": 600,
+      "design": 100,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆2・段階1",
+      "tier": "神話T6",
+      "stars": 2,
+      "stage": 1,
+      "alloy": 68000,
+      "polish": 630,
+      "design": 105,
+      "amber": 16
+    },
+ {
+      "name": "神話T6 ☆2・段階2",
+      "tier": "神話T6",
+      "stars": 2,
+      "stage": 2,
+      "alloy": 68000,
+      "polish": 630,
+      "design": 105,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆2・段階3",
+      "tier": "神話T6",
+      "stars": 2,
+      "stage": 3,
+      "alloy": 68000,
+      "polish": 630,
+      "design": 105,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆2・段階4",
+      "tier": "神話T6",
+      "stars": 2,
+      "stage": 4,
+      "alloy": 68000,
+      "polish": 630,
+      "design": 105,
+      "amber": 16
+    },
+    {
+      "name": "神話T6 ☆3・段階0",
+      "tier": "神話T6",
+      "stars": 3,
+      "stage": 0,
+      "alloy": 68000,
+      "polish": 630,
+      "design": 105,
+      "amber": 16
+    }
+  ]
+}
