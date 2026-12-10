@@ -1,7 +1,7 @@
-import {initial,copy,label,priorities,resources,calculate,generate,sequence,validate,effectiveSpeed} from './fc-logic.mjs';
-import {CloudStore} from './cloud-store.mjs';
+import {initial,copy,label,priorities,resources,calculate,generate,sequence,validate,effectiveSpeed} from './logic.mjs';
+import {CloudStore} from '../../shared/cloud-store.mjs';
 const $=s=>document.querySelector(s),key='frost-fc-planner-v1',cloud=new CloudStore(key,'#save-status');
-const data=await fetch('./fc-costs.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('素材表を取得できません');return r.json();});
+const data=await fetch(new URL('./costs.json',import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('素材表を取得できません');return r.json();});
 // Building indices are also used by saved values and prerequisites.
 const buildingRows=[0,1,2,3,5,4,6].map(i=>[data.buildings[i],i]);
 const uid=()=>crypto.randomUUID(),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),num=n=>n.toLocaleString('ja-JP'),time=n=>`${Math.floor(n/1440)}日${Math.floor(n%1440/60)}時間${n%60}分`;

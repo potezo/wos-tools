@@ -1,5 +1,5 @@
 import {CHARM_VALUES,charmLabel,validCharm} from './charm-stages.mjs';
-import {CloudStore} from './cloud-store.mjs';
+import {CloudStore} from '../../shared/cloud-store.mjs';
 import {DEFAULT_LEVELS,TROOPS,MATERIALS,STRATEGIES,clone,zero,summarize,autoPlan,validateSaved} from './logic.mjs';
 const $=s=>document.querySelector(s), fmt=n=>n.toLocaleString('ja-JP'), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Keep persisted group indices stable; reorder presentation only.
@@ -8,7 +8,7 @@ const KEY='frost-gem-planner-v1';let state, costs, toastTimer;
 const cloud=new CloudStore(KEY,'#save-status');
 const defaultPlan=(strategy,index)=>({id:crypto.randomUUID(),name:STRATEGIES[strategy].name,strategy,manual:false,target:clone(DEFAULT_LEVELS)});
 try{
- const response=await fetch('./costs.json?stages=1');if(!response.ok)throw new Error('cost data');const data=await response.json();costs=data.costs;costs.stages=data.stages;
+ const response=await fetch(new URL('./costs.json',import.meta.url));if(!response.ok)throw new Error('cost data');const data=await response.json();costs=data.costs;costs.stages=data.stages;
  state={version:1,stock:zero(),current:clone(DEFAULT_LEVELS),cap:11,plans:['shield','bow','lance','balanced'].map(defaultPlan)};
  try{const stored=await cloud.load();if(stored)state=validateSaved(JSON.parse(stored));}catch{toast('保存データを読み込めなかったため、初期値で開きました。');}
  renderSetup();recompute();renderPlans();renderReference();bindEvents();save();

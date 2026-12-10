@@ -1,10 +1,10 @@
-import {validateSaved as gem} from './logic.mjs';
-import {validateState as hero,currentIssues} from './hero-logic.mjs';
-import {validate as expert} from './expert-logic.mjs';
-import {validate as pet} from './pet-logic.mjs';
-import {validate as chief} from './chief-logic.mjs';
-import {validate as fc} from './fc-logic.mjs';
-import {validate as academy} from './academy-logic.mjs';
+import {validateSaved as gem} from '../features/gems/logic.mjs';
+import {validateState as hero,currentIssues} from '../features/hero/logic.mjs';
+import {validate as expert} from '../features/experts/logic.mjs';
+import {validate as pet} from '../features/pets/logic.mjs';
+import {validate as chief} from '../features/chief/logic.mjs';
+import {validate as fc} from '../features/fc/logic.mjs';
+import {validate as academy} from '../features/academy/logic.mjs';
 export const scopes={gem:'frost-gem-planner-v1',hero:'frost-hero-planner-v1',expert:'frost-expert-planner-v1',pet:'frost-pet-planner-v1',chief:'frost-chief-planner-v1',fc:'frost-fc-planner-v1',academy:'frost-academy-planner-v1'};
 const validators={gem,hero,expert,pet,chief,fc,academy};
 export async function validateBackup(value,loadData){

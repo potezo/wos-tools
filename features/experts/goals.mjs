@@ -1,5 +1,5 @@
-import {completePrerequisites,skillRequirement} from './expert-requirements.mjs';
-import {targetOf} from './expert-logic.mjs';
+import {completePrerequisites,skillRequirement} from './requirements.mjs';
+import {targetOf} from './logic.mjs';
 
 export const NEW_EXPERT_GOALS=[
  {id:'baldur',name:'バルド',scope:'同盟イベント・素材獲得',description:'戦火の栄誉Lv6で同盟争覇ショップに学識の書、Lv10で共通の印が追加。交換にはショップ通貨が必要です。',goals:[{label:'学識の書の交換を解放',skill:1,level:6},{label:'共通の印の交換を解放',skill:1,level:10}]},

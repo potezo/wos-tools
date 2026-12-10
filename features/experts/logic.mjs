@@ -1,4 +1,4 @@
-import {assessPlan} from './expert-requirements.mjs';
+import {assessPlan} from './requirements.mjs';
 export const GIFTS=[{key:'sail',name:'征服の帆',value:1000},{key:'heart',name:'灼熱の心',value:100},{key:'compass',name:'コンパス',value:10}];
 export const researchProgress=c=>c.research??0;
 export function researchCost(expert,from,to){const max=expert.research?.max??0;if(!Number.isInteger(from)||!Number.isInteger(to)||from<0||to<from||to>max)throw new Error('研究進捗が範囲外です');return expert.research.paths.reduce((sum,p)=>sum+Math.max(0,Math.min(to,p.end)-Math.max(from,p.start-1))*p.sigil,0);}

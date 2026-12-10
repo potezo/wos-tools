@@ -1,12 +1,12 @@
-import {CloudStore} from './cloud-store.mjs';
-import {HEROES,PARTS,INITIAL,KEYS,MATERIALS,STRATEGIES,MODES,copy,zero,requiredForge,adjustCurrentSlot,forgeLabel,forgeBonus,slotName,currentIssues,calculate,normalizeTarget,generate,validateState} from './hero-logic.mjs';
+import {CloudStore} from '../../shared/cloud-store.mjs';
+import {HEROES,PARTS,INITIAL,KEYS,MATERIALS,STRATEGIES,MODES,copy,zero,requiredForge,adjustCurrentSlot,forgeLabel,forgeBonus,slotName,currentIssues,calculate,normalizeTarget,generate,validateState} from './logic.mjs';
 const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ja-JP'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const STORAGE='frost-hero-planner-v1';let state,data,timer;
 const cloud=new CloudStore(STORAGE,'#hero-save-status');
 const makePlan=strategy=>({id:crypto.randomUUID(),name:STRATEGIES[strategy].name,strategy,mode:'level',manual:false,target:copy(INITIAL)});
 const legacyPlanNames={'ジェロ優先':'盾英雄優先','ミア優先':'槍英雄優先','グレッグ優先':'弓英雄優先'};
 const labels={nuts:['100XP / 個','▧'],mithril:['配能に使用','◇'],stone:['精錬エナジー石','△'],gear:['レジェンド装備','▤']};
-try{const r=await fetch('./hero-costs.json?refinement=5');if(!r.ok)throw new Error('素材表を読み込めませんでした');data=await r.json();state={version:1,current:copy(INITIAL),stock:zero(),plans:['jero','greg','mia','balanced'].map(makePlan)};
+try{const r=await fetch(new URL('./costs.json',import.meta.url));if(!r.ok)throw new Error('素材表を読み込めませんでした');data=await r.json();state={version:1,current:copy(INITIAL),stock:zero(),plans:['jero','greg','mia','balanced'].map(makePlan)};
 try{const saved=await cloud.load();if(saved)state=validateState(JSON.parse(saved));if(currentIssues(state.current).length)throw new Error('invalid current');for(const p of state.plans)if(legacyPlanNames[p.name])p.name=legacyPlanNames[p.name];}catch{state={version:1,current:copy(INITIAL),stock:zero(),plans:['jero','greg','mia','balanced'].map(makePlan)};toast('保存データを読み込めなかったため、指定の初期値で開きました。');}
 renderStock();renderCurrent();recompute();renderPlans();renderReference();bind();save();
 }catch(e){$('#hero-notice').textContent='読み込みに失敗しました。ページを再読み込みしてください。';$('#hero-calculate').disabled=true;console.error(e);}

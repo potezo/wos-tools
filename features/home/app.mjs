@@ -1,14 +1,14 @@
-import {stateRequest,scopedStorage as localStorage} from './sync-client.mjs';
+import {stateRequest,scopedStorage as localStorage} from '../../shared/sync-client.mjs';
 const $=s=>document.querySelector(s);
 const nf=new Intl.NumberFormat('ja-JP');
 const scopeDefs=[
- {scope:'academy',key:'frost-academy-planner-v1',title:'戦争学園',icon:'◇',href:'./academy.html',tone:'expert',fields:[['shards','火晶微粒子'],['steel','鋼材'],['fc','学園用の火晶'],['research','研究専用加速','time'],['building','学園用の建造加速','time'],['general','学園用の一般加速','time']]},
- {scope:'fc',key:'frost-fc-planner-v1',title:'火晶・建造加速',icon:'◆',href:'./fc.html',tone:'fire',fields:[['fc','火晶'],['building','建造加速','time'],['general','一般加速','time']]},
- {scope:'gem',key:'frost-gem-planner-v1',title:'宝石',icon:'◇',href:'./gems.html',tone:'gem',fields:[['guide','指南'],['design','宝石図面'],['secret','宝石秘典']]},
- {scope:'hero',key:'frost-hero-planner-v1',title:'英雄装備',icon:'⬡',href:'./hero.html',tone:'hero',fields:[['nuts','ナット'],['small','10XPパーツ'],['mithril','ミスリル'],['stone','精錬石'],['gear','餌装備']]},
- {scope:'expert',key:'frost-expert-planner-v1',title:'専門家',icon:'▤',href:'./experts.html',tone:'expert',fields:[['sail','征服の帆'],['heart','灼熱の心'],['compass','コンパス'],['common','共通の印'],['book','学識の書'],['learning','学習加速','time'],['general','一般加速','time']]},
- {scope:'pet',key:'frost-pet-planner-v1',title:'ペット',icon:'✦',href:'./pets.html',tone:'pet',fields:[['food','ペットの餌'],['manual','調教手帳'],['potion','活力薬'],['serum','強化血清'],['chest','カスタム箱']]},
- {scope:'chief',key:'frost-chief-planner-v1',title:'領主装備',icon:'♜',href:'./chief.html',tone:'chief',fields:[['alloy','強靭な合金'],['polish','研磨剤'],['design','設計図面'],['amber','月光琥珀']]}
+ {scope:'academy',key:'frost-academy-planner-v1',title:'戦争学園',icon:'◇',href:'./features/academy/',tone:'expert',fields:[['shards','火晶微粒子'],['steel','鋼材'],['fc','学園用の火晶'],['research','研究専用加速','time'],['building','学園用の建造加速','time'],['general','学園用の一般加速','time']]},
+ {scope:'fc',key:'frost-fc-planner-v1',title:'火晶・建造加速',icon:'◆',href:'./features/fc/',tone:'fire',fields:[['fc','火晶'],['building','建造加速','time'],['general','一般加速','time']]},
+ {scope:'gem',key:'frost-gem-planner-v1',title:'宝石',icon:'◇',href:'./features/gems/',tone:'gem',fields:[['guide','指南'],['design','宝石図面'],['secret','宝石秘典']]},
+ {scope:'hero',key:'frost-hero-planner-v1',title:'英雄装備',icon:'⬡',href:'./features/hero/',tone:'hero',fields:[['nuts','ナット'],['small','10XPパーツ'],['mithril','ミスリル'],['stone','精錬石'],['gear','餌装備']]},
+ {scope:'expert',key:'frost-expert-planner-v1',title:'専門家',icon:'▤',href:'./features/experts/',tone:'expert',fields:[['sail','征服の帆'],['heart','灼熱の心'],['compass','コンパス'],['common','共通の印'],['book','学識の書'],['learning','学習加速','time'],['general','一般加速','time']]},
+ {scope:'pet',key:'frost-pet-planner-v1',title:'ペット',icon:'✦',href:'./features/pets/',tone:'pet',fields:[['food','ペットの餌'],['manual','調教手帳'],['potion','活力薬'],['serum','強化血清'],['chest','カスタム箱']]},
+ {scope:'chief',key:'frost-chief-planner-v1',title:'領主装備',icon:'♜',href:'./features/chief/',tone:'chief',fields:[['alloy','強靭な合金'],['polish','研磨剤'],['design','設計図面'],['amber','月光琥珀']]}
 ];
 const records=new Map();let toastTimer;
 function toast(text){clearTimeout(toastTimer);$('#toast').textContent=text;$('#toast').hidden=false;toastTimer=setTimeout(()=>$('#toast').hidden=true,3500);}
