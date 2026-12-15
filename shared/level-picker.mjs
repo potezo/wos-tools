@@ -16,8 +16,8 @@ export function choices(field){
  }));
  const min=Number(field.min),max=Number(field.max);
  return Array.from({length:max-min+1},(_,i)=>{
-  const n=min+i,start=Math.floor((n-1)/20)*20+1;
-  return {value:String(n),label:String(n),group:Math.max(min,start)+'〜'+Math.min(max,start+19)};
+  const n=min+i,start=Math.floor(Math.max(0,n-1)/20)*20+1;
+  return {value:String(n),label:String(n),group:Math.max(min,start===1?0:start)+'〜'+Math.min(max,start+19)};
  });
 }
 function openPicker(field,trigger){
@@ -25,7 +25,7 @@ function openPicker(field,trigger){
  const idx=entries.findIndex(e=>e.value===field.value);
  if(idx<0)return;
  const dialog=node('dialog','level-picker','');
- const title=node('h2','',field.getAttribute('aria-label'));
+ const title=node('h2','',field.getAttribute('aria-label')||field.labels?.[0]?.firstChild?.textContent||'選択してください');
  title.id='picker-heading';
  dialog.setAttribute('aria-labelledby',title.id);
  const close=button('閉じる',()=>dialog.close());
@@ -40,19 +40,25 @@ function openPicker(field,trigger){
   field.dispatchEvent(new Event('change',{bubbles:true}));
   if(trigger.isConnected)sync(field,trigger);
  }
- const prev=button('−1',()=>choose(entries[idx-1]));
- const next=button('＋1',()=>choose(entries[idx+1]));
+ const numeric=field.type==='number'||field.hasAttribute('data-level')||field.closest('.game-slot')||entries.every(e=>/^[0-9]+$/.test(e.label));
+ const prev=button(numeric?'−1':'前へ',()=>choose(entries[idx-1]));
+ const next=button(numeric?'＋1':'次へ',()=>choose(entries[idx+1]));
  prev.disabled=idx===0;
  next.disabled=idx===entries.length-1;
  step.append(prev,current,next);
  const groups=[...new Set(entries.map(e=>e.group))];
+ const ranges=node('div','pick-groups pick-ranges','');
  const tabs=node('div','pick-groups',''),grid=node('div','pick-values','');
  function render(group){
   for(const [i,b] of Array.from(tabs.children).entries())b.setAttribute('aria-pressed',String(groups[i]===group));
   grid.replaceChildren();
+  const block=Math.floor(groups.indexOf(group)/5);
+  for(const [i,b] of Array.from(ranges.children).entries())b.setAttribute('aria-pressed',String(i===block));
+  if(ranges.childElementCount)for(const [i,b] of Array.from(tabs.children).entries())b.hidden=Math.floor(i/5)!==block;
   const items=entries.filter(e=>e.group===group);
   const ranks=!!field.closest('.chief-targets,#current-chief');
   grid.classList.toggle('pick-ranks',ranks);
+  grid.classList.toggle('pick-text',!ranks&&items.some(x=>x.label.length>3||/[^0-9+]/.test(x.label)));
   for(const item of items){
    const label=ranks?item.label.replace(group,'').trim().replace('・段階',' +')||group:item.label;
    const b=button(label,()=>choose(item));
@@ -62,8 +68,15 @@ function openPicker(field,trigger){
   }
  }
  if(groups.length>1)for(const group of groups)tabs.append(button(group,()=>render(group)));
+ if(!field.options&&groups.length>5){
+  for(let i=0;i<groups.length;i+=5){
+   const end=groups[Math.min(i+4,groups.length-1)];
+   ranges.append(button(groups[i].split('〜')[0]+'〜'+end.split('〜')[1],()=>render(groups[i])));
+  }
+ }
  render(entries[idx].group);
  dialog.append(head,step);
+ if(ranges.childElementCount)dialog.append(ranges);
  if(tabs.childElementCount)dialog.append(tabs);
  dialog.append(grid);
  dialog.onclick=e=>{if(e.target===dialog&&e.clientX!=null){
@@ -77,16 +90,26 @@ function openPicker(field,trigger){
 function sync(field,b){
  const label=field.selectedOptions?.[0]?.textContent.trim()||field.value;
  b.textContent=label;
- b.setAttribute('aria-label',field.getAttribute('aria-label')+'：'+label);
+ b.setAttribute('aria-label',(field.getAttribute('aria-label')||field.labels?.[0]?.firstChild?.textContent||'選択')+'：'+label);
  b.disabled=field.disabled;
 }
-export function enhanceLevels(){
- for(const field of document.querySelectorAll('.game-slot select:not([hidden]),.game-slot input.hero-number:not([hidden])')){
-  const b=button('',()=>openPicker(field,b),'level-trigger');
-  b.setAttribute('aria-haspopup','dialog');
-  if(field.matches('.changed,.upgraded'))b.classList.add('raised');
+const triggers=new WeakMap();
+export function enhanceLevels(selector='main select,.game-slot input.hero-number'){
+ for(const field of document.querySelectorAll(selector)){
+  if(!field.options&&(!field.max||Number(field.max)>1500))continue;
+  let b=triggers.get(field);
+  if(!b){
+   b=button('',()=>openPicker(field,b),'level-trigger');
+   b.setAttribute('aria-haspopup','dialog');
+   triggers.set(field,b);
+   field.hidden=true;
+   field.classList.add('picker-source');
+   field.before(b);
+  }
+  b.classList.toggle('raised',field.matches('.changed,.upgraded'));
   sync(field,b);
-  field.hidden=true;
-  field.before(b);
  }
+}
+export function enhancePlanner(){
+ enhanceLevels('main select,main input[type=number]:is([data-key=level],[data-key=research],[data-target],[data-research-target])');
 }
