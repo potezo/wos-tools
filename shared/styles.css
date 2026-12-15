@@ -24,3 +24,19 @@
 .gross-grid>div{display:grid;gap:6px;background:#eff6f8;padding:14px;border-radius:8px;font-size:14px}
 .gross-grid strong{font-size:19px;overflow-wrap:anywhere;color:#205e73}
 @media(max-width:650px){.gross-summary{padding:14px}.gross-summary :is(td,th){padding:9px 7px;min-width:105px}.gross-summary th:first-child{min-width:96px}.gross-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gross-grid strong{font-size:16px}}
+.gross-summary thead tr+tr th:first-child{position:static;text-align:center}
+.gross-summary td.shortfall{color:#b43e17;background:#fff3ed}
+.gross-summary tbody td:nth-child(3n+1),.gross-summary thead tr+tr th:nth-child(3n){border-right:2px solid #d9e6ea}
+.gross-summary td{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:650px){.gross-summary{padding:10px}.gross-summary table{min-width:0}.gross-summary :is(td,th),.gross-summary thead tr+tr th:first-child{min-width:68px;font-size:12px;padding:8px 3px}.gross-summary tr:first-child th:first-child,.gross-summary tbody th:first-child{min-width:74px;max-width:90px}}
+#current-levels,#current-chief,main .game-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-width:620px;margin:14px auto}
+main .game-slot:is(.shield,.lance,.bow){display:grid;grid-template-columns:minmax(0,1fr);gap:6px;min-width:0;padding:9px 6px;text-align:center;align-content:start;background:#eef8ff;border:1px solid #c9dfef;border-top:3px solid #3988bd;border-radius:12px;color:#235578;font-size:13px}
+main .game-slot.shield{background:#ecf8f0;border-color:#bfdfce;border-top-color:#409665;color:#226447}
+main .game-slot.bow{background:#fff7e8;border-color:#ebd7af;border-top-color:#d89a32;color:#84551a}
+main .game-slot .gem-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+main .game-slot .gem-stage-cell{display:grid;min-width:0;gap:4px;margin:0}
+main .game-slot label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px;font-size:12px}
+main .game-slot :is(select,input){box-sizing:border-box;width:100%;min-width:0;max-width:none;height:35px;margin:0;padding:2px;text-align:center;text-align-last:center;appearance:none;font-size:14px;border-radius:7px}
+main .game-slot .gem-stage{font-size:12px;height:28px}
+main .game-slot>select{font-size:12px}
+main .hero-target-group h3{font-size:14px;margin:6px 0}
