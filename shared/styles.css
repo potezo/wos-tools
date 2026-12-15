@@ -40,3 +40,23 @@ main .game-slot :is(select,input){box-sizing:border-box;width:100%;min-width:0;m
 main .game-slot .gem-stage{font-size:12px;height:28px}
 main .game-slot>select{font-size:12px}
 main .hero-target-group h3{font-size:14px;margin:6px 0}
+main .game-slot [hidden]{display:none!important}
+main .game-slot button.level-trigger,.level-picker button{box-sizing:border-box;min-width:0;min-height:42px;padding:6px 3px;border:1px solid #c5d7df;border-radius:9px;background:white;color:#214c60;font:600 16px/1.25 system-ui;letter-spacing:normal;cursor:pointer;text-align:center;font-variant-numeric:tabular-nums;touch-action:manipulation}
+main .game-slot button.level-trigger{width:100%;height:auto;margin:0;white-space:normal}
+main .game-slot>button.level-trigger{font-size:14px}
+main .game-slot button.raised{background:#d8f5e9;color:#106248;border-color:#60b895}
+main .game-slot button.level-trigger:disabled,.level-picker button:disabled{opacity:.48;cursor:default}
+dialog.level-picker{box-sizing:border-box;margin:auto;padding:16px;width:min(440px,96vw);max-width:96vw;max-height:92dvh;overflow:auto;border:none;border-radius:18px;background:#f5f9fb;color:#163e51;box-shadow:0 12px 45px #102a4040}
+.level-picker::backdrop{background:#0c243a88}
+.level-picker .pick-head,.level-picker .pick-step{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.level-picker h2{margin:0;font-size:16px;line-height:1.5;overflow-wrap:anywhere;color:#163e51}
+.level-picker .pick-head button,.level-picker .pick-step button{flex:none;min-width:62px}
+.level-picker .pick-step strong{text-align:center;font-size:17px}
+.level-picker .pick-values,.level-picker .pick-groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.level-picker .pick-groups{grid-template-columns:repeat(auto-fit,minmax(78px,1fr));margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #d4e1e8}
+.level-picker .pick-groups button{font-size:13px}
+.level-picker .pick-ranks{grid-template-columns:repeat(4,minmax(0,1fr))}
+.level-picker .pick-ranks button{font-size:14px}
+.level-picker button[aria-pressed=true]{color:white;background:#176883;border-color:#176883}
+.level-picker button:focus-visible,main .game-slot button.level-trigger:focus-visible{outline:3px solid #e89934;outline-offset:1px}
+body:has(dialog.level-picker[open]){overflow:hidden}
