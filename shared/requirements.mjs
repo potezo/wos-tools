@@ -45,7 +45,21 @@ export function comparison(page,r,state){
  return rows;
 }
 function element(tag,text){const e=document.createElement(tag);e.textContent=text;return e;}
-export function showRequirements(page,plans,results,state,onReset){
+// Reset inventory only; expert-specific seals are stored alongside current levels.
+export function clearInventory(state,page){
+ for(const k of Object.keys(state.stock))state.stock[k]=0;
+ if(page==='experts'||page==='expert')for(const c of state.current)c.sigil=0;
+}
+export function inventoryResetButton(onClick){
+ const b=element('button','手持ちをリセット');
+ b.type='button';
+ b.className='stock-reset';
+ b.style.cssText='display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#946027;border:1px solid #d9b88d;border-radius:9px;padding:10px 12px;min-height:44px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap';
+ b.title='手持ち素材だけをすべて0にする';
+ b.onclick=onClick;
+ return b;
+}
+export function showRequirements(page,plans,results,state,onReset,onStockReset){
  let box=document.querySelector('#overview');
  if(!box){
   box=document.createElement('section');box.id='overview';
@@ -65,7 +79,17 @@ export function showRequirements(page,plans,results,state,onReset){
   }
   reset.title='この画面の目標をすべて現在値に戻す';
   reset.onclick=()=>{if(confirm('この画面の目標値だけを現在値に戻しますか？ 現在値と手持ちは変わりません。'))onReset();};
-  bar.append(box.firstElementChild,reset);
+  const actions=element('div','');
+  actions.style.cssText='display:flex;align-items:center;gap:8px;flex-wrap:wrap';
+  actions.append(reset);
+  if(onStockReset)actions.append(inventoryResetButton(()=>{
+   const extra=page==='experts'?'専用の印を含め、': '';
+   if(confirm('この画面の'+extra+'手持ち素材・加速をすべて0にしますか？ 現在の育成レベルと目標は変わりません。変更は同期されます。')){
+    clearInventory(state,page);
+    onStockReset();
+   }
+  }));
+  bar.append(box.firstElementChild,actions);
   box.prepend(bar);
  }
  if(!results.length)return;

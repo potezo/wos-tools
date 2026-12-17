@@ -1,3 +1,4 @@
+import {clearInventory,inventoryResetButton} from '../../shared/requirements.mjs?v=stockreset1217';
 import {stateRequest,scopedStorage as localStorage} from '../../shared/sync-client.mjs';
 const $=s=>document.querySelector(s);
 const nf=new Intl.NumberFormat('ja-JP');
@@ -15,7 +16,21 @@ function toast(text){clearTimeout(toastTimer);$('#toast').textContent=text;$('#t
 function duration(n){if(!Number.isFinite(n))return '—';const d=Math.floor(n/1440),h=Math.floor(n%1440/60),m=n%60;return [d?d+'日':'',h?h+'時間':'',m?m+'分':''].filter(Boolean).join(' ')||'0分';}
 function fieldMarkup(def,k,label,type){const rec=records.get(def.scope),value=rec?.state?.stock?.[k]??0;if(type==='time'){const values=[Math.floor(value/1440),Math.floor(value%1440/60),value%60];return `<div class="inventory-field time-field"><span>${label}</span><div>${values.map((v,i)=>`<label><input type="number" min="0" max="${i?59:694444}" step="1" value="${v}" data-scope="${def.scope}" data-key="${k}" data-unit="${i}" aria-label="${label}${['日','時間','分'][i]}"><small>${['日','時','分'][i]}</small></label>`).join('')}</div></div>`;}return `<label class="inventory-field"><span>${label}</span><div><input type="text" inputmode="numeric" autocomplete="off" maxlength="15" value="${value?nf.format(value):''}" placeholder="0" data-scope="${def.scope}" data-key="${k}" aria-label="${label}の在庫"><small>個</small></div></label>`;}
 function card(def){const rec=records.get(def.scope);if(!rec?.state)return `<article class="inventory-card ${def.tone}"><div class="inventory-card-head"><span class="inventory-icon">${def.icon}</span><div><h3>${def.title}</h3><small>まだ保存データがありません</small></div></div><p class="empty-stock">シミュレーターを一度開くと、ここから在庫を編集できます。</p><a class="card-link" href="${def.href}">開いて初期設定 <span>→</span></a></article>`;return `<article class="inventory-card ${def.tone}" data-card="${def.scope}"><div class="inventory-card-head"><span class="inventory-icon">${def.icon}</span><div><h3>${def.title}</h3><small data-card-status>${rec.mode==='local'?'この端末に保存済み':'サーバー保存済み'}</small></div></div><div class="inventory-fields">${def.fields.map(f=>fieldMarkup(def,...f)).join('')}</div><a class="card-link" href="${def.href}">シミュレーターを開く <span>→</span></a></article>`;}
-function render(){ $('#inventory-grid').innerHTML=scopeDefs.map(card).join('');$('#simulator-grid').innerHTML=scopeDefs.filter(x=>x.scope!=='fc').concat(scopeDefs.find(d=>d.scope==='fc')).map(d=>`<a href="${d.href}" class="simulator-tile ${d.tone}"><span class="inventory-icon">${d.icon}</span><span><strong>${d.title}</strong><small>在庫から育成案を比較</small></span><b aria-hidden="true">→</b></a>`).join('');quick();}
+function render(){
+ $('#inventory-grid').innerHTML=scopeDefs.map(card).join('');
+ for(const def of scopeDefs){
+  const rec=records.get(def.scope),section=document.querySelector(`[data-card="${def.scope}"]`);
+  if(!rec?.state||!section)continue;
+  const reset=inventoryResetButton(()=>{
+   if(!confirm(def.title+'の手持ちをすべて0にしますか？ この画面にない素材・専用の印・加速も対象です。現在の育成レベルと目標は変わりません。変更は同期されます。'))return;
+   clearInventory(rec.state,def.scope);
+   // Only refresh this card's inputs, preserving edits and sync status on other cards.
+   section.querySelector('.inventory-fields').innerHTML=def.fields.map(f=>fieldMarkup(def,...f)).join('');
+   schedule(def.scope);quick();toast(def.title+'の手持ちをリセットしました。');
+  });
+  reset.style.alignSelf='flex-start';
+  section.querySelector('.card-link').before(reset);
+ }$('#simulator-grid').innerHTML=scopeDefs.filter(x=>x.scope!=='fc').concat(scopeDefs.find(d=>d.scope==='fc')).map(d=>`<a href="${d.href}" class="simulator-tile ${d.tone}"><span class="inventory-icon">${d.icon}</span><span><strong>${d.title}</strong><small>在庫から育成案を比較</small></span><b aria-hidden="true">→</b></a>`).join('');quick();}
 function quick(){const s=records.get('fc')?.state?.stock;$('#quick-fc').textContent=s?nf.format(s.fc):'—';$('#quick-building').textContent=s?duration(s.building):'—';$('#quick-general').textContent=s?duration(s.general):'—';}
 function setGlobal(){const items=[...records.values()];const saving=items.some(x=>x.mode==='cloud'&&(x.saving||x.dirty));const failed=items.some(x=>x.error);const local=items.some(x=>x.mode==='local');$('#save-status').textContent=failed?'一部を保存できません':saving?'サーバーへ保存中…':local?'✓ この端末に保存済み':'✓ サーバー保存済み';document.querySelector('.sync-dot').classList.toggle('error',failed);}
 function readLocal(key){try{const state=JSON.parse(localStorage.getItem(key)||'null');return state&&typeof state==='object'&&state.stock&&typeof state.stock==='object'?state:null;}catch{return null;}}
