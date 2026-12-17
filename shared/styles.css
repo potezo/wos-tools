@@ -30,9 +30,11 @@
 .gross-summary td{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:650px){.gross-summary{padding:10px}.gross-summary table{min-width:0}.gross-summary :is(td,th),.gross-summary thead tr+tr th:first-child{min-width:68px;font-size:12px;padding:8px 3px}.gross-summary tr:first-child th:first-child,.gross-summary tbody th:first-child{min-width:74px;max-width:90px}}
 #current-levels,#current-chief,main .game-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-width:620px;margin:14px auto}
-main .game-slot:is(.shield,.lance,.bow){display:grid;grid-template-columns:minmax(0,1fr);gap:6px;min-width:0;padding:9px 6px;text-align:center;align-content:start;background:#eef8ff;border:1px solid #c9dfef;border-top:3px solid #3988bd;border-radius:12px;color:#235578;font-size:13px}
-main .game-slot.shield{background:#ecf8f0;border-color:#bfdfce;border-top-color:#409665;color:#226447}
-main .game-slot.bow{background:#fff7e8;border-color:#ebd7af;border-top-color:#d89a32;color:#84551a}
+main .game-slot:is(.shield,.lance,.bow){--troop:#3078ae;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0;padding:12px;text-align:center;align-content:start;background:#fff;border:1px solid #cfd9e1;border-radius:12px;color:#1a3043;font-size:15px}
+main .game-slot.shield{--troop:#27815c}
+main .game-slot.bow{--troop:#b4770c}
+main .game-slot>b,main #current-chief .game-slot>span:first-child{display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;font-weight:700;color:#1a3043}
+main .game-slot>b:before,main #current-chief .game-slot>span:first-child:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--troop)}
 main .game-slot .gem-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
 main .game-slot .gem-stage-cell{display:grid;min-width:0;gap:4px;margin:0}
 main .game-slot label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px;font-size:12px}
@@ -74,7 +76,7 @@ main button.level-trigger:disabled{opacity:.55;cursor:default}
 .single-goal main .goal-results>article{width:100%;max-width:none;min-width:0}
 .single-goal .value-pair{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:6px;width:100%;min-width:0;flex:1 1 auto}
 .single-goal .value-pair .value-cell{display:grid;min-width:0;gap:3px;text-align:center}
-.single-goal .value-cell>small{display:block;margin:0;color:#526d79;font:500 12px/1.4 system-ui;text-align:center}
+.single-goal .value-cell>small{display:block;margin:0;color:#526d79;font:600 13px/1.4 system-ui;text-align:center}
 .single-goal .value-cell:last-child>small{color:#106956}
 .single-goal .value-cell:last-child .level-trigger{background:#ecf8f5;border-color:#9fcfc1;color:#145c50}
 .single-goal .is-up .value-cell:last-child .level-trigger{background:#136f65;color:white;border-color:#136f65}
@@ -95,18 +97,18 @@ main button.level-trigger:disabled{opacity:.55;cursor:default}
 .single-goal .gem-stage-cell>.value-pair+.value-pair button{min-height:32px;font-size:13px}
 .single-goal main .game-slot label{grid-template-columns:1fr;gap:2px}
 .single-goal main .game-slot .value-cell .level-trigger{font-size:14px;padding:4px 1px}
-.single-goal main #current-chief .level-trigger{font-size:12px;line-height:1.55;min-height:54px}
+.single-goal main #current-chief .level-trigger{font-size:16px;line-height:1.45;min-height:54px;word-break:keep-all;overflow-wrap:anywhere}
 .single-goal main #hero-current{grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
 .single-goal .value-cell :is(input,select)[hidden]{display:none!important}
 body main input:is([id^="stock-"],[id^="hero-stock-"],[data-stock],[data-speed],[data-time],[data-scope="stock"],[data-key="sigil"],[data-key="xp"],#stock-fields input,#stocks input,#speed-fields input):not([aria-invalid=true]),
 body main .gross-summary tbody td:nth-child(2){background-color:#fff2d9!important;border-color:#e7b96b;color:#794200}
 body main .value-pair .value-cell:first-child button.level-trigger,
 body main button.level-trigger:has(+[data-level="current"],+[data-key="academy"],+[data-key="furnace"]),
-body #editor-form button.level-trigger:has(+#editor-current){background:#e5f2ff;color:#174f83;border:1px solid #9bc4eb}
+body #editor-form button.level-trigger:has(+#editor-current){background:#eff5fc;color:#163c62;border:1px solid #9eb9d4}
 body main .value-pair .value-cell:last-child button.level-trigger,
 body main button.level-trigger:has(+[data-level="target"]),
-body #editor-form button.level-trigger:has(+#editor-target){background:#dbf6e7;border:1px solid #75bc99;color:#105c3b}
-body main .value-pair.is-up .value-cell:last-child button.level-trigger{border:2px solid #16825c}
+body #editor-form button.level-trigger:has(+#editor-target){background:#eaf7f0;border:1px solid #86bda6;color:#104831}
+body main .value-pair.is-up .value-cell:last-child button.level-trigger{background:#10634f;color:#fff;border:1px solid #10634f}
 body main .value-pair .value-cell:first-child small,.gem-guide span:first-child{color:#174f83}
 body main .value-pair .value-cell:last-child small,.gem-guide span:last-child{color:#105c3b}
 main .gem-guide{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:13px}
@@ -122,4 +124,11 @@ body main #current-experts .skill-header>span:nth-child(2){font-size:12px;white-
  body main #current-levels .value-cell .level-trigger{font-size:12px;min-height:44px}
  body main #current-levels .value-pair,.gem-guide{gap:12px}
  body main #current-levels .gem-stage-cell:before{font-size:10px;width:12px}
+}
+
+.single-goal main #current-chief .value-pair{gap:10px}
+@media(max-width:760px){
+ .single-goal main #current-chief .game-slot{padding:9px 5px}
+ .single-goal main #current-chief .value-pair{gap:4px}
+ .single-goal main #current-chief .level-trigger{font-size:14px;min-height:72px}
 }
