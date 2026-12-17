@@ -54,7 +54,7 @@ export function showRequirements(page,plans,results,state){
  const left=box.querySelector('.gross-scroll')?.scrollLeft||0;
  box.className='gross-summary';
  const notes={academy:'微粒子の交換前。一般加速は建造から順に割り当てます。',pets:'不足数は手持ちの突破箱を使った後の数です。',experts:'印は共通と目標に使える専用分の合計です。',fc:'手持ちの入力欄がない資源は「—」で表示します。'};
- box.replaceChildren(element('h2','目標までの必要総数'),element('p',(page==='academy'?'':'各案は個別に計算します。自動案の目標は手持ちで変わります。')+(notes[page]||'')));
+ box.replaceChildren(element('h2','目標までの必要総数'),element('p',(page==='academy'?'':'現在から目標までの合計です。')+(notes[page]||'')));
  if(!results.length)return;
  const columns=results.map(r=>comparison(page,r,state));
  const scroll=element('div','');scroll.className='gross-scroll';scroll.tabIndex=0;

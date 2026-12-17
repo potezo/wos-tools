@@ -69,3 +69,32 @@ main button.level-trigger:disabled{opacity:.55;cursor:default}
 .level-picker .pick-ranges{grid-template-columns:repeat(4,minmax(0,1fr))}
 .level-picker .pick-ranges button{font-size:12px}
 .level-picker .pick-values button{min-height:44px}
+.single-goal :is(#add-plan,#hero-add,#main-fc5,#main-fc8,.comparison-footnote,.target-heading,.hero-target-label,.auto-hint){display:none!important}
+.single-goal main .goal-results{display:block!important;width:100%;max-width:100%;overflow:visible}
+.single-goal main .goal-results>article{width:100%;max-width:none;min-width:0}
+.single-goal .value-pair{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:6px;width:100%;min-width:0;flex:1 1 auto}
+.single-goal .value-pair .value-cell{display:grid;min-width:0;gap:3px;text-align:center}
+.single-goal .value-cell>small{display:block;margin:0;color:#526d79;font:500 12px/1.4 system-ui;text-align:center}
+.single-goal .value-cell:last-child>small{color:#106956}
+.single-goal .value-cell:last-child .level-trigger{background:#ecf8f5;border-color:#9fcfc1;color:#145c50}
+.single-goal .is-up .value-cell:last-child .level-trigger{background:#136f65;color:white;border-color:#136f65}
+.single-goal main :is(.skill-header,.current-skill-row){display:grid;grid-template-columns:minmax(0,1fr) minmax(106px,28%) minmax(54px,15%);gap:6px;align-items:center}
+.single-goal .skill-header span:nth-child(2){text-align:center}
+.single-goal .current-skill-row .value-cell>small{display:none}
+.single-goal main .current-skill-row input{min-width:0;text-align:center;padding:5px}
+.single-goal main .current-fields{grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr))}
+.single-goal main .research-current{display:grid;grid-template-columns:1fr minmax(125px,36%);align-items:center}
+.single-goal main .research-current>small{grid-column:1/-1}
+.single-goal main #current{grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}
+.single-goal .fc-current>.value-pair{flex:1;white-space:normal}
+.single-goal main #current-chief,.single-goal main #current-levels{max-width:860px}
+.single-goal main .gem-trio{grid-template-columns:1fr;gap:8px}
+.single-goal .gem-stage-cell{grid-template-columns:1fr;gap:3px}
+.single-goal .gem-stage-cell+.gem-stage-cell{border-top:1px solid #cedee1;padding-top:6px}
+.single-goal .gem-stage-cell>.value-pair+.value-pair small{display:none}
+.single-goal .gem-stage-cell>.value-pair+.value-pair button{min-height:32px;font-size:13px}
+.single-goal main .game-slot label{grid-template-columns:1fr;gap:2px}
+.single-goal main .game-slot .value-cell .level-trigger{font-size:14px;padding:4px 1px}
+.single-goal main #current-chief .level-trigger{font-size:12px;line-height:1.55;min-height:54px}
+.single-goal main #hero-current{grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
+.single-goal .value-cell :is(input,select)[hidden]{display:none!important}
