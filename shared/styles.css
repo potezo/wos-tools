@@ -30,7 +30,7 @@
 .gross-summary td{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:650px){.gross-summary{padding:10px}.gross-summary table{min-width:0}.gross-summary :is(td,th),.gross-summary thead tr+tr th:first-child{min-width:68px;font-size:12px;padding:8px 3px}.gross-summary tr:first-child th:first-child,.gross-summary tbody th:first-child{min-width:74px;max-width:90px}}
 #current-levels,#current-chief,main .game-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-width:620px;margin:14px auto}
-main .game-slot:is(.shield,.lance,.bow){--troop:#3078ae;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0;padding:12px;text-align:center;align-content:start;background:#fff;border:1px solid #cfd9e1;border-radius:12px;color:#1a3043;font-size:15px}
+main .game-slot:is(.shield,.lance,.bow){--troop:#3078ae;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0;padding:12px;text-align:center;align-content:start;background:#fff;border:2px solid var(--troop);border-radius:12px;color:#1a3043;font-size:15px}
 main .game-slot.shield{--troop:#27815c}
 main .game-slot.bow{--troop:#b4770c}
 main .game-slot>b,main #current-chief .game-slot>span:first-child{display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;font-weight:700;color:#1a3043}
