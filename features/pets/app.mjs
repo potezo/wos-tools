@@ -1,6 +1,6 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
 import {enhancePlanner} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs?v=goalreset17';
+import {showRequirements} from '../../shared/requirements.mjs?v=goalbutton19';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {materials,keys,copy,milestone,stage,targetOf,initial,normalize,cost,calculate,generate,validate} from './logic.mjs';
 const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ja-JP'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const STORAGE='frost-pet-planner-v1';let state,data;

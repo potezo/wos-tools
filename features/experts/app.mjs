@@ -1,6 +1,6 @@
 import {singleGoal} from '../../shared/paired-levels.mjs';
 import {enhancePlanner} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs?v=goalreset17';
+import {showRequirements} from '../../shared/requirements.mjs?v=goalbutton19';
 import {skillRequirement,skillUnlocked,relationshipLabel,completePrerequisites} from './requirements.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {NEW_EXPERT_GOALS,newExpertGoal} from './goals.mjs';

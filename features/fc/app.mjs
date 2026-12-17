@@ -1,6 +1,6 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
 import {enhancePlanner} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs?v=goalreset17';
+import {showRequirements} from '../../shared/requirements.mjs?v=goalbutton19';
 import {initial,copy,label,priorities,resources,calculate,generate,sequence,validate,effectiveSpeed} from './logic.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 const $=s=>document.querySelector(s),key='frost-fc-planner-v1',cloud=new CloudStore(key,'#save-status');
