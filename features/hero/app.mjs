@@ -5,13 +5,51 @@ import {CloudStore} from '../../shared/cloud-store.mjs';
 import {HEROES,PARTS,INITIAL,KEYS,MATERIALS,STRATEGIES,MODES,copy,zero,requiredForge,adjustCurrentSlot,forgeLabel,forgeBonus,slotName,currentIssues,calculate,normalizeTarget,generate,validateState} from './logic.mjs';
 const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ja-JP'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const STORAGE='frost-hero-planner-v1';let state,data,timer;
+import {scopedStorage} from '../../shared/sync-client.mjs';
+import {validSlots} from './logic.mjs';
+const recoveryKey=STORAGE+'.previous-current';
+const levelsKey=slots=>JSON.stringify(slots.map(s=>[s.level,s.forge,s.forgeStage??0]));
+function remember(slots){
+ try{if(validSlots(slots)&&!currentIssues(slots).length&&levelsKey(slots)!==levelsKey(INITIAL))
+  scopedStorage.setItem(recoveryKey,JSON.stringify(slots));}catch{}
+}
+function captureBeforeSync(){
+ for(const key of [STORAGE+'.backup',STORAGE]){
+  try{remember(JSON.parse(scopedStorage.getItem(key))?.current);}catch{}
+ }
+}
+function offerRecovery(){
+ try{
+  const old=JSON.parse(scopedStorage.getItem(recoveryKey));
+  if(levelsKey(state.current)!==levelsKey(INITIAL)||!validSlots(old)||currentIssues(old).length||levelsKey(old)===levelsKey(INITIAL))return;
+  const box=document.createElement('details'),title=document.createElement('summary');
+  title.textContent='端末に残っている英雄装備の現在値を確認';
+  box.style.cssText='padding:14px;background:#fff2d9;color:#573500;margin:12px 0';
+  box.append(title);
+  old.forEach((s,i)=>{
+   const row=document.createElement('div');
+   row.textContent=slotName(i)+'　神話Lv'+s.level+'　精錬'+forgeLabel(s);
+   box.append(row);
+  });
+  const restore=document.createElement('button');
+  restore.type='button';
+  restore.textContent='この12部位の現在値を復元';
+  restore.onclick=()=>{
+   if(levelsKey(state.current)!==levelsKey(INITIAL)){box.remove();return;}
+   if(!confirm('表示した12部位の現在値を復元しますか？ 復元値を下回る目標は現在値まで上がります。手持ちは変わりません。'))return;
+   state.current=copy(old);box.remove();renderCurrent();refresh();
+  };
+  box.append(restore);$('#hero-current').before(box);
+ }catch{}
+}
+captureBeforeSync();
 const cloud=new CloudStore(STORAGE,'#hero-save-status');
 const makePlan=strategy=>({id:crypto.randomUUID(),name:STRATEGIES[strategy].name,strategy,mode:'level',manual:false,target:copy(INITIAL)});
 const legacyPlanNames={'ジェロ優先':'盾英雄優先','ミア優先':'槍英雄優先','グレッグ優先':'弓英雄優先'};
 const labels={nuts:['100XP / 個','▧'],mithril:['配能に使用','◇'],stone:['精錬エナジー石','△'],gear:['レジェンド装備','▤']};
 try{const r=await fetch(new URL('./costs.json',import.meta.url));if(!r.ok)throw new Error('素材表を読み込めませんでした');data=await r.json();state={version:1,current:copy(INITIAL),stock:zero(),plans:['jero','greg','mia','balanced'].map(makePlan)};
 try{const saved=await cloud.load();if(saved)state=validateState(JSON.parse(saved));if(currentIssues(state.current).length)throw new Error('invalid current');for(const p of state.plans)if(legacyPlanNames[p.name])p.name=legacyPlanNames[p.name];}catch{state={version:1,current:copy(INITIAL),stock:zero(),plans:['jero','greg','mia','balanced'].map(makePlan)};toast('保存データを読み込めなかったため、指定の初期値で開きました。');}
-renderStock();renderCurrent();recompute();renderPlans();renderReference();bind();save();
+renderStock();renderCurrent();recompute();renderPlans();renderReference();bind();offerRecovery();save();
 }catch(e){$('#hero-notice').textContent='読み込みに失敗しました。ページを再読み込みしてください。';$('#hero-calculate').disabled=true;console.error(e);}
 function toast(text){clearTimeout(timer);$('#hero-toast').textContent=text;$('#hero-toast').hidden=false;timer=setTimeout(()=>$('#hero-toast').hidden=true,4000);}
 function serializable(){return {...state,plans:state.plans.map(({sequence,...p})=>p)};}
