@@ -2,6 +2,7 @@ import {completePrerequisites,skillRequirement} from './requirements.mjs';
 import {targetOf} from './logic.mjs';
 
 export const NEW_EXPERT_GOALS=[
+ {id:'gareth',name:'ガレス',scope:'1/18・兵士訓練',description:'鉄枝宝箱を獲得できる最初の段階を目指します。',goals:[{label:'鉄林の贈物を解放',skill:0,level:1}]},
  {id:'baldur',name:'バルド',scope:'同盟イベント・素材獲得',description:'戦火の栄誉Lv6で同盟争覇ショップに学識の書、Lv10で共通の印が追加。交換にはショップ通貨が必要です。',goals:[{label:'学識の書の交換を解放',skill:1,level:6},{label:'共通の印の交換を解放',skill:1,level:10}]},
  {id:'fabian',name:'ファビアン',scope:'兵器工場・凛風',description:'絶境救援は対象イベント内の即時回復。Lv4で40万、Lv7で70万。軍需産業の巨頭は対象イベントの集結容量を増やします。',goals:[{label:'即時回復40万',skill:1,level:4},{label:'即時回復70万',skill:1,level:7},{label:'集結容量スキルLv10',skill:3,level:10}]},
  {id:'valeria',name:'ヴァレリア',scope:'SvS準備・戦争フェーズ',description:'出撃準備Lv6で個人ポイント報酬の追加段階を解放。戦場の協奏曲と圧倒する力はSvS戦争フェーズ用です。追加報酬にはイベント側の達成条件もあります。',goals:[{label:'準備報酬の追加段階',skill:0,level:6},{label:'戦闘2スキルLv10',skills:[1,1,10,10]}]}
