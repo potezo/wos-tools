@@ -56,7 +56,7 @@ export function showRequirements(page,plans,results,state,onReset){
  const notes={academy:'微粒子の交換前。一般加速は建造から順に割り当てます。',pets:'突破箱は3素材の換算合計です。餌は含みません。不足数は手持ち素材と箱を使った後の残りです。',experts:'印は共通と目標に使える専用分の合計です。',fc:'手持ちの入力欄がない資源は「—」で表示します。'};
  box.replaceChildren(element('h2','目標までの必要総数'),element('p',(page==='academy'?'':'現在から目標までの合計です。')+(notes[page]||'')));
  if(onReset){
-  const bar=element('div',''),reset=element('button','目標値の初期化');
+  const bar=element('div',''),reset=element('button','目標をリセット');
   bar.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px';
   reset.type='button';
   reset.className='goal-reset';

@@ -1,6 +1,6 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
 import {enhanceLevels} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs?v=goalinit20';
+import {showRequirements} from '../../shared/requirements.mjs?v=goalreset21';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {materials,slots,priorities,copy,initial,cost,calculate,generate,validate} from './logic.mjs';
 const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ja-JP'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let data,state;const STORAGE='frost-chief-planner-v1';
