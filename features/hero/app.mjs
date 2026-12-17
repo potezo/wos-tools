@@ -1,6 +1,6 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
 import {enhanceLevels} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs?v=goalbutton19';
+import {showRequirements} from '../../shared/requirements.mjs?v=goalinit20';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {HEROES,PARTS,INITIAL,KEYS,MATERIALS,STRATEGIES,MODES,copy,zero,requiredForge,adjustCurrentSlot,forgeLabel,forgeBonus,slotName,currentIssues,calculate,normalizeTarget,generate,validateState} from './logic.mjs';
 const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ja-JP'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

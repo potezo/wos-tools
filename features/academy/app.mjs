@@ -1,5 +1,5 @@
 import {enhancePlanner,enhanceLevels} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs?v=goalbutton19';
+import {showRequirements} from '../../shared/requirements.mjs?v=goalinit20';
 import {treeMarkup,applyLevels} from './view.mjs';
 import {parseResource,formatResource} from '../../shared/resource-units.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';
