@@ -53,7 +53,7 @@ export function showRequirements(page,plans,results,state){
  }
  const left=box.querySelector('.gross-scroll')?.scrollLeft||0;
  box.className='gross-summary';
- const notes={academy:'微粒子の交換前。一般加速は建造から順に割り当てます。',pets:'不足数は手持ちの突破箱を使った後の数です。',experts:'印は共通と目標に使える専用分の合計です。',fc:'手持ちの入力欄がない資源は「—」で表示します。'};
+ const notes={academy:'微粒子の交換前。一般加速は建造から順に割り当てます。',pets:'突破箱は3素材の換算合計です。餌は含みません。不足数は手持ち素材と箱を使った後の残りです。',experts:'印は共通と目標に使える専用分の合計です。',fc:'手持ちの入力欄がない資源は「—」で表示します。'};
  box.replaceChildren(element('h2','目標までの必要総数'),element('p',(page==='academy'?'':'現在から目標までの合計です。')+(notes[page]||'')));
  if(!results.length)return;
  const columns=results.map(r=>comparison(page,r,state));
@@ -74,11 +74,32 @@ export function showRequirements(page,plans,results,state){
   if(unit && i===1)return;
   const row=body.insertRow(),th=element('th',name);th.scope='row';row.append(th);
   if(unit && i===0)annotate(th,unit+'換算（1個＝'+(page==='hero'?'100XP':'1,000')+'）');
-  for(const col of columns){
+  for(const [index,col] of columns.entries()){
    const [,need,have,gap,short]=col[i],td=element('td',gap);
    if(short)td.className='shortfall';
    const cells=[element('td',need),element('td',have),td];
    if(unit && i===0)cells.forEach((cell,j)=>annotate(cell,unit+' '+col[1][j+1]+'個分'));
+   if(page==='pets'){
+    const r=results[index];
+    const [key,ratio]=({調教手帳:['manual',7],活力薬:['potion',2],強化血清:['serum',1]})[name]||[];
+    if(key){
+     if(index===0)annotate(th,'1箱で'+ratio+'個');
+     annotate(cells[0],number(Math.ceil(r.need[key]/ratio))+'箱分');
+     if(r.allocation[key])annotate(cells[1],'＋'+number(r.allocation[key])+'箱使用');
+     annotate(td,number(Math.ceil(r.shortage[key]/ratio))+'箱分');
+    }
+    if(name==='突破箱換算'){
+     if(index===0){
+      th.textContent='突破箱 合計';
+      annotate(th,'3素材の換算');
+      row.style.borderTop='2px solid #9cb9c6';
+     }
+     cells.forEach(cell=>cell.textContent+='箱');
+     annotate(cells[0],'素材を引くと '+number(r.totalChests)+'箱');
+     annotate(cells[1],number(r.usedChests)+'箱使用');
+     annotate(td,short?'追加で必要':'不足なし');
+    }
+   }
    row.append(...cells);
   }
  });
