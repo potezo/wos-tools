@@ -64,12 +64,22 @@ export function showRequirements(page,plans,results,state){
  const line=plans.length?head.insertRow():top;
  for(const col of columns)for(const name of ['必要数','手持ち','不足数'])line.append(element('th',name));
  const body=table.createTBody();
+ const unit=page==='hero'?'ナット':page==='experts'?'征服の帆':null;
+ function annotate(cell,text){
+  const note=element('small',text);
+  note.style.cssText='display:block;font-size:.85em;font-weight:500;margin-top:3px';
+  cell.append(note);
+ }
  columns[0].forEach(([name],i)=>{
+  if(unit && i===1)return;
   const row=body.insertRow(),th=element('th',name);th.scope='row';row.append(th);
+  if(unit && i===0)annotate(th,unit+'換算（1個＝'+(page==='hero'?'100XP':'1,000')+'）');
   for(const col of columns){
    const [,need,have,gap,short]=col[i],td=element('td',gap);
    if(short)td.className='shortfall';
-   row.append(element('td',need),element('td',have),td);
+   const cells=[element('td',need),element('td',have),td];
+   if(unit && i===0)cells.forEach((cell,j)=>annotate(cell,unit+' '+col[1][j+1]+'個分'));
+   row.append(...cells);
   }
  });
  scroll.append(table);box.append(scroll);scroll.scrollLeft=left;
