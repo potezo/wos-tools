@@ -19,3 +19,24 @@
 /* Center native stage pickers, including iOS selected text. */
 .hero-number.forge-stage-select{-webkit-appearance:none;appearance:none;text-align:center;text-align-last:center;padding:4px 0;cursor:pointer}
 .hero-number.forge-stage-select:disabled{cursor:default}
+
+
+/* Compact hero equipment cards: one current/goal header per part. */
+body.hero-page.single-goal main #hero-current .hero-current-card{min-width:0;padding:10px}
+body.hero-page.single-goal main #hero-current .hero-current-card h3{margin:0 0 8px}
+body.hero-page.single-goal main #hero-current .game-board{gap:8px;margin:0;max-width:none}
+body.hero-page.single-goal main #hero-current .game-slot{gap:5px;padding:7px 5px}
+body.hero-page.single-goal main #hero-current .game-slot>b{font-size:14px;gap:5px;margin-bottom:2px}
+body.hero-page.single-goal main #hero-current .game-slot>b:before{width:12px;height:12px;flex-basis:12px}
+body.hero-page.single-goal main #hero-current .game-slot>label{grid-template-columns:minmax(36px, .8fr) minmax(0,2fr);gap:4px;align-items:end;text-align:left}
+body.hero-page.single-goal main #hero-current .game-slot>label>span:first-child{font-size:11px;line-height:1.2;white-space:nowrap;align-self:end;display:flex;align-items:center;min-height:40px}
+body.hero-page.single-goal main #hero-current .value-pair{gap:4px}
+body.hero-page.single-goal main #hero-current .value-cell{gap:2px}
+body.hero-page.single-goal main #hero-current .value-cell>small{font-size:11px;line-height:1.2}
+body.hero-page.single-goal main #hero-current .game-slot>label:not(:first-of-type) .value-cell>small{display:none}
+body.hero-page.single-goal main #hero-current .value-cell .level-trigger{min-height:40px;padding:3px 0;font-size:14px;white-space:nowrap;border-radius:7px}
+@media(max-width:370px){
+ body.hero-page.single-goal main #hero-current .game-slot>label{grid-template-columns:1fr;gap:2px;text-align:center}
+ body.hero-page.single-goal main #hero-current .game-slot>label>span:first-child{justify-content:center;min-height:0}
+ body.hero-page.single-goal main #hero-current .game-slot>label:first-of-type>span:first-child{margin-bottom:1px}
+}
