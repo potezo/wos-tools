@@ -1,6 +1,6 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
 import {enhanceLevels} from '../../shared/level-picker.mjs';
-import {showRequirements} from '../../shared/requirements.mjs';
+import {showRequirements} from '../../shared/requirements.mjs?v=ceac2b352fc6';
 import {CHARM_VALUES,charmLabel,validCharm} from './charm-stages.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {DEFAULT_LEVELS,TROOPS,MATERIALS,STRATEGIES,clone,zero,summarize,autoPlan,validateSaved} from './logic.mjs';
