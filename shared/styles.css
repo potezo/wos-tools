@@ -100,7 +100,7 @@ main button.level-trigger:disabled{opacity:.55;cursor:default}
 .single-goal main #current-chief .level-trigger{font-size:16px;line-height:1.45;min-height:54px;word-break:keep-all;overflow-wrap:anywhere}
 .single-goal main #hero-current{grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
 .single-goal .value-cell :is(input,select)[hidden]{display:none!important}
-body main input:is([id^="stock-"],[id^="hero-stock-"],[data-stock],[data-speed],[data-time],[data-scope="stock"],[data-key="sigil"],[data-key="xp"],#stock-fields input,#stocks input,#speed-fields input):not([aria-invalid=true]),
+body main input:is([id^="stock-"],[id^="hero-stock-"],[data-stock],[data-speed],[data-time],[data-scope="stock"],[data-key="sigil"],[data-key="xp"],#stock-fields input,#stocks input,#speed-fields input):not([aria-invalid=true]){background-color:#e8f5ff!important;border-color:#79afd4;color:#164b72}
 body main .gross-summary tbody td:nth-child(2){background-color:#fff2d9!important;border-color:#e7b96b;color:#794200}
 body main .value-pair .value-cell:first-child button.level-trigger,
 body main button.level-trigger:has(+[data-level="current"],+[data-key="academy"],+[data-key="furnace"]),
