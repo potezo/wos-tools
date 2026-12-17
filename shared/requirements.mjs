@@ -45,7 +45,7 @@ export function comparison(page,r,state){
  return rows;
 }
 function element(tag,text){const e=document.createElement(tag);e.textContent=text;return e;}
-export function showRequirements(page,plans,results,state){
+export function showRequirements(page,plans,results,state,onReset){
  let box=document.querySelector('#overview');
  if(!box){
   box=document.createElement('section');box.id='overview';
@@ -55,6 +55,16 @@ export function showRequirements(page,plans,results,state){
  box.className='gross-summary';
  const notes={academy:'微粒子の交換前。一般加速は建造から順に割り当てます。',pets:'突破箱は3素材の換算合計です。餌は含みません。不足数は手持ち素材と箱を使った後の残りです。',experts:'印は共通と目標に使える専用分の合計です。',fc:'手持ちの入力欄がない資源は「—」で表示します。'};
  box.replaceChildren(element('h2','目標までの必要総数'),element('p',(page==='academy'?'':'現在から目標までの合計です。')+(notes[page]||'')));
+ if(onReset){
+  const bar=element('div',''),reset=element('button','目標をリセット');
+  bar.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px';
+  reset.type='button';
+  reset.style.cssText='background:#fff;color:#164b72;border:1px solid #79afd4;border-radius:9px;padding:10px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer';
+  reset.title='この画面の目標をすべて現在値に戻す';
+  reset.onclick=()=>{if(confirm('この画面の目標をすべて現在値に戻しますか？'))onReset();};
+  bar.append(box.firstElementChild,reset);
+  box.prepend(bar);
+ }
  if(!results.length)return;
  const columns=results.map(r=>comparison(page,r,state));
  const scroll=element('div','');scroll.className='gross-scroll';scroll.tabIndex=0;

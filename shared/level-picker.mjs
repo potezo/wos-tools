@@ -77,8 +77,25 @@ function openPicker(field,trigger){
  render(entries[idx].group);
  dialog.append(head,step);
  if(ranges.childElementCount)dialog.append(ranges);
- if(tabs.childElementCount)dialog.append(tabs);
- dialog.append(grid);
+ if(field.dataset.kind==='charm' && field.dataset.mode!=='current'){
+  const quick=node('div','pick-groups','');
+  for(const item of entries.filter(e=>Number.isInteger(Number(e.value)))){
+   const b=button(item.label,()=>choose(item));
+   b.setAttribute('aria-pressed',String(item===entries[idx]));
+   quick.append(b);
+  }
+  dialog.append(quick);
+  if(entries.some(e=>!Number.isInteger(Number(e.value)))){
+   const stages=node('details','','');
+   const summary=node('summary','','＋段階を選ぶ（＋1〜＋4）');
+   summary.style.cssText='cursor:pointer;padding:14px 0;font-weight:600';
+   stages.append(summary,tabs,grid);
+   dialog.append(stages);
+  }
+ }else{
+  if(tabs.childElementCount)dialog.append(tabs);
+  dialog.append(grid);
+ }
  dialog.onclick=e=>{if(e.target===dialog&&e.clientX!=null){
   const r=dialog.getBoundingClientRect();
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
