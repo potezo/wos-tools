@@ -98,3 +98,28 @@ main button.level-trigger:disabled{opacity:.55;cursor:default}
 .single-goal main #current-chief .level-trigger{font-size:12px;line-height:1.55;min-height:54px}
 .single-goal main #hero-current{grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
 .single-goal .value-cell :is(input,select)[hidden]{display:none!important}
+body main input:is([id^="stock-"],[id^="hero-stock-"],[data-stock],[data-speed],[data-time],[data-scope="stock"],[data-key="sigil"],[data-key="xp"],#stock-fields input,#stocks input,#speed-fields input):not([aria-invalid=true]),
+body main .gross-summary tbody td:nth-child(2){background-color:#fff2d9!important;border-color:#e7b96b;color:#794200}
+body main .value-pair .value-cell:first-child button.level-trigger,
+body main button.level-trigger:has(+[data-level="current"],+[data-key="academy"],+[data-key="furnace"]),
+body #editor-form button.level-trigger:has(+#editor-current){background:#e5f2ff;color:#174f83;border:1px solid #9bc4eb}
+body main .value-pair .value-cell:last-child button.level-trigger,
+body main button.level-trigger:has(+[data-level="target"]),
+body #editor-form button.level-trigger:has(+#editor-target){background:#dbf6e7;border:1px solid #75bc99;color:#105c3b}
+body main .value-pair.is-up .value-cell:last-child button.level-trigger{border:2px solid #16825c}
+body main .value-pair .value-cell:first-child small,.gem-guide span:first-child{color:#174f83}
+body main .value-pair .value-cell:last-child small,.gem-guide span:last-child{color:#105c3b}
+main .gem-guide{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:13px}
+body main #current-levels .gem-stage-cell .value-cell small{display:none}
+body main #current-levels .gem-trio{counter-reset:gem}
+body main #current-levels .gem-stage-cell{counter-increment:gem;position:relative}
+body main #current-levels .gem-stage-cell:before{content:counter(gem,decimal);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:white;color:#456070;border-radius:50%;font:600 11px/18px system-ui;width:18px;pointer-events:none}
+body main #current-levels .value-pair,.gem-guide{gap:18px}
+body main #current-experts .skill-header>span:nth-child(2){font-size:12px;white-space:nowrap}
+@media(max-width:520px){
+ body main #current-levels{gap:6px}
+ body main #current-levels .game-slot{padding:7px 3px}
+ body main #current-levels .value-cell .level-trigger{font-size:12px;min-height:44px}
+ body main #current-levels .value-pair,.gem-guide{gap:12px}
+ body main #current-levels .gem-stage-cell:before{font-size:10px;width:12px}
+}

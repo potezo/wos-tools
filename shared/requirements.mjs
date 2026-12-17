@@ -62,14 +62,14 @@ export function showRequirements(page,plans,results,state){
  const label=element('th','素材・時間');label.rowSpan=plans.length?2:1;top.append(label);
  plans.forEach((plan,i)=>{const th=element('th',plan.name||'案 '+(i+1));th.scope='colgroup';th.colSpan=3;top.append(th);});
  const line=plans.length?head.insertRow():top;
- for(const col of columns)for(const name of ['必要数','手持ち','不足数'])line.append(element('th',name));
+ for(const col of columns)for(const name of ['手持ち','必要数','不足数'])line.append(element('th',name));
  const body=table.createTBody();
  columns[0].forEach(([name],i)=>{
   const row=body.insertRow(),th=element('th',name);th.scope='row';row.append(th);
   for(const col of columns){
    const [,need,have,gap,short]=col[i],td=element('td',gap);
    if(short)td.className='shortfall';
-   row.append(element('td',need),element('td',have),td);
+   row.append(element('td',have),element('td',need),td);
   }
  });
  scroll.append(table);box.append(scroll);scroll.scrollLeft=left;

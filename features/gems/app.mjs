@@ -20,7 +20,10 @@ function toast(message){clearTimeout(toastTimer);$('#toast').textContent=message
 function save(){cloud.save(JSON.stringify(state));}
 function recompute(){singleGoal(state);for(const p of state.plans){if(!p.manual){const a=autoPlan(state.current,state.stock,p.strategy,state.cap,costs);p.target=a.target;p.sequence=a.sequence;}else{p.target=p.target.map((r,g)=>r.map((l,i)=>Math.max(state.current[g][i],Math.min(state.cap,l))));p.sequence=[];}}}
 function visibleMaterials(){return state.cap>11?MATERIALS:['guide','design'];}
-function levelInput(value,g,i,mode,id=''){const min=mode==='current'?0:state.current[g][i], changed=mode!=='current'&&value>min,level=Math.floor(value),stage=Math.round((value-level)*10),label=`${mode==='current'?'現在':esc(state.plans.find(p=>p.id===id)?.name||'目標')} ${TROOPS[g].name} ${TROOPS[g].gear[Math.floor(i/3)]} 宝石${i%3+1}`,attrs=`data-mode="${mode}" data-group="${g}" data-index="${i}" data-id="${id}"`;return `<div class="gem-stage-cell"><select class="gem-input ${changed?'upgraded':''}" data-kind="level" ${attrs} aria-label="${label} レベル">${Array.from({length:state.cap+1},(_,l)=>l).filter(l=>l>=Math.floor(min)).map(l=>`<option value="${l}" ${l===level?'selected':''}>${l}</option>`).join('')}</select><select class="gem-input gem-stage ${changed?'upgraded':''}" data-kind="stage" ${attrs} aria-label="${label} 途中段階" ${level>=state.cap||level<4?'disabled':''}>${CHARM_VALUES.filter(v=>Math.floor(v)===level&&v>=min&&v<=state.cap).map(v=>`<option value="${v}" ${v===value?'selected':''}>+${Math.round((v-level)*10)}</option>`).join('')}</select></div>`;}
+function levelInput(value,g,i,mode,id=''){const min=mode==='current'?0:state.current[g][i], changed=mode!=='current'&&value>min,label=`${mode==='current'?'現在':esc(state.plans.find(p=>p.id===id)?.name||'目標')} ${TROOPS[g].name} ${TROOPS[g].gear[Math.floor(i/3)]} 宝石${i%3+1}`,attrs=`data-mode="${mode}" data-group="${g}" data-index="${i}" data-id="${id}"`;const choices=CHARM_VALUES.filter(n=>n>=min&&n<=state.cap);
+ const groups=[...new Set(choices.map(Math.floor))];
+ return `<div class="gem-stage-cell"><select class="gem-input ${changed?'upgraded':''}" data-kind="charm" ${attrs} aria-label="${label} Lv・段階">${groups.map(l=>`<optgroup label="Lv${l}">${choices.filter(n=>Math.floor(n)===l).map(n=>`<option value="${n}" ${n===value?'selected':''}>${l?'Lv'+l+(n===l?'':' +'+Math.round((n-l)*10)):'未装備'}</option>`).join('')}</optgroup>`).join('')}</select></div>`;}
+
 function selectedValue(el){const g=Number(el.dataset.group),i=Number(el.dataset.index),min=el.dataset.mode==='current'?0:state.current[g][i];return Math.max(min,Number(el.value));}
 
 function renderSetup(){for(const k of MATERIALS)$('#stock-'+k).value=state.stock[k]?fmt(state.stock[k]):'';$('#level-cap').value=state.cap;$('#secret-field').hidden=state.cap<=11;$('#current-levels').innerHTML=gemBoard(state.current);enhanceLevels();}
@@ -45,7 +48,7 @@ function bindEvents(){for(const k of MATERIALS){const el=$('#stock-'+k);el.addEv
 
 function gemBoard(levels,id=''){
  return [2,0,1].flatMap(g=>TROOPS[g].gear.map((gear,side)=>
-  `<div class="game-slot ${TROOPS[g].color}"><b>${TROOPS[g].name}・${gear}</b><div class="gem-trio">${[0,1,2].map(j=>{
+  `<div class="game-slot ${TROOPS[g].color}"><b>${TROOPS[g].name}・${gear}</b><div class="gem-guide"><span>現在</span><span>目標</span></div><div class="gem-trio">${[0,1,2].map(j=>{
    const i=side*3+j;
    return levelInput(levels[g][i],g,i,id?'target':'current',id);
   }).join('')}</div></div>`
