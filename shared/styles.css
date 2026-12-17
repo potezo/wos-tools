@@ -77,9 +77,6 @@ main button.level-trigger:disabled{opacity:.55;cursor:default}
 .single-goal .value-pair{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:6px;width:100%;min-width:0;flex:1 1 auto}
 .single-goal .value-pair .value-cell{display:grid;min-width:0;gap:3px;text-align:center}
 .single-goal .value-cell>small{display:block;margin:0;color:#526d79;font:600 13px/1.4 system-ui;text-align:center}
-.single-goal .value-cell:last-child>small{color:#106956}
-.single-goal .value-cell:last-child .level-trigger{background:#ecf8f5;border-color:#9fcfc1;color:#145c50}
-.single-goal .is-up .value-cell:last-child .level-trigger{background:#136f65;color:white;border-color:#136f65}
 .single-goal main :is(.skill-header,.current-skill-row){display:grid;grid-template-columns:minmax(0,1fr) minmax(106px,28%) minmax(54px,15%);gap:6px;align-items:center}
 .single-goal .skill-header span:nth-child(2){text-align:center}
 .single-goal .current-skill-row .value-cell>small{display:none}
@@ -104,13 +101,15 @@ body main input:is([id^="stock-"],[id^="hero-stock-"],[data-stock],[data-speed],
 body main .gross-summary tbody td:nth-child(2){background-color:#fff2d9!important;border-color:#e7b96b;color:#794200}
 body main .value-pair .value-cell:first-child button.level-trigger,
 body main button.level-trigger:has(+[data-level="current"],+[data-key="academy"],+[data-key="furnace"]),
-body #editor-form button.level-trigger:has(+#editor-current){background:#eff5fc;color:#163c62;border:1px solid #9eb9d4}
+body #editor-form button.level-trigger:has(+#editor-current){background:#fff;color:#1e2c39;border:1px solid #a1adb8}
 body main .value-pair .value-cell:last-child button.level-trigger,
 body main button.level-trigger:has(+[data-level="target"]),
-body #editor-form button.level-trigger:has(+#editor-target){background:#eaf7f0;border:1px solid #86bda6;color:#104831}
-body main .value-pair.is-up .value-cell:last-child button.level-trigger{background:#10634f;color:#fff;border:1px solid #10634f}
-body main .value-pair .value-cell:first-child small,.gem-guide span:first-child{color:#174f83}
-body main .value-pair .value-cell:last-child small,.gem-guide span:last-child{color:#105c3b}
+body #editor-form button.level-trigger:has(+#editor-target){background:#edf0f3;border:1px solid #bec8d0;color:#243545}
+body main .value-pair.is-up .value-cell:last-child button.level-trigger,
+body main .research-row.is-up button.level-trigger:has(+[data-level="target"]),
+body #editor-form.is-up button.level-trigger:has(+#editor-target){background:#23445e;color:#fff;border:1px solid #23445e;font-weight:700;opacity:1}
+body main .value-pair .value-cell:first-child small,.gem-guide span:first-child{color:#405162}
+body main .value-pair .value-cell:last-child small,.gem-guide span:last-child{color:#405162}
 main .gem-guide{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:13px}
 body main #current-levels .gem-stage-cell .value-cell small{display:none}
 body main #current-levels .gem-trio{counter-reset:gem}
