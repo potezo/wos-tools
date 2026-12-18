@@ -1,6 +1,6 @@
 import {enhancePlanner,enhanceLevels} from '../../shared/level-picker.mjs';
 import {showRequirements} from '../../shared/requirements.mjs?v=t12a';
-import {treeMarkup,applyLevels} from './view.mjs?v=t12a';
+import {treeMarkup,applyLevels} from './view.mjs?v=icons1218';
 import {parseResource,formatResource} from '../../shared/resource-units.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {academyRank,initial,validate,calculate,branches,materials,roles,stockLimit,FC_DAILY_MAX} from './logic.mjs?v=t12a';
@@ -15,6 +15,9 @@ const cloud=new CloudStore('frost-academy-planner-v1','#save-status');
 const field=(scope,key,label,min,max,step=1)=>`<label>${label}<input type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" data-scope="${scope}" data-key="${key}" value="${state[scope][key]}" aria-label="${label}"></label>`;
 const select=(key,label,values)=>`<label>${label}<select data-scope="settings" data-key="${key}" aria-label="${label}">${values.map(([v,t])=>`<option value="${v}" ${state.settings[key]===v?'selected':''}>${t}</option>`).join('')}</select></label>`;
 function controls(){ $('#stock').innerHTML=Object.entries(materials).map(([k,v])=>`<label>${v}の手持ち<input type="text" inputmode="text" autocomplete="off" spellcheck="false" data-scope="stock" data-key="${k}" data-resource="true" value="${stockAmount(k,state.stock[k])}" aria-label="${v}の手持ち" aria-describedby="resource-help"></label>`).join('');$('#speedups').innerHTML=[['research','研究専用加速（分）'],['building','建造専用加速（分）'],['general','一般加速（分）']].map(([k,v])=>field('stock',k,v,0,999999999)).join('');$('#settings').innerHTML=select('academy','現在の戦争学園',[[0,'未建設'],...Array.from({length:46},(_,i)=>[i+1,academyRank(i+1)])])+select('furnace','現在の大溶鉱炉',Array.from({length:10},(_,i)=>[i+1,'FC'+(i+1)]))+field('settings','researchSpeed','研究速度ボーナス（%）',0,2000,.1)+field('settings','buildingSpeed','建造速度ボーナス（%）',0,2000,.1)+field('settings','buildReduction','建造時間短縮（%）',0,50,.1);$('#exchange').innerHTML=field('settings','days','交換予定日数',0,3650)+field('settings','fcDaily','1日あたり交換する火晶',0,FC_DAILY_MAX,10)+field('settings','steelDaily','1日あたり鋼材交換の回数',0,20)+`<label>鋼材の1時間生産量（M）<input type="text" inputmode="text" data-scope="settings" data-key="steelHourly" data-resource="true" value="${million(state.settings.steelHourly)}" aria-label="鋼材の1時間生産量（M）" aria-describedby="resource-help"></label>`;$('#auto').checked=state.auto;}
+document.addEventListener('error',e=>{
+ if(e.target.matches?.('img.tech-art'))e.target.hidden=true;
+},true);
 function research(result){$('#research').innerHTML=treeMarkup(state,data,result);}
 function render(){const r=calculate(state,data);research(r);
  for(const field of document.querySelectorAll('select[data-level="target"]')){
@@ -44,7 +47,9 @@ function syncEditor(){
  enhanceLevels('#editor-current,#editor-target');
 }
 dialog.addEventListener('change',syncEditor);
-document.addEventListener('click',e=>{const button=e.target.closest('[data-edit-branch]');if(!button)return;const b=button.dataset.editBranch,i=Number(button.dataset.editNode),n=data.branches[b][i];editing={b,i};$('#editor-title').textContent=branches[b]+' · '+roles[i];$('#editor-description').textContent=n.name+' ／ 最大Lv'+n.levels.length;$('#editor-current').value=state.current[b][i];$('#editor-target').value=calculate(state,data).targets[b][i];for(const id of ['editor-current','editor-target'])$('#'+id).max=n.levels.length;$('#editor-error').textContent='';syncEditor();dialog.showModal();$('#editor-current').previousElementSibling.focus();});
+document.addEventListener('click',e=>{const button=e.target.closest('[data-edit-branch]');if(!button)return;const b=button.dataset.editBranch,i=Number(button.dataset.editNode),n=data.branches[b][i];editing={b,i};$('#editor-title').textContent=branches[b]+' · '+roles[i];const art=button.querySelector('img.tech-art');
+ if(art&&!art.hidden)$('#editor-title').prepend(art.cloneNode());
+ $('#editor-description').textContent=n.name+' ／ 最大Lv'+n.levels.length;$('#editor-current').value=state.current[b][i];$('#editor-target').value=calculate(state,data).targets[b][i];for(const id of ['editor-current','editor-target'])$('#'+id).max=n.levels.length;$('#editor-error').textContent='';syncEditor();dialog.showModal();$('#editor-current').previousElementSibling.focus();});
 dialog.addEventListener('click',e=>{const b=e.target.closest('[data-adjust]');if(!b)return;const input=$('#'+b.dataset.input),max=Number(input.max),v=Number(input.value);input.value=b.dataset.adjust==='max'?max:b.dataset.adjust==='zero'?0:Math.max(0,Math.min(max,v+Number(b.dataset.adjust)));if(Number($('#editor-target').value)<Number($('#editor-current').value))$('#editor-target').value=$('#editor-current').value;syncEditor();});
 $('#editor-cancel').onclick=()=>dialog.close();
 $('#editor-form').onsubmit=e=>{e.preventDefault();const old=structuredClone(state);try{applyLevels(state,editing.b,editing.i,Number($('#editor-current').value),Number($('#editor-target').value),data);validate(state,data);dialog.close();render();save();document.querySelector(`[data-edit-branch="${editing.b}"][data-edit-node="${editing.i}"]`)?.focus();}catch(error){state=old;$('#editor-error').textContent=error.message;}};
