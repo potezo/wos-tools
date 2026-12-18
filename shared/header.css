@@ -15,3 +15,43 @@ html{scrollbar-gutter:stable;-webkit-text-size-adjust:100%;text-size-adjust:100%
 .frost-header .login-state[data-state=ok]{color:#126349;background:#d9f5e9}
 .frost-header .login-state[data-state=error]{color:#962e21;background:#ffe6df}
 @media(max-width:1100px){.frost-header .login-state{position:absolute;right:16px;top:10px}}
+
+/* Group planner links separately from references and account controls. */
+.frost-header{gap:14px}
+.frost-header .frost-nav:not(.grouped) a:last-child,.frost-header .sync-link{flex:none;color:#36576b;background:#eef2f6;border:1px solid #d9e2e8;border-radius:8px;padding:8px 10px;font:600 12px/18px system-ui;white-space:nowrap;text-decoration:none}
+.frost-header .sync-link:hover,.frost-header .frost-nav:not(.grouped) a:last-child:hover{background:#dae8ef}
+.frost-header .frost-nav:not(.grouped) a:is(:nth-child(2),:nth-child(5),:nth-child(7)){border-left:1px solid #ccdade;border-radius:0 7px 7px 0}
+.frost-header .frost-nav.grouped{gap:10px;min-height:60px}
+.frost-header .grouped a{padding:7px 9px;color:#37596b}
+.frost-header .nav-set{display:flex;flex:none;align-items:center;position:relative;padding:16px 0 0 9px;border-left:1px solid #ccdade}
+.frost-header .nav-set>span{position:absolute;left:18px;top:0;color:#587581;font:600 11px/16px system-ui;letter-spacing:.06em}
+.frost-header .nav-set.docs{background:#f0f0fa;border:0;border-radius:9px;padding-right:8px}
+.frost-header .docs :is(span,a){color:#504e82}
+.frost-header .docs a:hover{background:#e2e1f6}
+@media(min-width:1101px) and (max-width:1300px){
+ .frost-header{gap:8px;padding-inline:12px}
+ .frost-header .grouped a{padding-inline:6px}
+ .frost-header .frost-nav.grouped{gap:6px}
+ .frost-header .frost-nav:not(.grouped) a{padding-inline:9px}
+}
+@media(max-width:1100px){
+ .frost-header{height:auto;gap:8px}
+ .frost-header .sync-link,.frost-header .frost-nav:not(.grouped) a:last-child{position:absolute;right:152px;top:9px;padding:6px 9px}
+ .frost-header .frost-nav.grouped{flex-wrap:wrap;overflow:visible;gap:6px}
+}
+@media(max-width:650px){
+ .frost-header{padding:10px}
+ .frost-header .login-state{width:90px;right:9px;font-size:11px;top:9px}
+ .frost-header .sync-link,.frost-header .frost-nav:not(.grouped) a:last-child{right:104px;top:7px;font-size:11px;padding:5px 6px}
+ .frost-header .frost-brand{font-size:14px;gap:4px;letter-spacing:1px}
+ .frost-header .frost-brand img{width:21px;height:21px}
+ .frost-header .frost-nav.grouped{display:grid;grid-template-columns:auto 1fr;gap:4px}
+ .frost-header .grouped a{padding:8px 5px}
+ .frost-header .nav-set{padding:0;border:0;justify-content:space-evenly}
+ .frost-header .nav-set>span{position:static;letter-spacing:0}
+ .frost-header .nav-set:not(.docs)>span{display:none}
+ .frost-header .nav-set:nth-child(3){grid-column:1/-1;grid-row:2;justify-self:start}
+ .frost-header .nav-set:nth-child(4){grid-column:1/-1;grid-row:2;justify-self:end}
+ .frost-header .nav-set.docs{grid-column:1/-1;padding:0 3px}
+}
+@media(max-width:1100px){.frost-header .frost-brand{align-self:flex-start;width:max-content}}
