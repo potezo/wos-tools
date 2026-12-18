@@ -41,8 +41,20 @@ button.skill-info{border:0;background:none;color:#09647a;font:inherit;text-align
  body main #current-experts .current-skill-row{padding-top:0;border:0}
  body main #current-experts .current-skill-row .value-cell>small{display:none}
 }
-@media(min-width:741px){
- #current-experts .current-fields input[data-key=sigil]{margin-top:auto;height:40px;box-sizing:border-box}
+</style>
+<style>
+body main #current-experts .current-fields{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+body main #current-experts .current-fields>label{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,68%);align-items:center;gap:6px;min-width:0;margin:0}
+body main #current-experts .current-fields>label:first-child{padding-top:21px}
+body main #current-experts .current-fields>label:first-child .value-pair{margin-top:-21px}
+body main #current-experts .current-fields>label:first-child .value-cell>small{display:block;height:18px;line-height:18px}
+body main #current-experts .current-fields>label:not(:first-child) .value-cell>small{display:none}
+body main #current-experts .current-fields input[data-key=sigil]{height:40px;width:100%;box-sizing:border-box;margin:0}
+body main #current-experts .current-card-heading>span{display:none}
+@media(max-width:740px){
+ body main #current-experts{grid-template-columns:minmax(0,1fr);gap:10px}
+ body main #current-experts .current-fields>label{font-size:13px;grid-template-columns:minmax(0,1fr) minmax(0,65%)}
+ body main #current-experts .current-fields :is(button.level-trigger,input[data-key=sigil]){min-height:36px;height:36px;padding:2px;font-size:14px}
 }
 </style></head><body class="expert-page">
 <header class="frost-header"><a class="frost-brand" href="../../index.html"><img src="../../assets/gem.svg" width="28" height="28" alt=""><span>FROST</span></a><nav class="frost-nav" aria-label="シミュレーター切替"><a href="../../index.html">ホーム</a><a href="../gems/index.html">宝石</a><a href="../chief/index.html">領主装備</a><a href="../hero/index.html">英雄装備</a><a href="./index.html" aria-current="page">専門家</a><a href="../pets/index.html">ペット</a><a href="../fc/index.html">火晶</a><a href="../academy/index.html">戦争学園</a><a href="../../account.html">同期・バックアップ</a></nav><a class="login-state" aria-live="polite" href="../../account.html">認証確認中…</a></header><script type="module" src="../../shared/login-state.mjs"></script>
