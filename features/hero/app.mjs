@@ -88,6 +88,6 @@ function heroBoard(g,values,id){
  return `<div class="game-board">${PARTS.map((part,j)=>{
   const i=g*4+j;
   return `<div class="game-slot ${HEROES[g].color}"><b>${part}</b>${['level','forge','forgeStage'].map((kind,k)=>
-   `<label><span>${['神話Lv','精錬Lv','段階'][k]}</span>${numberInput(values[i][kind],i,kind,id)}</label>`).join('')}</div>`;
+   `<label><span>${['神話','精錬','段階'][k]}</span>${numberInput(values[i][kind],i,kind,id)}</label>`).join('')}</div>`;
  }).join('')}</div>`;
 }

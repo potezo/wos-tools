@@ -28,7 +28,7 @@ body.hero-page.single-goal main #hero-current .game-board{gap:8px;margin:0;max-w
 body.hero-page.single-goal main #hero-current .game-slot{gap:5px;padding:7px 5px}
 body.hero-page.single-goal main #hero-current .game-slot>b{font-size:14px;gap:5px;margin-bottom:2px}
 body.hero-page.single-goal main #hero-current .game-slot>b:before{width:12px;height:12px;flex-basis:12px}
-body.hero-page.single-goal main #hero-current .game-slot>label{grid-template-columns:minmax(36px, .8fr) minmax(0,2fr);gap:4px;align-items:end;text-align:left}
+body.hero-page.single-goal main #hero-current .game-slot>label{grid-template-columns:28px minmax(0,1fr);gap:4px;align-items:end;text-align:left}
 body.hero-page.single-goal main #hero-current .game-slot>label>span:first-child{font-size:11px;line-height:1.2;white-space:nowrap;align-self:end;display:flex;align-items:center;min-height:40px}
 body.hero-page.single-goal main #hero-current .value-pair{gap:4px}
 body.hero-page.single-goal main #hero-current .value-cell{gap:2px}
