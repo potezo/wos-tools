@@ -1,6 +1,6 @@
 import {enhancePlanner,enhanceLevels} from '../../shared/level-picker.mjs';
 import {showRequirements} from '../../shared/requirements.mjs?v=stockreset1217';
-import {treeMarkup,applyLevels} from './view.mjs';
+import {treeMarkup,applyLevels} from './view.mjs?v=done18';
 import {parseResource,formatResource} from '../../shared/resource-units.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {initial,validate,calculate,branches,materials,roles,stockLimit,FC_DAILY_MAX} from './logic.mjs';
