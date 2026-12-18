@@ -10,7 +10,7 @@ const set=(state,label)=>{
 function failed(){
  set('error','認証確認エラー');
  if(here)document.querySelector('#account-status').textContent='認証サービスに接続できません。少し待ってから再確認してください。';
- else location.replace(account.href);
+
 }
 const timer=setTimeout(failed,15000);
 import('./sync-client.mjs').then(({configured,user,authError})=>{
@@ -26,8 +26,8 @@ import('./sync-client.mjs').then(({configured,user,authError})=>{
   }
  }else{
   if(authError||!configured)set('error',configured?'認証確認エラー':'同期未設定');
-  else set('guest','未ログイン');
-  if(!here)location.replace(account.href);
+  else set('guest','ゲスト・端末保存');
+
  }
 }).catch(()=>{clearTimeout(timer);failed();});
 window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
