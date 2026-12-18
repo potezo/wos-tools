@@ -134,23 +134,31 @@ body main #current-experts .skill-header>span:nth-child(2){font-size:12px;white-
  .single-goal main #current-chief .value-pair{gap:4px}
  .single-goal main #current-chief .level-trigger{font-size:14px;min-height:72px}
 }
-/* Chief gear slot illustrations. Both grids use cap/watch, coat/pants, ring/weapon.
-   Game artwork references: github.com/chiefpansancolt/whiteout-survival-data */
+/* Troop charms and hero gear — github.com/chiefpansancolt/whiteout-survival-data */
 .game-slot.shield{--charm:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-charm/Infantry-10.png")}
 .game-slot.bow{--charm:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-charm/Marksman-10.png")}
 .game-slot.lance{--charm:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-charm/Lancer-10.png")}
-.game-slot.lance:nth-child(odd){--piece:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-gear/Cap-Epic.png")}
-.game-slot.lance:nth-child(even){--piece:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-gear/Watch-Epic.png")}
-.game-slot.shield:nth-child(odd){--piece:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-gear/Coat-Epic.png")}
-.game-slot.shield:nth-child(even){--piece:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-gear/Pants-Epic.png")}
-.game-slot.bow:nth-child(odd){--piece:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-gear/Ring-Epic.png")}
-.game-slot.bow:nth-child(even){--piece:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/chief-gear/Weapon-Epic.png")}
 main :is(#current-levels,#current-chief) .game-slot>:first-child{gap:5px;line-height:1.25}
-main :is(#current-levels,#current-chief) .game-slot>:first-child::before,
-main :is(#current-levels,#current-chief) .game-slot>:first-child::after{content:"";display:block;width:26px;height:26px;flex:0 0 26px;box-shadow:none;border-radius:0;background:var(--charm) center/contain no-repeat}
-main :is(#current-levels,#current-chief) .game-slot>:first-child::after{background-image:var(--piece);width:32px;height:32px;flex-basis:32px}
+main :is(#current-levels,#current-chief) .game-slot>:first-child::before{content:"";display:block;width:26px;height:26px;flex:0 0 26px;background:var(--charm) center/contain no-repeat}
+
+
 @media(max-width:440px){
  main :is(#current-levels,#current-chief) .game-slot>:first-child{font-size:13px;gap:2px}
  main :is(#current-levels,#current-chief) .game-slot>:first-child::before{width:20px;height:20px;flex-basis:20px}
- main :is(#current-levels,#current-chief) .game-slot>:first-child::after{width:24px;height:24px;flex-basis:24px}
+
 }
+
+#hero-current .game-slot.shield:nth-child(1){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/goggles-infantry.png")}
+#hero-current .game-slot.shield:nth-child(2){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/gloves-infantry.png")}
+#hero-current .game-slot.shield:nth-child(3){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/belt-infantry.png")}
+#hero-current .game-slot.shield:nth-child(4){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/boots-infantry.png")}
+#hero-current .game-slot.lance:nth-child(1){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/goggles-lancer.png")}
+#hero-current .game-slot.lance:nth-child(2){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/gloves-lancer.png")}
+#hero-current .game-slot.lance:nth-child(3){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/belt-lancer.png")}
+#hero-current .game-slot.lance:nth-child(4){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/boots-lancer.png")}
+#hero-current .game-slot.bow:nth-child(1){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/goggles-marksman.png")}
+#hero-current .game-slot.bow:nth-child(2){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/gloves-marksman.png")}
+#hero-current .game-slot.bow:nth-child(3){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/belt-marksman.png")}
+#hero-current .game-slot.bow:nth-child(4){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/boots-marksman.png")}
+#hero-current .game-slot>b::before{content:"";display:block;flex:none;width:36px;height:36px;border-radius:7px;background:var(--hero-art) center/contain no-repeat,linear-gradient(145deg,#b56717,#ffd570);box-shadow:inset 0 0 0 1px #ac671c}
+@media(max-width:600px){#hero-current .game-slot>b::before{width:28px;height:28px}}
