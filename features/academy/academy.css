@@ -7,3 +7,16 @@
 .research-node.complete .node-status{background:#096344;color:white}
 .research-node.planned .node-status{background:#155d88;color:white}
 .research-node.complete .node-level{font-weight:700}
+
+.twelve{padding:12px;background:#f0f6f9;border:1px solid #cfe3e9;border-radius:12px;margin-top:12px}
+.twelve p{margin:8px 0;font-size:13px;line-height:1.6}
+.twelve .tree-heading{flex-wrap:wrap;gap:6px}
+.twelve button[data-unlock]{background:#17647b;color:white;padding:8px 12px}
+.gear-flow,.steps12{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.gear-flow div,.steps12 label{display:grid;text-align:center;gap:4px;min-width:0;font-size:13px}
+.gear-flow div{padding:8px 0;border-radius:8px;background:white;border:1px solid #b4ccd7}
+.gear-flow .done{background:#dcf5e8;border-color:#19805b}
+.gear-flow .next{background:#23445e;color:white}
+.steps12{grid-template-columns:1fr 1fr;margin-top:10px}
+.steps12 button{width:100%;white-space:normal}
+@media(max-width:450px){.twelve{padding:7px}.gear-flow{gap:3px}.gear-flow div{font-size:12px}.gear-flow small{font-size:10px}}

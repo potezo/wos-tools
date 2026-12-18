@@ -35,6 +35,7 @@ export function comparison(page,r,state){
   add('建造時間',r.minutes,s.building+(state.useGeneral?s.general:0),time);
   items(resources,r.resources,millions);break;
  case 'academy':
+  add('精錬火晶',r.need.rfc,s.rfc);
   add('火晶微粒子',r.need.shards,s.shards);
   add('火晶（建造）',r.need.fc,s.fc);
   add('鋼材',r.need.steel,s.steel,millions);
