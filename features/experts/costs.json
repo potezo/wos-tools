@@ -480,7 +480,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "毎日、兵営の最高レベルの兵士を無料で募集でき、忠誠タグも追加で獲得。"
         },
         {
           "name": "最終防衛線",
@@ -600,7 +601,8 @@
             {},
             {},
             {}
-          ]
+          ],
+          "description": "部隊の攻撃力と防御力が上がる。"
         },
         {
           "name": "アイエーテースの威光",
@@ -722,7 +724,8 @@
             {
               "skillTotal": 50
             }
-          ]
+          ],
+          "description": "部隊の殺傷力とHPが上がる。"
         },
         {
           "name": "一致団結",
@@ -844,7 +847,8 @@
             {
               "skillTotal": 69
             }
-          ]
+          ],
+          "description": "自分が主催する集結に参加できる兵士数が増える。"
         }
       ],
       "research": {
@@ -1027,7 +1031,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/romulus/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://whiteoutsurvival.wiki/ja/expert/wp-32227"
     },
     {
       "id": "holger",
@@ -1397,7 +1402,7 @@
         {
           "xp": 10350,
           "sigil": 72
- },
+        },
         {
           "xp": 10500,
           "sigil": 0
@@ -1508,7 +1513,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "闘技場で護衛の攻撃力とHPが上がる。"
         },
         {
           "name": "煌めくリング",
@@ -1578,7 +1584,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "闘技場の日次・週次報酬で競技コインが増える。"
         },
         {
           "name": "競技場の星",
@@ -1648,7 +1655,8 @@
             {
               "skillTotal": 28
             }
-          ]
+          ],
+          "description": "競技ショップに割引商品が追加される。"
         },
         {
           "name": "勇猛果敢",
@@ -1718,7 +1726,8 @@
             {
               "skillTotal": 39
             }
-          ]
+          ],
+          "description": "闘技場で英雄の攻撃力とHPが上がる。"
         }
       ],
       "research": {
@@ -1901,7 +1910,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/holger/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://whiteoutsurvival.wiki/ja/expert/wp-32232"
     },
     {
       "id": "agnes",
@@ -2355,7 +2365,8 @@
             {
               "relationship": 6
             }
-          ]
+          ],
+          "description": "灯台で毎日受けられる情報イベントが増える。"
         },
         {
           "name": "生産革命",
@@ -2398,7 +2409,8 @@
             {
               "relationship": 7
             }
-          ]
+          ],
+          "description": "倉庫で一度に受け取れる領主体力が増える。"
         },
         {
           "name": "工程管理",
@@ -2441,7 +2453,8 @@
             {
               "skillTotal": 12
             }
-          ]
+          ],
+          "description": "建造1件ごとの所要時間を短縮する。"
         },
         {
           "name": "神秘の知識",
@@ -2511,7 +2524,8 @@
             {
               "skillTotal": 24
             }
-          ]
+          ],
+          "description": "最後のデイリー宝箱で神秘の紋章が増え、神秘ショップの無料更新回数も増える。"
         }
       ],
       "research": {
@@ -2694,7 +2708,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/agnes/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://whiteoutsurvival.wiki/ja/expert/wp-32219"
     },
     {
       "id": "cyrille",
@@ -3175,7 +3190,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "熊狩で自分が主催する集結の上限人数が増える。"
         },
         {
           "name": "リサイクル",
@@ -3218,7 +3234,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "熊狩に参加すると経験強化パーツを追加で獲得。"
         },
         {
           "name": "武装特化",
@@ -3261,7 +3278,8 @@
             {
               "skillTotal": 15
             }
-          ]
+          ],
+          "description": "熊狩に参加すると精錬エナジー源石を追加で獲得。"
         },
         {
           "name": "巨熊キラー",
@@ -3331,7 +3349,8 @@
             {
               "skillTotal": 29
             }
-          ]
+          ],
+          "description": "熊狩に送り出す各部隊の兵士数上限が増える。"
         }
       ],
       "research": {
@@ -3514,7 +3533,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/cyrille/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://whiteoutsurvival.wiki/ja/expert/wp-32215"
     },
     {
       "id": "baldur",
@@ -3570,7 +3590,7 @@
           "sigil": 0
         },
         {
-    "xp": 720,
+          "xp": 720,
           "sigil": 0
         },
         {
@@ -3995,7 +4015,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "同盟総動員の獲得ポイントとマイルストーン報酬枠が増える。"
         },
         {
           "name": "戦火の栄誉",
@@ -4065,7 +4086,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "同盟争覇戦のバッジ獲得量とショップの商品枠が増える。"
         },
         {
           "name": "大金懸賞",
@@ -4135,7 +4157,8 @@
             {
               "skillTotal": 28
             }
-          ]
+          ],
+          "description": "クレイジー・ジョイの獲得ポイントが増え、20万ポイントごとに宝箱を獲得。獲得上限あり。"
         },
         {
           "name": "曙光戦歌",
@@ -4205,7 +4228,8 @@
             {
               "skillTotal": 39
             }
-          ]
+          ],
+          "description": "同盟大作戦の獲得ポイントと毎日の進捗報酬枠が増える。雪原行商はポイント増加の対象外。"
         }
       ],
       "research": {
@@ -4388,7 +4412,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/baldur/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://www.whiteoutsurvival.wiki/ja/expert/wp-35529"
     },
     {
       "id": "fabian",
@@ -4723,7 +4748,7 @@
           "xp": 15000,
           "sigil": 0
         },
-     {
+        {
           "xp": 15250,
           "sigil": 0
         },
@@ -4869,7 +4894,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "軍事施設コインの獲得量が増える。"
         },
         {
           "name": "絶境救援",
@@ -4939,7 +4965,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "兵器工場争奪戦と雪原兵器リーグで兵士を無料で即時治療できる。"
         },
         {
           "name": "烈火武装",
@@ -5061,7 +5088,8 @@
             {
               "skillTotal": 40
             }
-          ]
+          ],
+          "description": "兵器工場争奪戦と雪原兵器リーグで部隊の殺傷力が上がる。"
         },
         {
           "name": "軍需産業の巨頭",
@@ -5183,7 +5211,8 @@
             {
               "skillTotal": 59
             }
-          ]
+          ],
+          "description": "兵器工場争奪戦と雪原兵器リーグで集結容量が増える。"
         }
       ],
       "research": {
@@ -5366,7 +5395,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/fabian/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://whiteoutsurvival.wiki/ja/expert/wp-35521"
     },
     {
       "id": "valeria",
@@ -5836,7 +5866,7 @@
             {},
             {},
             {
-             "relationship": 4
+              "relationship": 4
             },
             {},
             {},
@@ -5847,7 +5877,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "最強王国の戦備フェーズで獲得ポイントと毎日の個人報酬枠が増える。"
         },
         {
           "name": "烈日勲章",
@@ -5917,7 +5948,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "メダル報酬で太陽コインを追加獲得。最強王国ショップの商品枠も増える。"
         },
         {
           "name": "戦場の協奏曲",
@@ -6039,7 +6071,8 @@
             {
               "skillTotal": 40
             }
-          ]
+          ],
+          "description": "最強王国の戦争フェーズで全部隊の殺傷力とHPが上がる。"
         },
         {
           "name": "圧倒する力",
@@ -6161,7 +6194,8 @@
             {
               "skillTotal": 59
             }
-          ]
+          ],
+          "description": "最強王国の戦争フェーズで集結容量が増える。"
         }
       ],
       "research": {
@@ -6344,7 +6378,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/valeria/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://www.whiteoutsurvival.wiki/ja/expert/wp-38041"
     },
     {
       "id": "ronne",
@@ -6825,7 +6860,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "トラックの輸送時間が短くなり、各車の無料更新回数が増える。"
         },
         {
           "name": "鋭い洞察",
@@ -6895,7 +6931,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "略奪に成功すると、確率で貨物をもう1つ奪える。"
         },
         {
           "name": "迅猛反撃",
@@ -6941,7 +6978,7 @@
               "book": 4800
             },
             {
-"xp": 746400,
+              "xp": 746400,
               "book": 5400
             }
           ],
@@ -6965,7 +7002,8 @@
             {
               "skillTotal": 28
             }
-          ]
+          ],
+          "description": "襲撃時に確率で貨物を1つ取り戻す。Lv6から略奪されない護衛宝箱も追加。"
         },
         {
           "name": "最強護衛",
@@ -7035,7 +7073,8 @@
             {
               "skillTotal": 39
             }
-          ]
+          ],
+          "description": "一定回数の護送後に神話トラックが確定し、更新しても品質を維持。Lv10で毎日もう1台護送できる。"
         }
       ],
       "research": {
@@ -7218,7 +7257,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/ronne/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://whiteoutsurvival.wiki/ja/expert/wp-48965"
     },
     {
       "id": "kathy",
@@ -7699,7 +7739,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "燃霜鉱区で巡回兵を倒したときのスキル経験値が増える。Lv1で＋5%、最大＋50%。"
         },
         {
           "name": "霜風烈火",
@@ -7769,7 +7810,8 @@
             {
               "relationship": 9
             }
-          ]
+          ],
+          "description": "燃霜鉱区で出撃部隊の容量が増え、敗北した英雄の回復時間が短くなる。"
         },
         {
           "name": "霜炎珍宝",
@@ -7839,7 +7881,8 @@
             {
               "skillTotal": 28
             }
-          ]
+          ],
+          "description": "燃霜鉱区でオリハルコンを20万獲得すると宝石図面を受け取れる。"
         },
         {
           "name": "効率採掘",
@@ -7909,7 +7952,8 @@
             {
               "skillTotal": 39
             }
-          ]
+          ],
+          "description": "燃霜鉱区で毎分オリハルコンを獲得（最大5,000）。累計20万で宝石ハンドブックも獲得。"
         }
       ],
       "research": {
@@ -8092,7 +8136,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/kathy/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://www.whiteoutsurvival.wiki/ja/expert/wp-48954"
     },
     {
       "id": "gareth",
@@ -8573,7 +8618,8 @@
             {
               "relationship": 8
             }
-          ]
+          ],
+          "description": "兵士を100人訓練するごとに鉄枝宝箱を獲得。1日の上限あり。"
         },
         {
           "name": "鉄棘戦陣",
@@ -8693,7 +8739,8 @@
             {},
             {},
             {}
-          ]
+          ],
+          "description": "部隊の防御力が上がる。"
         },
         {
           "name": "不敗の鉄軍",
@@ -8815,7 +8862,8 @@
             {
               "skillTotal": 50
             }
-          ]
+          ],
+          "description": "部隊のHPが上がる。"
         },
         {
           "name": "威風震天",
@@ -8937,7 +8985,8 @@
             {
               "skillTotal": 69
             }
-          ]
+          ],
+          "description": "出征時に敵軍全体の殺傷力を下げる。"
         }
       ],
       "research": {
@@ -9124,52 +9173,52 @@
               {
                 "progress": 620,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 640,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 660,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 680,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 700,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 720,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 740,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 760,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 780,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 800,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               }
             ]
           },
@@ -9181,52 +9230,52 @@
               {
                 "progress": 820,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 840,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 860,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 880,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 900,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 920,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 940,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 960,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 980,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1000,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               }
             ]
           },
@@ -9238,52 +9287,52 @@
               {
                 "progress": 1020,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1040,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1060,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1080,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1100,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1120,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1140,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1160,
                 "stat": "Lancer HP",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1180,
                 "stat": "Lancer ATK",
-                "percent": 3.0
+                "percent": 3
               },
               {
                 "progress": 1200,
                 "stat": "Lancer DEF",
-                "percent": 3.0
+                "percent": 3
               }
             ]
           }
@@ -9291,7 +9340,8 @@
         "confirmedGateMax": 600
       },
       "requirementsSource": "https://wosheroes.com/experts/gareth/",
-      "requirementsVerified": "2026-10-04"
+      "requirementsVerified": "2026-10-04",
+      "skillSource": "https://www.whiteoutsurvival.wiki/ja/expert/wp-50087"
     }
   ]
 }
