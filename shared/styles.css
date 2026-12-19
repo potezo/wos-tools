@@ -162,3 +162,9 @@ main :is(#current-levels,#current-chief) .game-slot>:first-child::before{content
 #hero-current .game-slot.bow:nth-child(4){--hero-art:url("https://raw.githubusercontent.com/chiefpansancolt/whiteout-survival-data/7c2958c1bb4a81ef03f103211c105be2e2630fc0/images/hero-gear/boots-marksman.png")}
 #hero-current .game-slot>b::before{content:"";display:block;flex:none;width:36px;height:36px;border-radius:7px;background:var(--hero-art) center/contain no-repeat,linear-gradient(145deg,#b56717,#ffd570);box-shadow:inset 0 0 0 1px #ac671c}
 @media(max-width:600px){#hero-current .game-slot>b::before{width:28px;height:28px}}
+
+/* Star / level boundaries in gear and charm pickers. */
+.level-picker .pick-rank-stages{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.level-picker .pick-rank-stages button{font-size:clamp(11px,3.3vw,14px);padding:6px 1px;white-space:nowrap}
+.level-picker button.pick-milestone{background:#fff1cc;color:#754900;border:2px solid #d69a37;font-weight:750}
+.level-picker button.pick-milestone[aria-pressed=true]{background:#176883;color:white;border:2px solid #e5ab42;box-shadow:inset 0 0 0 1px #e5ab42}

@@ -1,5 +1,5 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
-import {enhanceLevels} from '../../shared/level-picker.mjs?v=gemquick1';
+import {enhanceLevels} from '../../shared/level-picker.mjs?v=milestone1219';
 import {showRequirements} from '../../shared/requirements.mjs?v=stockreset1217';
 import {CHARM_VALUES,charmLabel,validCharm} from './charm-stages.mjs';
 import {CloudStore} from '../../shared/cloud-store.mjs';

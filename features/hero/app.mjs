@@ -1,5 +1,5 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
-import {enhanceLevels} from '../../shared/level-picker.mjs';
+import {enhanceLevels} from '../../shared/level-picker.mjs?v=milestone1219';
 import {showRequirements} from '../../shared/requirements.mjs?v=stockreset1217';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {HEROES,PARTS,INITIAL,KEYS,MATERIALS,STRATEGIES,MODES,copy,zero,requiredForge,adjustCurrentSlot,forgeLabel,forgeBonus,slotName,currentIssues,calculate,normalizeTarget,generate,validateState} from './logic.mjs';

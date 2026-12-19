@@ -1,5 +1,5 @@
 import {pairLevels,singleGoal} from '../../shared/paired-levels.mjs';
-import {enhanceLevels} from '../../shared/level-picker.mjs';
+import {enhanceLevels} from '../../shared/level-picker.mjs?v=milestone1219';
 import {showRequirements} from '../../shared/requirements.mjs?v=stockreset1217';
 import {CloudStore} from '../../shared/cloud-store.mjs';
 import {materials,slots,priorities,copy,initial,cost,calculate,generate,validate} from './logic.mjs';

@@ -57,13 +57,25 @@ function openPicker(field,trigger){
   if(ranges.childElementCount)for(const [i,b] of Array.from(tabs.children).entries())b.hidden=Math.floor(i/5)!==block;
   const items=entries.filter(e=>e.group===group);
   const ranks=!!field.closest('.chief-targets,#current-chief');
+  const rankStages=ranks&&items.every(x=>/☆\d+・段階[0-4]$/.test(x.label));
+  const charm=field.dataset.kind==='charm';
+  const forgeStage=field.dataset.kind==='forgeStage';
+  const firstStar=rankStages?Number(items[0].label.match(/☆(\d+)/)[1]):0;
   grid.classList.toggle('pick-ranks',ranks);
+  grid.classList.toggle('pick-rank-stages',rankStages);
   grid.classList.toggle('pick-text',!ranks&&items.some(x=>x.label.length>3||/[^0-9+]/.test(x.label)));
   for(const item of items){
    const label=ranks?item.label.replace(group,'').trim().replace('・段階',' +')||group:item.label;
-   const b=button(label,()=>choose(item));
+   const rankStage=rankStages?item.label.match(/☆(\d+)・段階([0-4])$/):null;
+   const milestone=rankStage?Number(rankStage[2])===0:charm?Number.isInteger(Number(item.value))&&Number(item.value)>0:forgeStage&&Number(item.value)===0;
+   const shown=charm&&milestone?label+' +0':forgeStage?'+'+label:label;
+   const b=button(shown,()=>choose(item),milestone?'pick-milestone':'');
+   if(rankStage){
+    b.style.gridRow=String(Number(rankStage[1])-firstStar+1);
+    b.style.gridColumn=String(Number(rankStage[2])+1);
+   }
    b.setAttribute('aria-pressed',String(item===entries[idx]));
-   b.setAttribute('aria-label',item.label);
+   b.setAttribute('aria-label',milestone?item.label+'（区切り）':item.label);
    grid.append(b);
   }
  }
@@ -80,7 +92,9 @@ function openPicker(field,trigger){
  if(field.dataset.kind==='charm' && field.dataset.mode!=='current'){
   const quick=node('div','pick-groups','');
   for(const item of entries.filter(e=>Number.isInteger(Number(e.value)))){
-   const b=button(item.label,()=>choose(item));
+   const milestone=Number(item.value)>0;
+   const b=button(milestone?item.label+' +0':item.label,()=>choose(item),milestone?'pick-milestone':'');
+   b.setAttribute('aria-label',milestone?item.label+'（区切り）':item.label);
    b.setAttribute('aria-pressed',String(item===entries[idx]));
    quick.append(b);
   }
